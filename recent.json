@@ -1,5 +1,12 @@
 [
   {
+    "game": "BootstrapPackagedGame",
+    "manufacturer": "NX741J",
+    "device": "Adreno__TM__840",
+    "timestamp": 1795899241,
+    "filename": "BootstrapPackagedGame-nubia-NX741J-Adreno__TM__840-1795899241.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1795867400,
     "filename": "Pro_Evolution_Soccer_5_2026-27_Season_______________________-Xiaomi-2409BRN2CA-Mali-G52_MC2-1795867400.json"
-  },
-  {
-    "game": "_________",
-    "manufacturer": "Retroid_Pocket_Duo",
-    "device": "Adreno__TM__722",
-    "timestamp": 1795866261,
-    "filename": "_________-Moorechip-Retroid_Pocket_Duo-Adreno__TM__722-1795866261.json"
   }
 ]
