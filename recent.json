@@ -1,5 +1,12 @@
 [
   {
+    "game": "God_of_War",
+    "manufacturer": "Mali",
+    "device": "G615_MC6",
+    "timestamp": 1795900353,
+    "filename": "God_of_War-Xiaomi-2311DRK48G-Mali-G615_MC6-1795900353.json"
+  },
+  {
     "game": "Farming_Simulator_19",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1795872518,
     "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-motorola-moto_g24_power-Mali-G52_MC2-1795872518.json"
-  },
-  {
-    "game": "Red_Dead_Redemption_2",
-    "manufacturer": "Mali",
-    "device": "G51",
-    "timestamp": 1795871933,
-    "filename": "Red_Dead_Redemption_2-HUAWEI-STK-L21-Mali-G51-1795871933.json"
   }
 ]
