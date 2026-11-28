@@ -1,6 +1,13 @@
 [
   {
     "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1795881970,
+    "filename": "Grand_Theft_Auto_V_Legacy-TECNO-TECNO_LG7n-Mali-G57_MC2-1795881970.json"
+  },
+  {
+    "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "S721B",
     "device": "ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_304_",
     "timestamp": 1795881616,
@@ -131,12 +138,5 @@
     "device": "G615_MC6",
     "timestamp": 1795832512,
     "filename": "Grand_Theft_Auto_V_Legacy-realme-RMX5030-Mali-G615_MC6-1795832512.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1795830551,
-    "filename": "Grand_Theft_Auto_V-INFINIX-Infinix_X6837-Mali-G57_MC2-1795830551.json"
   }
 ]
