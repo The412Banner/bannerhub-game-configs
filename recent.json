@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "Mali",
+    "device": "G68",
+    "timestamp": 1795908671,
+    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A356E-Mali-G68-1795908671.json"
+  },
+  {
     "game": "God_of_War",
     "manufacturer": "Mali",
     "device": "G615_MC6",
@@ -131,12 +138,5 @@
     "device": "G57",
     "timestamp": 1795877413,
     "filename": "Tomb_Raider-INFINIX-Infinix_X6525-Mali-G57-1795877413.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1795872518,
-    "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-motorola-moto_g24_power-Mali-G52_MC2-1795872518.json"
   }
 ]
