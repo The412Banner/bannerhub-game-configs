@@ -1,5 +1,12 @@
 [
   {
+    "game": "Project__home_Demo",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1795891768,
+    "filename": "Project__home_Demo-samsung-SM-A065M-Mali-G52_MC2-1795891768.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "NX1",
     "device": "Adreno__TM__710",
@@ -131,12 +138,5 @@
     "device": "G610_MC6",
     "timestamp": 1795853691,
     "filename": "Grand_Theft_Auto_V_Legacy-INFINIX-Infinix_X6871-Mali-G610_MC6-1795853691.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G720_MC7",
-    "timestamp": 1795853643,
-    "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-2412DPC0AG-Mali-G720_MC7-1795853643.json"
   }
 ]
