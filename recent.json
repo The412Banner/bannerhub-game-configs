@@ -1,5 +1,12 @@
 [
   {
+    "game": "FarmingSimulator2019Game",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1795869782,
+    "filename": "FarmingSimulator2019Game-HONOR-NLA-LX3-Mali-G52_MC2-1795869782.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_5_2026-27_Season_______________________",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1795820749,
     "filename": "Sleeping_Dogs-samsung-SM-A155M-Mali-G57_MC2-1795820749.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1795818190,
-    "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-A075F-Mali-G57_MC2-1795818190.json"
   }
 ]
