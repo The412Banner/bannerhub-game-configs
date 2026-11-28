@@ -1,5 +1,12 @@
 [
   {
+    "game": "_________",
+    "manufacturer": "Retroid_Pocket_Duo",
+    "device": "Adreno__TM__722",
+    "timestamp": 1795866261,
+    "filename": "_________-Moorechip-Retroid_Pocket_Duo-Adreno__TM__722-1795866261.json"
+  },
+  {
     "game": "Mini-Launcher",
     "manufacturer": "Mali",
     "device": "G52",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__825",
     "timestamp": 1795813396,
     "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-25053PC47G-Adreno__TM__825-1795813396.json"
-  },
-  {
-    "game": "Microsoft_R__DirectX_for_Windows_R_",
-    "manufacturer": "Mali",
-    "device": "G52",
-    "timestamp": 1795812687,
-    "filename": "Microsoft_R__DirectX_for_Windows_R_-Xiaomi-220333QPG-Mali-G52-1795812687.json"
   }
 ]
