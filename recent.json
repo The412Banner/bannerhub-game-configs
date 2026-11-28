@@ -2,6 +2,13 @@
   {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1795897166,
+    "filename": "Grand_Theft_Auto_V_Legacy-INFINIX-Infinix_X6837-Mali-G57_MC2-1795897166.json"
+  },
+  {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "Mali",
     "device": "G610_MC6",
     "timestamp": 1795896554,
     "filename": "Grand_Theft_Auto_V_Legacy-INFINIX-Infinix_X6871-Mali-G610_MC6-1795896554.json"
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__722",
     "timestamp": 1795866261,
     "filename": "_________-Moorechip-Retroid_Pocket_Duo-Adreno__TM__722-1795866261.json"
-  },
-  {
-    "game": "Mini-Launcher",
-    "manufacturer": "Mali",
-    "device": "G52",
-    "timestamp": 1795863819,
-    "filename": "Mini-Launcher-Blackview-Tab_11-Mali-G52-1795863819.json"
   }
 ]
