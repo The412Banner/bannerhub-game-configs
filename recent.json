@@ -1,5 +1,12 @@
 [
   {
+    "game": "Borderlands_2",
+    "manufacturer": "_2024",
+    "device": "Adreno__TM__710",
+    "timestamp": 1795909369,
+    "filename": "Borderlands_2-motorola-moto_g_stylus_5G_-_2024-Adreno__TM__710-1795909369.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "Mali",
     "device": "G68",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__750",
     "timestamp": 1795877576,
     "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-S928B-Adreno__TM__750-1795877576.json"
-  },
-  {
-    "game": "Tomb_Raider",
-    "manufacturer": "Mali",
-    "device": "G57",
-    "timestamp": 1795877413,
-    "filename": "Tomb_Raider-INFINIX-Infinix_X6525-Mali-G57-1795877413.json"
   }
 ]
