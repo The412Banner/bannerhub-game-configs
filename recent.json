@@ -1,6 +1,13 @@
 [
   {
     "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "NX1",
+    "device": "Adreno__TM__710",
+    "timestamp": 1795894880,
+    "filename": "Grand_Theft_Auto_V_Legacy-HONOR-BRP-NX1-Adreno__TM__710-1795894880.json"
+  },
+  {
+    "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "24091RPADG",
     "device": "Adreno__TM__735",
     "timestamp": 1795894411,
@@ -131,12 +138,5 @@
     "device": "G615_MC6",
     "timestamp": 1795860009,
     "filename": "Need_for_Speed__Most_Wanted-INFINIX-Infinix_X6873-Mali-G615_MC6-1795860009.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "G781B",
-    "device": "Adreno__TM__650",
-    "timestamp": 1795854124,
-    "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-G781B-Adreno__TM__650-1795854124.json"
   }
 ]
