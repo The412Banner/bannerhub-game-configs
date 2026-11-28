@@ -1,6 +1,13 @@
 [
   {
     "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "Mali",
+    "device": "G610_MC6",
+    "timestamp": 1795896554,
+    "filename": "Grand_Theft_Auto_V_Legacy-INFINIX-Infinix_X6871-Mali-G610_MC6-1795896554.json"
+  },
+  {
+    "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "NX1",
     "device": "Adreno__TM__710",
     "timestamp": 1795894880,
@@ -131,12 +138,5 @@
     "device": "G52",
     "timestamp": 1795863819,
     "filename": "Mini-Launcher-Blackview-Tab_11-Mali-G52-1795863819.json"
-  },
-  {
-    "game": "Need_for_Speed__Most_Wanted",
-    "manufacturer": "Mali",
-    "device": "G615_MC6",
-    "timestamp": 1795860009,
-    "filename": "Need_for_Speed__Most_Wanted-INFINIX-Infinix_X6873-Mali-G615_MC6-1795860009.json"
   }
 ]
