@@ -1,5 +1,12 @@
 [
   {
+    "game": "Tomb_Raider",
+    "manufacturer": "Mali",
+    "device": "G57",
+    "timestamp": 1795877413,
+    "filename": "Tomb_Raider-INFINIX-Infinix_X6525-Mali-G57-1795877413.json"
+  },
+  {
     "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "ANGLE___Samsung_Xclipse_540__on_Vulkan_1_3_304_",
     "timestamp": 1795827397,
     "filename": "Sniper_Elite-samsung-SM-A566E-ANGLE___Samsung_Xclipse_540__on_Vulkan_1_3_304_-1795827397.json"
-  },
-  {
-    "game": "RomStation__________________________________________________",
-    "manufacturer": "F907B",
-    "device": "Adreno__TM__640",
-    "timestamp": 1795826972,
-    "filename": "RomStation__________________________________________________-samsung-SM-F907B-Adreno__TM__640-1795826972.json"
   }
 ]
