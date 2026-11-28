@@ -1,6 +1,13 @@
 [
   {
     "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "S721B",
+    "device": "ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_304_",
+    "timestamp": 1795881588,
+    "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-S721B-ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_304_-1795881588.json"
+  },
+  {
+    "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Mali",
     "device": "G52",
     "timestamp": 1795881084,
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1795829084,
     "filename": "BeamNG_drive-TECNO-TECNO_CM5-Mali-G57_MC2-1795829084.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1795827998,
-    "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-2312DRAABG-Mali-G57_MC2-1795827998.json"
   }
 ]
