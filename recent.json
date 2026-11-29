@@ -1,5 +1,12 @@
 [
   {
+    "game": "Ruby_Game_Scripting_System",
+    "manufacturer": "motorola_razr_50_ultra",
+    "device": "Adreno__TM__735",
+    "timestamp": 1795959276,
+    "filename": "Ruby_Game_Scripting_System-motorola-motorola_razr_50_ultra-Adreno__TM__735-1795959276.json"
+  },
+  {
     "game": "Euro_Truck_Simulator_2",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "G710",
     "timestamp": 1795923331,
     "filename": "WRC_3-Google-Pixel_7_Pro-Mali-G710-1795923331.json"
-  },
-  {
-    "game": "Sleeping_Dogs",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1795922188,
-    "filename": "Sleeping_Dogs-samsung-SM-A155M-Mali-G57_MC2-1795922188.json"
   }
 ]
