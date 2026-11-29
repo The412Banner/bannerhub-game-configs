@@ -2,6 +2,13 @@
   {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "Mali",
+    "device": "G76",
+    "timestamp": 1795921169,
+    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-M625F-Mali-G76-1795921169.json"
+  },
+  {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "Mali",
     "device": "G57_MC2",
     "timestamp": 1795917980,
     "filename": "Pro_Evolution_Soccer_2013-samsung-SM-X115-Mali-G57_MC2-1795917980.json"
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1795888841,
     "filename": "Street_Fighter__6_Demo-samsung-SM-A065M-Mali-G52_MC2-1795888841.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G610_MC3",
-    "timestamp": 1795883046,
-    "filename": "Grand_Theft_Auto_V_Legacy-motorola-motorola_edge_40_neo-Mali-G610_MC3-1795883046.json"
   }
 ]
