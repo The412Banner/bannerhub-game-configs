@@ -1,5 +1,12 @@
 [
   {
+    "game": "ACFC",
+    "manufacturer": "Mali",
+    "device": "G615_MC2",
+    "timestamp": 1795945260,
+    "filename": "ACFC-TECNO-TECNO_LJ7-Mali-G615_MC2-1795945260.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Mali",
     "device": "G615_MC6",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__710",
     "timestamp": 1795909369,
     "filename": "Borderlands_2-motorola-moto_g_stylus_5G_-_2024-Adreno__TM__710-1795909369.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "Mali",
-    "device": "G68",
-    "timestamp": 1795908671,
-    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A356E-Mali-G68-1795908671.json"
   }
 ]
