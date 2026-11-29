@@ -1,5 +1,12 @@
 [
   {
+    "game": "GTA_V_Launcher",
+    "manufacturer": "S908E",
+    "device": "Adreno__TM__730",
+    "timestamp": 1795948151,
+    "filename": "GTA_V_Launcher-samsung-SM-S908E-Adreno__TM__730-1795948151.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Mali",
     "device": "G57",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1795913903,
     "filename": "Pro_Evolution_Soccer_2013-samsung-SM-X115-Mali-G57_MC2-1795913903.json"
-  },
-  {
-    "game": "Assassin_s_Creed__Revelations",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1795911227,
-    "filename": "Assassin_s_Creed__Revelations-samsung-SM-A155M-Mali-G57_MC2-1795911227.json"
   }
 ]
