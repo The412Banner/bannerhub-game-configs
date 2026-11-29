@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "Mali",
+    "device": "G68",
+    "timestamp": 1795921827,
+    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A356E-Mali-G68-1795921827.json"
+  },
+  {
     "game": "Shadow_of_the_Tomb_Raider__Definitive_Edition",
     "manufacturer": "2410DPN6CC",
     "device": "Adreno__TM__830",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__710",
     "timestamp": 1795891556,
     "filename": "Grand_Theft_Auto_V_Legacy-HONOR-BRP-NX1-Adreno__TM__710-1795891556.json"
-  },
-  {
-    "game": "Project__home_Demo",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1795889304,
-    "filename": "Project__home_Demo-samsung-SM-A065M-Mali-G52_MC2-1795889304.json"
   }
 ]
