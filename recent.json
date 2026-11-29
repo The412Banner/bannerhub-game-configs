@@ -3,6 +3,13 @@
     "game": "wget",
     "manufacturer": "Mali",
     "device": "G52_MC2",
+    "timestamp": 1795996586,
+    "filename": "wget-INFINIX_MOBILITY_LIMITED-Infinix_X663-Mali-G52_MC2-1795996586.json"
+  },
+  {
+    "game": "wget",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
     "timestamp": 1795996335,
     "filename": "wget-INFINIX_MOBILITY_LIMITED-Infinix_X663-Mali-G52_MC2-1795996335.json"
   },
@@ -131,12 +138,5 @@
     "device": "G52",
     "timestamp": 1795974703,
     "filename": "Microsoft_Visual_C___v14_Redistributable__x64__-_14_50_35719-samsung-SM-A217F-Mali-G52-1795974703.json"
-  },
-  {
-    "game": "Dead_Space__3",
-    "manufacturer": "Mali",
-    "device": "G720_MC7",
-    "timestamp": 1795974050,
-    "filename": "Dead_Space__3-Xiaomi-2412DPC0AG-Mali-G720_MC7-1795974050.json"
   }
 ]
