@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_IV__________________________________________",
+    "manufacturer": "Mali",
+    "device": "G51",
+    "timestamp": 1795985966,
+    "filename": "Grand_Theft_Auto_IV__________________________________________-HUAWEI-PPA-LX2-Mali-G51-1795985966.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Mali",
     "device": "G57",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1795954843,
     "filename": "Euro_Truck_Simulator_2-OPPO-CPH2339-Mali-G57_MC2-1795954843.json"
-  },
-  {
-    "game": "State_of_Decay_2",
-    "manufacturer": "Lenovo_L70081",
-    "device": "Adreno__TM__660",
-    "timestamp": 1795954061,
-    "filename": "State_of_Decay_2-Lenovo-Lenovo_L70081-Adreno__TM__660-1795954061.json"
   }
 ]
