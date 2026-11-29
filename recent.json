@@ -1,5 +1,12 @@
 [
   {
+    "game": "steamclient_loader",
+    "manufacturer": "Mali",
+    "device": "G78",
+    "timestamp": 1795989803,
+    "filename": "steamclient_loader-samsung-SM-G990E-Mali-G78-1795989803.json"
+  },
+  {
     "game": "Forza_Horizon_5",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1795960399,
     "filename": "God_of_War-TECNO-TECNO_LI9-Mali-G57_MC2-1795960399.json"
-  },
-  {
-    "game": "Ruby_Game_Scripting_System",
-    "manufacturer": "motorola_razr_50_ultra",
-    "device": "Adreno__TM__735",
-    "timestamp": 1795959276,
-    "filename": "Ruby_Game_Scripting_System-motorola-motorola_razr_50_ultra-Adreno__TM__735-1795959276.json"
   }
 ]
