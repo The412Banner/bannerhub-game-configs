@@ -1,5 +1,12 @@
 [
   {
+    "game": "Microsoft_R__DirectX_for_Windows_R_",
+    "manufacturer": "LX2",
+    "device": "Adreno__TM__610",
+    "timestamp": 1795969357,
+    "filename": "Microsoft_R__DirectX_for_Windows_R_-HONOR-ALT-LX2-Adreno__TM__610-1795969357.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "moto_g62_5G",
     "device": "Adreno__TM__619",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__829",
     "timestamp": 1795937135,
     "filename": "Watch_Dogs__2-vivo-I2508-Adreno__TM__829-1795937135.json"
-  },
-  {
-    "game": "Rise_of_the_Tomb_Raider",
-    "manufacturer": "Mali",
-    "device": "G615_MC6",
-    "timestamp": 1795936484,
-    "filename": "Rise_of_the_Tomb_Raider-Xiaomi-2311DRK48G-Mali-G615_MC6-1795936484.json"
   }
 ]
