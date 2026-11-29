@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "Mali",
+    "device": "G57",
+    "timestamp": 1795947445,
+    "filename": "Grand_Theft_Auto_V_Legacy-realme-RMX5303-Mali-G57-1795947445.json"
+  },
+  {
     "game": "ACFC",
     "manufacturer": "Mali",
     "device": "G615_MC2",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1795911227,
     "filename": "Assassin_s_Creed__Revelations-samsung-SM-A155M-Mali-G57_MC2-1795911227.json"
-  },
-  {
-    "game": "Borderlands_2",
-    "manufacturer": "_2024",
-    "device": "Adreno__TM__710",
-    "timestamp": 1795909369,
-    "filename": "Borderlands_2-motorola-moto_g_stylus_5G_-_2024-Adreno__TM__710-1795909369.json"
   }
 ]
