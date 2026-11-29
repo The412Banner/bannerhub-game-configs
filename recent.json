@@ -1,5 +1,12 @@
 [
   {
+    "game": "Prism_Launcher",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1795979461,
+    "filename": "Prism_Launcher-INFINIX-Infinix_X6885-Mali-G57_MC2-1795979461.json"
+  },
+  {
     "game": "Euro_Truck_Simulator_2",
     "manufacturer": "22101320G",
     "device": "Adreno__TM__642L",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__730",
     "timestamp": 1795948151,
     "filename": "GTA_V_Launcher-samsung-SM-S908E-Adreno__TM__730-1795948151.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G57",
-    "timestamp": 1795947445,
-    "filename": "Grand_Theft_Auto_V_Legacy-realme-RMX5303-Mali-G57-1795947445.json"
   }
 ]
