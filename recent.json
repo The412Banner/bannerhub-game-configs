@@ -1,5 +1,12 @@
 [
   {
+    "game": "Metro_2033_Redux",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1795952886,
+    "filename": "Metro_2033_Redux-samsung-SM-A155M-Mali-G57_MC2-1795952886.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Redmi_Note_9S",
     "device": "Adreno__TM__618",
@@ -131,12 +138,5 @@
     "device": "G76",
     "timestamp": 1795921169,
     "filename": "Pro_Evolution_Soccer_2013-samsung-SM-M625F-Mali-G76-1795921169.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1795917980,
-    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-X115-Mali-G57_MC2-1795917980.json"
   }
 ]
