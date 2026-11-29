@@ -1,5 +1,12 @@
 [
   {
+    "game": "Watch_Dogs__2",
+    "manufacturer": "I2508",
+    "device": "Adreno__TM__829",
+    "timestamp": 1795937135,
+    "filename": "Watch_Dogs__2-vivo-I2508-Adreno__TM__829-1795937135.json"
+  },
+  {
     "game": "Rise_of_the_Tomb_Raider",
     "manufacturer": "Mali",
     "device": "G615_MC6",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__840",
     "timestamp": 1795899241,
     "filename": "BootstrapPackagedGame-nubia-NX741J-Adreno__TM__840-1795899241.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1795897166,
-    "filename": "Grand_Theft_Auto_V_Legacy-INFINIX-Infinix_X6837-Mali-G57_MC2-1795897166.json"
   }
 ]
