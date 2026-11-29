@@ -3,6 +3,13 @@
     "game": "wget",
     "manufacturer": "Mali",
     "device": "G52_MC2",
+    "timestamp": 1795996335,
+    "filename": "wget-INFINIX_MOBILITY_LIMITED-Infinix_X663-Mali-G52_MC2-1795996335.json"
+  },
+  {
+    "game": "wget",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
     "timestamp": 1795995073,
     "filename": "wget-INFINIX_MOBILITY_LIMITED-Infinix_X663-Mali-G52_MC2-1795995073.json"
   },
@@ -131,12 +138,5 @@
     "device": "G720_MC7",
     "timestamp": 1795974050,
     "filename": "Dead_Space__3-Xiaomi-2412DPC0AG-Mali-G720_MC7-1795974050.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "23021RAAEG",
-    "device": "Adreno__TM__610",
-    "timestamp": 1795970965,
-    "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-23021RAAEG-Adreno__TM__610-1795970965.json"
   }
 ]
