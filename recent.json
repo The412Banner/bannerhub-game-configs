@@ -1,5 +1,12 @@
 [
   {
+    "game": "Shadow_of_the_Tomb_Raider__Definitive_Edition",
+    "manufacturer": "2410DPN6CC",
+    "device": "Adreno__TM__830",
+    "timestamp": 1795921319,
+    "filename": "Shadow_of_the_Tomb_Raider__Definitive_Edition-Xiaomi-2410DPN6CC-Adreno__TM__830-1795921319.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "Mali",
     "device": "G76",
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1795889304,
     "filename": "Project__home_Demo-samsung-SM-A065M-Mali-G52_MC2-1795889304.json"
-  },
-  {
-    "game": "Street_Fighter__6_Demo",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1795888841,
-    "filename": "Street_Fighter__6_Demo-samsung-SM-A065M-Mali-G52_MC2-1795888841.json"
   }
 ]
