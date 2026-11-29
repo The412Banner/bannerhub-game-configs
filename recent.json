@@ -1,5 +1,12 @@
 [
   {
+    "game": "Assassin_s_Creed___Director_s_Cut_Edition",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1795990606,
+    "filename": "Assassin_s_Creed___Director_s_Cut_Edition-samsung-SM-A155M-Mali-G57_MC2-1795990606.json"
+  },
+  {
     "game": "steamclient_loader",
     "manufacturer": "Mali",
     "device": "G78",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__610",
     "timestamp": 1795964971,
     "filename": "gta-sa-Xiaomi-23021RAAEG-Adreno__TM__610-1795964971.json"
-  },
-  {
-    "game": "God_of_War",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1795960399,
-    "filename": "God_of_War-TECNO-TECNO_LI9-Mali-G57_MC2-1795960399.json"
   }
 ]
