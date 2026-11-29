@@ -1,5 +1,12 @@
 [
   {
+    "game": "Euro_Truck_Simulator_2",
+    "manufacturer": "22101320G",
+    "device": "Adreno__TM__642L",
+    "timestamp": 1795978036,
+    "filename": "Euro_Truck_Simulator_2-Xiaomi-22101320G-Adreno__TM__642L-1795978036.json"
+  },
+  {
     "game": "Find_The_Needle",
     "manufacturer": "23013PC75G",
     "device": "Adreno__TM__730",
@@ -131,12 +138,5 @@
     "device": "G57",
     "timestamp": 1795947445,
     "filename": "Grand_Theft_Auto_V_Legacy-realme-RMX5303-Mali-G57-1795947445.json"
-  },
-  {
-    "game": "ACFC",
-    "manufacturer": "Mali",
-    "device": "G615_MC2",
-    "timestamp": 1795945260,
-    "filename": "ACFC-TECNO-TECNO_LJ7-Mali-G615_MC2-1795945260.json"
   }
 ]
