@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pes_2013",
+    "manufacturer": "8",
+    "device": "256",
+    "timestamp": 1795914758,
+    "filename": "Pes_2013-motorola-moto_g54_5G-PowerVR_B-Series_BXM-8-256-1795914758.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_304_",
     "timestamp": 1795881616,
     "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-S721B-ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_304_-1795881616.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "S721B",
-    "device": "ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_304_",
-    "timestamp": 1795881588,
-    "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-S721B-ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_304_-1795881588.json"
   }
 ]
