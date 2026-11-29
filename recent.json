@@ -1,5 +1,12 @@
 [
   {
+    "game": "Metro_Redux",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1795991285,
+    "filename": "Metro_Redux-samsung-SM-A155M-Mali-G57_MC2-1795991285.json"
+  },
+  {
     "game": "Assassin_s_Creed___Director_s_Cut_Edition",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__619",
     "timestamp": 1795968919,
     "filename": "Grand_Theft_Auto_V_Legacy-motorola-moto_g62_5G-Adreno__TM__619-1795968919.json"
-  },
-  {
-    "game": "gta-sa",
-    "manufacturer": "23021RAAEG",
-    "device": "Adreno__TM__610",
-    "timestamp": 1795964971,
-    "filename": "gta-sa-Xiaomi-23021RAAEG-Adreno__TM__610-1795964971.json"
   }
 ]
