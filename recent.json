@@ -1,5 +1,12 @@
 [
   {
+    "game": "God_of_War",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1795960399,
+    "filename": "God_of_War-TECNO-TECNO_LI9-Mali-G57_MC2-1795960399.json"
+  },
+  {
     "game": "Ruby_Game_Scripting_System",
     "manufacturer": "motorola_razr_50_ultra",
     "device": "Adreno__TM__735",
@@ -131,12 +138,5 @@
     "device": "G720_MC7",
     "timestamp": 1795930182,
     "filename": "Romestead-Xiaomi-2412DPC0AG-Mali-G720_MC7-1795930182.json"
-  },
-  {
-    "game": "WRC_3",
-    "manufacturer": "Mali",
-    "device": "G710",
-    "timestamp": 1795923331,
-    "filename": "WRC_3-Google-Pixel_7_Pro-Mali-G710-1795923331.json"
   }
 ]
