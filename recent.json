@@ -1,5 +1,12 @@
 [
   {
+    "game": "State_of_Decay_2",
+    "manufacturer": "Lenovo_L70081",
+    "device": "Adreno__TM__660",
+    "timestamp": 1795954061,
+    "filename": "State_of_Decay_2-Lenovo-Lenovo_L70081-Adreno__TM__660-1795954061.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Redmi_Note_9S",
     "device": "Adreno__TM__618",
@@ -131,12 +138,5 @@
     "device": "G68",
     "timestamp": 1795921827,
     "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A356E-Mali-G68-1795921827.json"
-  },
-  {
-    "game": "Shadow_of_the_Tomb_Raider__Definitive_Edition",
-    "manufacturer": "2410DPN6CC",
-    "device": "Adreno__TM__830",
-    "timestamp": 1795921319,
-    "filename": "Shadow_of_the_Tomb_Raider__Definitive_Edition-Xiaomi-2410DPN6CC-Adreno__TM__830-1795921319.json"
   }
 ]
