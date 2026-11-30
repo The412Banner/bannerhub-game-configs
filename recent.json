@@ -1,5 +1,12 @@
 [
   {
+    "game": "sonic-exe-one-last-round-tails-demo",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1796060354,
+    "filename": "sonic-exe-one-last-round-tails-demo-realme-RMX3910-Mali-G52_MC2-1796060354.json"
+  },
+  {
     "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1795996586,
     "filename": "wget-INFINIX_MOBILITY_LIMITED-Infinix_X663-Mali-G52_MC2-1795996586.json"
-  },
-  {
-    "game": "wget",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1795996335,
-    "filename": "wget-INFINIX_MOBILITY_LIMITED-Infinix_X663-Mali-G52_MC2-1795996335.json"
   }
 ]
