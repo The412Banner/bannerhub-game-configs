@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
+    "manufacturer": "V2434",
+    "device": "Adreno__TM__610",
+    "timestamp": 1796071435,
+    "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-vivo-V2434-Adreno__TM__610-1796071435.json"
+  },
+  {
     "game": "REANIMAL",
     "manufacturer": "CPH2583",
     "device": "Adreno__TM__750",
@@ -131,12 +138,5 @@
     "device": "G57",
     "timestamp": 1796001626,
     "filename": "M_U_G_E_N-TECNO-TECNO_KL4-Mali-G57-1796001626.json"
-  },
-  {
-    "game": "M_U_G_E_N",
-    "manufacturer": "Mali",
-    "device": "G57",
-    "timestamp": 1796001595,
-    "filename": "M_U_G_E_N-TECNO-TECNO_KL4-Mali-G57-1796001595.json"
   }
 ]
