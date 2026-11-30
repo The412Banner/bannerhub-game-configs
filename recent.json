@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
+    "manufacturer": "V2434",
+    "device": "Adreno__TM__610",
+    "timestamp": 1796048298,
+    "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-vivo-V2434-Adreno__TM__610-1796048298.json"
+  },
+  {
     "game": "Microsoft__Flight_Simulator_X",
     "manufacturer": "G925",
     "device": "Immortalis_MC11",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1795990606,
     "filename": "Assassin_s_Creed___Director_s_Cut_Edition-samsung-SM-A155M-Mali-G57_MC2-1795990606.json"
-  },
-  {
-    "game": "steamclient_loader",
-    "manufacturer": "Mali",
-    "device": "G78",
-    "timestamp": 1795989803,
-    "filename": "steamclient_loader-samsung-SM-G990E-Mali-G78-1795989803.json"
   }
 ]
