@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "NX1",
+    "device": "Adreno__TM__710",
+    "timestamp": 1796053073,
+    "filename": "Grand_Theft_Auto_V_Legacy-HONOR-BRP-NX1-Adreno__TM__710-1796053073.json"
+  },
+  {
     "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
     "manufacturer": "V2434",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1795991285,
     "filename": "Metro_Redux-samsung-SM-A155M-Mali-G57_MC2-1795991285.json"
-  },
-  {
-    "game": "Assassin_s_Creed___Director_s_Cut_Edition",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1795990606,
-    "filename": "Assassin_s_Creed___Director_s_Cut_Edition-samsung-SM-A155M-Mali-G57_MC2-1795990606.json"
   }
 ]
