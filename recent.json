@@ -1,5 +1,12 @@
 [
   {
+    "game": "REANIMAL",
+    "manufacturer": "CPH2583",
+    "device": "Adreno__TM__750",
+    "timestamp": 1796070778,
+    "filename": "REANIMAL-OnePlus-CPH2583-Adreno__TM__750-1796070778.json"
+  },
+  {
     "game": "sonic-exe-one-last-round-tails-demo",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "G57",
     "timestamp": 1796001595,
     "filename": "M_U_G_E_N-TECNO-TECNO_KL4-Mali-G57-1796001595.json"
-  },
-  {
-    "game": "wget",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1795996586,
-    "filename": "wget-INFINIX_MOBILITY_LIMITED-Infinix_X663-Mali-G52_MC2-1795996586.json"
   }
 ]
