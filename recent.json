@@ -1,5 +1,12 @@
 [
   {
+    "game": "Microsoft__Flight_Simulator_X",
+    "manufacturer": "G925",
+    "device": "Immortalis_MC11",
+    "timestamp": 1796048198,
+    "filename": "Microsoft__Flight_Simulator_X-Xiaomi-2602BPC18G-Mali-G925-Immortalis_MC11-1796048198.json"
+  },
+  {
     "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
     "manufacturer": "V2434",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "G78",
     "timestamp": 1795989803,
     "filename": "steamclient_loader-samsung-SM-G990E-Mali-G78-1795989803.json"
-  },
-  {
-    "game": "Forza_Horizon_5",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1795988078,
-    "filename": "Forza_Horizon_5-INFINIX_MOBILITY_LIMITED-Infinix_X663-Mali-G52_MC2-1795988078.json"
   }
 ]
