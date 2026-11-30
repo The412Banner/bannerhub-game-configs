@@ -1,5 +1,12 @@
 [
   {
+    "game": "M_U_G_E_N",
+    "manufacturer": "Mali",
+    "device": "G57",
+    "timestamp": 1796001595,
+    "filename": "M_U_G_E_N-TECNO-TECNO_KL4-Mali-G57-1796001595.json"
+  },
+  {
     "game": "wget",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__730",
     "timestamp": 1795977594,
     "filename": "Find_The_Needle-Xiaomi-23013PC75G-Adreno__TM__730-1795977594.json"
-  },
-  {
-    "game": "Microsoft_Visual_C___v14_Redistributable__x64__-_14_50_35719",
-    "manufacturer": "Mali",
-    "device": "G52",
-    "timestamp": 1795974703,
-    "filename": "Microsoft_Visual_C___v14_Redistributable__x64__-_14_50_35719-samsung-SM-A217F-Mali-G52-1795974703.json"
   }
 ]
