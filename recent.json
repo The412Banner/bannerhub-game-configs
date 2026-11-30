@@ -1,5 +1,12 @@
 [
   {
+    "game": "Euro_Truck_Simulator_2",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1796040361,
+    "filename": "Euro_Truck_Simulator_2-OPPO-CPH2339-Mali-G57_MC2-1796040361.json"
+  },
+  {
     "game": "Microsoft_Visual_C___v14_Redistributable__x86__-_14_50_35719",
     "manufacturer": "Mali",
     "device": "G77_MC9",
@@ -131,12 +138,5 @@
     "device": "G57",
     "timestamp": 1795984217,
     "filename": "Grand_Theft_Auto_V_Legacy-realme-RMX3627-Mali-G57-1795984217.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G57",
-    "timestamp": 1795984205,
-    "filename": "Grand_Theft_Auto_V_Legacy-realme-RMX3627-Mali-G57-1795984205.json"
   }
 ]
