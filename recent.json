@@ -1,5 +1,12 @@
 [
   {
+    "game": "Mafia_II__Classic_",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1796102821,
+    "filename": "Mafia_II__Classic_-OPPO-CPH2577-Mali-G52_MC2-1796102821.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "Immortalis_MC11",
     "timestamp": 1796048198,
     "filename": "Microsoft__Flight_Simulator_X-Xiaomi-2602BPC18G-Mali-G925-Immortalis_MC11-1796048198.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
-    "manufacturer": "V2434",
-    "device": "Adreno__TM__610",
-    "timestamp": 1796048065,
-    "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-vivo-V2434-Adreno__TM__610-1796048065.json"
   }
 ]
