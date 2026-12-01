@@ -1,5 +1,12 @@
 [
   {
+    "game": "M_U_G_E_N",
+    "manufacturer": "Mali",
+    "device": "G57",
+    "timestamp": 1796093979,
+    "filename": "M_U_G_E_N-Anbernic-RG556-Mali-G57-1796093979.json"
+  },
+  {
     "game": "STALKER_Anomaly",
     "manufacturer": "Mali",
     "device": "G720_MC7",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1796040361,
     "filename": "Euro_Truck_Simulator_2-OPPO-CPH2339-Mali-G57_MC2-1796040361.json"
-  },
-  {
-    "game": "Microsoft_Visual_C___v14_Redistributable__x86__-_14_50_35719",
-    "manufacturer": "Mali",
-    "device": "G77_MC9",
-    "timestamp": 1796036667,
-    "filename": "Microsoft_Visual_C___v14_Redistributable__x86__-_14_50_35719-Xiaomi-M2104K10AC-Mali-G77_MC9-1796036667.json"
   }
 ]
