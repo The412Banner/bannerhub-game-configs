@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "NX1",
+    "device": "Adreno__TM__710",
+    "timestamp": 1796137281,
+    "filename": "Grand_Theft_Auto_V_Legacy-HONOR-ALI-NX1-Adreno__TM__710-1796137281.json"
+  },
+  {
     "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
     "manufacturer": "2210129SG",
     "device": "Adreno__TM__644",
@@ -131,12 +138,5 @@
     "device": "G51",
     "timestamp": 1796081592,
     "filename": "Grand_Theft_Auto_V_Legacy-HUAWEI-STK-LX1-Mali-G51-1796081592.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G51",
-    "timestamp": 1796081569,
-    "filename": "Grand_Theft_Auto_V_Legacy-HUAWEI-STK-LX1-Mali-G51-1796081569.json"
   }
 ]
