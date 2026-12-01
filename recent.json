@@ -1,5 +1,12 @@
 [
   {
+    "game": "iw3mp",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1796146641,
+    "filename": "iw3mp-samsung-SM-A065F-Mali-G52_MC2-1796146641.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "G57",
     "timestamp": 1796093979,
     "filename": "M_U_G_E_N-Anbernic-RG556-Mali-G57-1796093979.json"
-  },
-  {
-    "game": "STALKER_Anomaly",
-    "manufacturer": "Mali",
-    "device": "G720_MC7",
-    "timestamp": 1796092365,
-    "filename": "STALKER_Anomaly-Xiaomi-2412DPC0AG-Mali-G720_MC7-1796092365.json"
   }
 ]
