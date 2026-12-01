@@ -1,5 +1,12 @@
 [
   {
+    "game": "R-Type_III_Dimensions",
+    "manufacturer": "PJZ110",
+    "device": "Adreno__TM__830",
+    "timestamp": 1796111487,
+    "filename": "R-Type_III_Dimensions-OnePlus-PJZ110-Adreno__TM__830-1796111487.json"
+  },
+  {
     "game": "Tomb_Raider",
     "manufacturer": "NX1",
     "device": "Adreno__TM__810",
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1796058941,
     "filename": "Pro_Evolution_Soccer_13-Xiaomi-25078PC3EG-Mali-G52_MC2-1796058941.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "NX1",
-    "device": "Adreno__TM__710",
-    "timestamp": 1796053201,
-    "filename": "Grand_Theft_Auto_V_Legacy-HONOR-BRP-NX1-Adreno__TM__710-1796053201.json"
   }
 ]
