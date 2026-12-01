@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
+    "manufacturer": "2210129SG",
+    "device": "Adreno__TM__644",
+    "timestamp": 1796130515,
+    "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-Xiaomi-2210129SG-Adreno__TM__644-1796130515.json"
+  },
+  {
     "game": "Grand_Theft_Auto_IV_________________________________________",
     "manufacturer": "G720",
     "device": "Immortalis_MC12",
@@ -131,12 +138,5 @@
     "device": "G51",
     "timestamp": 1796081569,
     "filename": "Grand_Theft_Auto_V_Legacy-HUAWEI-STK-LX1-Mali-G51-1796081569.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2017",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1796073560,
-    "filename": "Pro_Evolution_Soccer_2017-vivo-V2440-Mali-G57_MC2-1796073560.json"
   }
 ]
