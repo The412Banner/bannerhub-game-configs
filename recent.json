@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1796101735,
+    "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-25078RA3EA-Mali-G52_MC2-1796101735.json"
+  },
+  {
     "game": "Farming_Simulator_19",
     "manufacturer": "A566E",
     "device": "ANGLE___Samsung_Xclipse_540__on_Vulkan_1_3_279_",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__610",
     "timestamp": 1796048065,
     "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-vivo-V2434-Adreno__TM__610-1796048065.json"
-  },
-  {
-    "game": "FIFA_19",
-    "manufacturer": "AN10",
-    "device": "Adreno__TM__830",
-    "timestamp": 1796045720,
-    "filename": "FIFA_19-HONOR-PTP-AN10-Adreno__TM__830-1796045720.json"
   }
 ]
