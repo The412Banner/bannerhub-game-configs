@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
+    "manufacturer": "26012RN62Y",
+    "device": "Adreno__TM__610",
+    "timestamp": 1796148838,
+    "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-Xiaomi-26012RN62Y-Adreno__TM__610-1796148838.json"
+  },
+  {
     "game": "Anno",
     "manufacturer": "G720",
     "device": "Immortalis_MC12",
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1796101735,
     "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-25078RA3EA-Mali-G52_MC2-1796101735.json"
-  },
-  {
-    "game": "Farming_Simulator_19",
-    "manufacturer": "A566E",
-    "device": "ANGLE___Samsung_Xclipse_540__on_Vulkan_1_3_279_",
-    "timestamp": 1796094628,
-    "filename": "Farming_Simulator_19-samsung-SM-A566E-ANGLE___Samsung_Xclipse_540__on_Vulkan_1_3_279_-1796094628.json"
   }
 ]
