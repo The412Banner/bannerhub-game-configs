@@ -1,5 +1,12 @@
 [
   {
+    "game": "Farming_Simulator_19",
+    "manufacturer": "A566E",
+    "device": "ANGLE___Samsung_Xclipse_540__on_Vulkan_1_3_279_",
+    "timestamp": 1796094628,
+    "filename": "Farming_Simulator_19-samsung-SM-A566E-ANGLE___Samsung_Xclipse_540__on_Vulkan_1_3_279_-1796094628.json"
+  },
+  {
     "game": "M_U_G_E_N",
     "manufacturer": "Mali",
     "device": "G57",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__830",
     "timestamp": 1796045720,
     "filename": "FIFA_19-HONOR-PTP-AN10-Adreno__TM__830-1796045720.json"
-  },
-  {
-    "game": "Euro_Truck_Simulator_2",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1796040361,
-    "filename": "Euro_Truck_Simulator_2-OPPO-CPH2339-Mali-G57_MC2-1796040361.json"
   }
 ]
