@@ -1,5 +1,12 @@
 [
   {
+    "game": "Anno",
+    "manufacturer": "G720",
+    "device": "Immortalis_MC12",
+    "timestamp": 1796148497,
+    "filename": "Anno-samsung-SM-X826B-Mali-G720-Immortalis_MC12-1796148497.json"
+  },
+  {
     "game": "iw3mp",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "ANGLE___Samsung_Xclipse_540__on_Vulkan_1_3_279_",
     "timestamp": 1796094628,
     "filename": "Farming_Simulator_19-samsung-SM-A566E-ANGLE___Samsung_Xclipse_540__on_Vulkan_1_3_279_-1796094628.json"
-  },
-  {
-    "game": "M_U_G_E_N",
-    "manufacturer": "Mali",
-    "device": "G57",
-    "timestamp": 1796093979,
-    "filename": "M_U_G_E_N-Anbernic-RG556-Mali-G57-1796093979.json"
   }
 ]
