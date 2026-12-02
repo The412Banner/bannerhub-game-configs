@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "Mali",
+    "device": "G78",
+    "timestamp": 1796240753,
+    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-G990E-Mali-G78-1796240753.json"
+  },
+  {
     "game": "CarX_Drift_Racing_Online",
     "manufacturer": "CPH2819",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "G51",
     "timestamp": 1796198966,
     "filename": "gta-sa-HUAWEI-PPA-LX2-Mali-G51-1796198966.json"
-  },
-  {
-    "game": "gta-sa",
-    "manufacturer": "Mali",
-    "device": "G51",
-    "timestamp": 1796198960,
-    "filename": "gta-sa-HUAWEI-PPA-LX2-Mali-G51-1796198960.json"
   }
 ]
