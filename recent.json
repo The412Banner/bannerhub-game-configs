@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1796246150,
+    "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-A175F-Mali-G57_MC2-1796246150.json"
+  },
+  {
     "game": "Resident_Evil_2__R_P_D__Demo_",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1796218202,
     "filename": "Grand_Theft_Auto_V_Legacy-INFINIX-Infinix_X670-Mali-G57_MC2-1796218202.json"
-  },
-  {
-    "game": "Marvel_s_Spider-Man_Remastered",
-    "manufacturer": "2510DRK44C",
-    "device": "Adreno__TM__830",
-    "timestamp": 1796217390,
-    "filename": "Marvel_s_Spider-Man_Remastered-Xiaomi-2510DRK44C-Adreno__TM__830-1796217390.json"
   }
 ]
