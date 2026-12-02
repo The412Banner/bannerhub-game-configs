@@ -2,6 +2,13 @@
   {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Mali",
+    "device": "G76",
+    "timestamp": 1796202373,
+    "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-G975F-Mali-G76-1796202373.json"
+  },
+  {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "Mali",
     "device": "G615_MC2",
     "timestamp": 1796201000,
     "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-25080RABDG-Mali-G615_MC2-1796201000.json"
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__610",
     "timestamp": 1796148838,
     "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-Xiaomi-26012RN62Y-Adreno__TM__610-1796148838.json"
-  },
-  {
-    "game": "Anno",
-    "manufacturer": "G720",
-    "device": "Immortalis_MC12",
-    "timestamp": 1796148497,
-    "filename": "Anno-samsung-SM-X826B-Mali-G720-Immortalis_MC12-1796148497.json"
   }
 ]
