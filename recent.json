@@ -1,5 +1,12 @@
 [
   {
+    "game": "Gears_of_War",
+    "manufacturer": "A376B",
+    "device": "ANGLE___Samsung_Xclipse_530__on_Vulkan_1_3_304_",
+    "timestamp": 1796254011,
+    "filename": "Gears_of_War-samsung-SM-A376B-ANGLE___Samsung_Xclipse_530__on_Vulkan_1_3_304_-1796254011.json"
+  },
+  {
     "game": "Forza_Horizon_5",
     "manufacturer": "Mali",
     "device": "G68",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__630",
     "timestamp": 1796228175,
     "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-N960U-Adreno__TM__630-1796228175.json"
-  },
-  {
-    "game": "____2016",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1796224144,
-    "filename": "____2016-Xiaomi-2409BRN2CY-Mali-G52_MC2-1796224144.json"
   }
 ]
