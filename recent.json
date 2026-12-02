@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "N960U",
+    "device": "Adreno__TM__630",
+    "timestamp": 1796228175,
+    "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-N960U-Adreno__TM__630-1796228175.json"
+  },
+  {
     "game": "____2016",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "G76",
     "timestamp": 1796177972,
     "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-G975F-Mali-G76-1796177972.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G76",
-    "timestamp": 1796177946,
-    "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-G975F-Mali-G76-1796177946.json"
   }
 ]
