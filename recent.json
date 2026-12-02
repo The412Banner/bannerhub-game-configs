@@ -1,5 +1,12 @@
 [
   {
+    "game": "CarX_Drift_Racing_Online",
+    "manufacturer": "CPH2819",
+    "device": "Adreno__TM__610",
+    "timestamp": 1796239810,
+    "filename": "CarX_Drift_Racing_Online-OPPO-CPH2819-Adreno__TM__610-1796239810.json"
+  },
+  {
     "game": "Resident_Evil_3__Raccoon_City_Demo_",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "G51",
     "timestamp": 1796198960,
     "filename": "gta-sa-HUAWEI-PPA-LX2-Mali-G51-1796198960.json"
-  },
-  {
-    "game": "Euro_Truck_Simulator_2",
-    "manufacturer": "Mali",
-    "device": "G615_MC6",
-    "timestamp": 1796195803,
-    "filename": "Euro_Truck_Simulator_2-INFINIX-Infinix_X6873-Mali-G615_MC6-1796195803.json"
   }
 ]
