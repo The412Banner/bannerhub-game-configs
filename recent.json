@@ -1,5 +1,12 @@
 [
   {
+    "game": "Tomb_Raider",
+    "manufacturer": "S931B",
+    "device": "Adreno__TM__830",
+    "timestamp": 1796243553,
+    "filename": "Tomb_Raider-samsung-SM-S931B-Adreno__TM__830-1796243553.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V",
     "manufacturer": "NX1",
     "device": "Adreno__TM__710",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__750",
     "timestamp": 1796206646,
     "filename": "Metro_2033_Redux-OnePlus-OPD2403-Adreno__TM__750-1796206646.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G76",
-    "timestamp": 1796202373,
-    "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-G975F-Mali-G76-1796202373.json"
   }
 ]
