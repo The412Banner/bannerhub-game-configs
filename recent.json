@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1796218202,
+    "filename": "Grand_Theft_Auto_V_Legacy-INFINIX-Infinix_X670-Mali-G57_MC2-1796218202.json"
+  },
+  {
     "game": "Marvel_s_Spider-Man_Remastered",
     "manufacturer": "2510DRK44C",
     "device": "Adreno__TM__830",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__710",
     "timestamp": 1796166893,
     "filename": "BlackOps-HONOR-BRP-NX1-Adreno__TM__710-1796166893.json"
-  },
-  {
-    "game": "BlackOps",
-    "manufacturer": "NX1",
-    "device": "Adreno__TM__710",
-    "timestamp": 1796166792,
-    "filename": "BlackOps-HONOR-BRP-NX1-Adreno__TM__710-1796166792.json"
   }
 ]
