@@ -1,5 +1,12 @@
 [
   {
+    "game": "Metro_2033_Redux",
+    "manufacturer": "OPD2403",
+    "device": "Adreno__TM__750",
+    "timestamp": 1796206646,
+    "filename": "Metro_2033_Redux-OnePlus-OPD2403-Adreno__TM__750-1796206646.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Mali",
     "device": "G76",
@@ -131,12 +138,5 @@
     "device": "G57",
     "timestamp": 1796148877,
     "filename": "Fight_N_Rage-Anbernic-RG556-Mali-G57-1796148877.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
-    "manufacturer": "26012RN62Y",
-    "device": "Adreno__TM__610",
-    "timestamp": 1796148838,
-    "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-Xiaomi-26012RN62Y-Adreno__TM__610-1796148838.json"
   }
 ]
