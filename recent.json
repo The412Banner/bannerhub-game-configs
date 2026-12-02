@@ -1,5 +1,12 @@
 [
   {
+    "game": "Titan_Souls_________________________________________________",
+    "manufacturer": "Mali",
+    "device": "G57",
+    "timestamp": 1796174069,
+    "filename": "Titan_Souls_________________________________________________-Anbernic-RG556-Mali-G57-1796174069.json"
+  },
+  {
     "game": "Garry_s_Mod",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__732",
     "timestamp": 1796114096,
     "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-2410CRP4CG-Adreno__TM__732-1796114096.json"
-  },
-  {
-    "game": "R-Type_III_Dimensions",
-    "manufacturer": "PJZ110",
-    "device": "Adreno__TM__830",
-    "timestamp": 1796111487,
-    "filename": "R-Type_III_Dimensions-OnePlus-PJZ110-Adreno__TM__830-1796111487.json"
   }
 ]
