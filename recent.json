@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "motorola_one_hyper",
+    "device": "Adreno__TM__612",
+    "timestamp": 1796254396,
+    "filename": "Pro_Evolution_Soccer_2013-motorola-motorola_one_hyper-Adreno__TM__612-1796254396.json"
+  },
+  {
     "game": "Gears_of_War",
     "manufacturer": "A376B",
     "device": "ANGLE___Samsung_Xclipse_530__on_Vulkan_1_3_304_",
@@ -131,12 +138,5 @@
     "device": "G77_MC9",
     "timestamp": 1796232361,
     "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-Xiaomi-21061110AG-Mali-G77_MC9-1796232361.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "N960U",
-    "device": "Adreno__TM__630",
-    "timestamp": 1796228175,
-    "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-N960U-Adreno__TM__630-1796228175.json"
   }
 ]
