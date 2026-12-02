@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "motorola_one_hyper",
+    "device": "Adreno__TM__612",
+    "timestamp": 1796252759,
+    "filename": "Pro_Evolution_Soccer_2013-motorola-motorola_one_hyper-Adreno__TM__612-1796252759.json"
+  },
+  {
     "game": "Farming_Simulator_19",
     "manufacturer": "23129RA5FL",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "PowerVR_Rogue_GE8320",
     "timestamp": 1796220949,
     "filename": "Pro_Evolution_Soccer_2013-samsung-SM-T225-PowerVR_Rogue_GE8320-1796220949.json"
-  },
-  {
-    "game": "Euro_Truck_Simulator_2",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1796220591,
-    "filename": "Euro_Truck_Simulator_2-TECNO-TECNO_LH7n-Mali-G57_MC2-1796220591.json"
   }
 ]
