@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V",
+    "manufacturer": "NX1",
+    "device": "Adreno__TM__710",
+    "timestamp": 1796243098,
+    "filename": "Grand_Theft_Auto_V-HONOR-ALI-NX1-Adreno__TM__710-1796243098.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "G76",
     "timestamp": 1796202373,
     "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-G975F-Mali-G76-1796202373.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G615_MC2",
-    "timestamp": 1796201000,
-    "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-25080RABDG-Mali-G615_MC2-1796201000.json"
   }
 ]
