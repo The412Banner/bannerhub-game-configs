@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
+    "manufacturer": "Mali",
+    "device": "G77_MC9",
+    "timestamp": 1796232361,
+    "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-Xiaomi-21061110AG-Mali-G77_MC9-1796232361.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "N960U",
     "device": "Adreno__TM__630",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__610",
     "timestamp": 1796183250,
     "filename": "VirtualBox-7_2_22-175245-Win-vivo-V2154-Adreno__TM__610-1796183250.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G76",
-    "timestamp": 1796177972,
-    "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-G975F-Mali-G76-1796177972.json"
   }
 ]
