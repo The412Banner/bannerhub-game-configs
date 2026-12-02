@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "Mali",
+    "device": "G615_MC2",
+    "timestamp": 1796201000,
+    "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-25080RABDG-Mali-G615_MC2-1796201000.json"
+  },
+  {
     "game": "gta-sa",
     "manufacturer": "Mali",
     "device": "G51",
@@ -131,12 +138,5 @@
     "device": "Immortalis_MC12",
     "timestamp": 1796148497,
     "filename": "Anno-samsung-SM-X826B-Mali-G720-Immortalis_MC12-1796148497.json"
-  },
-  {
-    "game": "iw3mp",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1796146641,
-    "filename": "iw3mp-samsung-SM-A065F-Mali-G52_MC2-1796146641.json"
   }
 ]
