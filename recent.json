@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "T225",
+    "device": "PowerVR_Rogue_GE8320",
+    "timestamp": 1796220949,
+    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-T225-PowerVR_Rogue_GE8320-1796220949.json"
+  },
+  {
     "game": "Euro_Truck_Simulator_2",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "G57",
     "timestamp": 1796174069,
     "filename": "Titan_Souls_________________________________________________-Anbernic-RG556-Mali-G57-1796174069.json"
-  },
-  {
-    "game": "Garry_s_Mod",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1796170338,
-    "filename": "Garry_s_Mod-Xiaomi-2404ARN45A-Mali-G52_MC2-1796170338.json"
   }
 ]
