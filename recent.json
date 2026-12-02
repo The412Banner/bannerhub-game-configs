@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "Mali",
+    "device": "G76",
+    "timestamp": 1796177946,
+    "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-G975F-Mali-G76-1796177946.json"
+  },
+  {
     "game": "eFootball_PES_2021_SEASON_UPDATE",
     "manufacturer": "Mali",
     "device": "G720_MC7",
@@ -131,12 +138,5 @@
     "device": "ANGLE___Samsung_Xclipse_550__on_Vulkan_1_4_304_",
     "timestamp": 1796124163,
     "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A576B-ANGLE___Samsung_Xclipse_550__on_Vulkan_1_4_304_-1796124163.json"
-  },
-  {
-    "game": "Resident_Evil_5",
-    "manufacturer": "Mali",
-    "device": "G615_MC2",
-    "timestamp": 1796114122,
-    "filename": "Resident_Evil_5-vivo-V2403-Mali-G615_MC2-1796114122.json"
   }
 ]
