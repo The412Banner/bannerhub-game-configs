@@ -1,5 +1,12 @@
 [
   {
+    "game": "Slime_Rancher_2",
+    "manufacturer": "Mali",
+    "device": "G720_MC7",
+    "timestamp": 1796189360,
+    "filename": "Slime_Rancher_2-Xiaomi-2412DPC0AG-Mali-G720_MC7-1796189360.json"
+  },
+  {
     "game": "Sniper_Ghost_Warrior_2",
     "manufacturer": "RMX3363",
     "device": "Adreno__TM__642L",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__644",
     "timestamp": 1796130515,
     "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-Xiaomi-2210129SG-Adreno__TM__644-1796130515.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_IV_________________________________________",
-    "manufacturer": "G720",
-    "device": "Immortalis_MC12",
-    "timestamp": 1796128292,
-    "filename": "Grand_Theft_Auto_IV_________________________________________-samsung-SM-X820-Mali-G720-Immortalis_MC12-1796128292.json"
   }
 ]
