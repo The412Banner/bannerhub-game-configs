@@ -1,5 +1,12 @@
 [
   {
+    "game": "Sniper_Ghost_Warrior_2",
+    "manufacturer": "RMX3363",
+    "device": "Adreno__TM__642L",
+    "timestamp": 1796183412,
+    "filename": "Sniper_Ghost_Warrior_2-realme-RMX3363-Adreno__TM__642L-1796183412.json"
+  },
+  {
     "game": "VirtualBox-7_2_22-175245-Win",
     "manufacturer": "V2154",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "Immortalis_MC12",
     "timestamp": 1796128292,
     "filename": "Grand_Theft_Auto_IV_________________________________________-samsung-SM-X820-Mali-G720-Immortalis_MC12-1796128292.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "A576B",
-    "device": "ANGLE___Samsung_Xclipse_550__on_Vulkan_1_4_304_",
-    "timestamp": 1796124305,
-    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A576B-ANGLE___Samsung_Xclipse_550__on_Vulkan_1_4_304_-1796124305.json"
   }
 ]
