@@ -3,6 +3,13 @@
     "game": "gta-sa",
     "manufacturer": "Mali",
     "device": "G51",
+    "timestamp": 1796198966,
+    "filename": "gta-sa-HUAWEI-PPA-LX2-Mali-G51-1796198966.json"
+  },
+  {
+    "game": "gta-sa",
+    "manufacturer": "Mali",
+    "device": "G51",
     "timestamp": 1796198960,
     "filename": "gta-sa-HUAWEI-PPA-LX2-Mali-G51-1796198960.json"
   },
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1796146641,
     "filename": "iw3mp-samsung-SM-A065F-Mali-G52_MC2-1796146641.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1796140722,
-    "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-2310FPCA4G-Mali-G52_MC2-1796140722.json"
   }
 ]
