@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1796308329,
+    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A156M-Mali-G57_MC2-1796308329.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Mali",
     "device": "G720_MC8",
@@ -131,12 +138,5 @@
     "device": "ANGLE___Samsung_Xclipse_530__on_Vulkan_1_3_304_",
     "timestamp": 1796254011,
     "filename": "Gears_of_War-samsung-SM-A376B-ANGLE___Samsung_Xclipse_530__on_Vulkan_1_3_304_-1796254011.json"
-  },
-  {
-    "game": "Forza_Horizon_5",
-    "manufacturer": "Mali",
-    "device": "G68",
-    "timestamp": 1796253373,
-    "filename": "Forza_Horizon_5-samsung-SM-A256E-Mali-G68-1796253373.json"
   }
 ]
