@@ -1,5 +1,12 @@
 [
   {
+    "game": "God_of_War",
+    "manufacturer": "G925",
+    "device": "Immortalis_MC12",
+    "timestamp": 1796304594,
+    "filename": "God_of_War-vivo-V2507A-Mali-G925-Immortalis_MC12-1796304594.json"
+  },
+  {
     "game": "the-hunter",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__610",
     "timestamp": 1796251809,
     "filename": "Farming_Simulator_19-Xiaomi-23129RA5FL-Adreno__TM__610-1796251809.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "motorola_one_hyper",
-    "device": "Adreno__TM__612",
-    "timestamp": 1796250614,
-    "filename": "Pro_Evolution_Soccer_2013-motorola-motorola_one_hyper-Adreno__TM__612-1796250614.json"
   }
 ]
