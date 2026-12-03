@@ -1,5 +1,12 @@
 [
   {
+    "game": "Alan_Wake",
+    "manufacturer": "RMX5090",
+    "device": "Adreno__TM__830",
+    "timestamp": 1796334781,
+    "filename": "Alan_Wake-realme-RMX5090-Adreno__TM__830-1796334781.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "A556E",
     "device": "ANGLE___Samsung_Xclipse_530__on_Vulkan_1_3_279_",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1796280466,
     "filename": "Grand_Theft_Auto_V_Legacy-TECNO-TECNO_CL6-Mali-G57_MC2-1796280466.json"
-  },
-  {
-    "game": "Race_Max_Pro",
-    "manufacturer": "CPH2819",
-    "device": "Adreno__TM__610",
-    "timestamp": 1796270076,
-    "filename": "Race_Max_Pro-OPPO-CPH2819-Adreno__TM__610-1796270076.json"
   }
 ]
