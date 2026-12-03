@@ -1,5 +1,12 @@
 [
   {
+    "game": "Bully",
+    "manufacturer": "M2102J20SG",
+    "device": "Adreno__TM__640",
+    "timestamp": 1796266010,
+    "filename": "Bully-Xiaomi-M2102J20SG-Adreno__TM__640-1796266010.json"
+  },
+  {
     "game": "Gears_of_War",
     "manufacturer": "A376B",
     "device": "ANGLE___Samsung_Xclipse_530__on_Vulkan_1_3_304_",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1796237070,
     "filename": "Resident_Evil_3__Raccoon_City_Demo_-TCL-9185W-Mali-G57_MC2-1796237070.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "A525F",
-    "device": "Adreno__TM__618",
-    "timestamp": 1796237013,
-    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A525F-Adreno__TM__618-1796237013.json"
   }
 ]
