@@ -1,5 +1,12 @@
 [
   {
+    "game": "Gears_of_War",
+    "manufacturer": "A376B",
+    "device": "ANGLE___Samsung_Xclipse_530__on_Vulkan_1_3_304_",
+    "timestamp": 1796265110,
+    "filename": "Gears_of_War-samsung-SM-A376B-ANGLE___Samsung_Xclipse_530__on_Vulkan_1_3_304_-1796265110.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Mali",
     "device": "G720_MC7",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__618",
     "timestamp": 1796237013,
     "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A525F-Adreno__TM__618-1796237013.json"
-  },
-  {
-    "game": "Resident_Evil_Village",
-    "manufacturer": "NP06J",
-    "device": "Adreno__TM__840",
-    "timestamp": 1796233125,
-    "filename": "Resident_Evil_Village-nubia-NP06J-Adreno__TM__840-1796233125.json"
   }
 ]
