@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "RMX3461",
+    "device": "Adreno__TM__642L",
+    "timestamp": 1796296965,
+    "filename": "Grand_Theft_Auto_V_Legacy-realme-RMX3461-Adreno__TM__642L-1796296965.json"
+  },
+  {
     "game": "unins000",
     "manufacturer": "23043RP34G",
     "device": "Adreno__TM__650",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__619",
     "timestamp": 1796249610,
     "filename": "Pro_Evolution_Soccer_2013-samsung-SM-X216B-Adreno__TM__619-1796249610.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1796246150,
-    "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-A175F-Mali-G57_MC2-1796246150.json"
   }
 ]
