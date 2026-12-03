@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "Mali",
+    "device": "G720_MC8",
+    "timestamp": 1796307810,
+    "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-2511FPC34I-Mali-G720_MC8-1796307810.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy___",
     "manufacturer": "Mali",
     "device": "G615_MC2",
@@ -131,12 +138,5 @@
     "device": "G68",
     "timestamp": 1796253373,
     "filename": "Forza_Horizon_5-samsung-SM-A256E-Mali-G68-1796253373.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "motorola_one_hyper",
-    "device": "Adreno__TM__612",
-    "timestamp": 1796252970,
-    "filename": "Pro_Evolution_Soccer_2013-motorola-motorola_one_hyper-Adreno__TM__612-1796252970.json"
   }
 ]
