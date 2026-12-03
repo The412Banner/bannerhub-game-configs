@@ -1,5 +1,12 @@
 [
   {
+    "game": "Race_Max_Pro",
+    "manufacturer": "CPH2819",
+    "device": "Adreno__TM__610",
+    "timestamp": 1796270076,
+    "filename": "Race_Max_Pro-OPPO-CPH2819-Adreno__TM__610-1796270076.json"
+  },
+  {
     "game": "Bully",
     "manufacturer": "M2102J20SG",
     "device": "Adreno__TM__640",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__610",
     "timestamp": 1796239810,
     "filename": "CarX_Drift_Racing_Online-OPPO-CPH2819-Adreno__TM__610-1796239810.json"
-  },
-  {
-    "game": "Resident_Evil_3__Raccoon_City_Demo_",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1796237070,
-    "filename": "Resident_Evil_3__Raccoon_City_Demo_-TCL-9185W-Mali-G57_MC2-1796237070.json"
   }
 ]
