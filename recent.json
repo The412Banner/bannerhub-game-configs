@@ -1,6 +1,13 @@
 [
   {
     "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "W09",
+    "device": "Adreno__TM__610",
+    "timestamp": 1796289033,
+    "filename": "Grand_Theft_Auto_V_Legacy-HONOR-ELN-W09-Adreno__TM__610-1796289033.json"
+  },
+  {
+    "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Mali",
     "device": "G610_MC6",
     "timestamp": 1796286811,
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__830",
     "timestamp": 1796243553,
     "filename": "Tomb_Raider-samsung-SM-S931B-Adreno__TM__830-1796243553.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V",
-    "manufacturer": "NX1",
-    "device": "Adreno__TM__710",
-    "timestamp": 1796243098,
-    "filename": "Grand_Theft_Auto_V-HONOR-ALI-NX1-Adreno__TM__710-1796243098.json"
   }
 ]
