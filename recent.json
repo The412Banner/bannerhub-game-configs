@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1796315108,
+    "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-2312FPCA6G-Mali-G57_MC2-1796315108.json"
+  },
+  {
     "game": "Battlefield__Bad_Company_2_Vietnam",
     "manufacturer": "Mali",
     "device": "G615_MC2",
@@ -131,12 +138,5 @@
     "device": "G720_MC7",
     "timestamp": 1796262385,
     "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-2412DPC0AG-Mali-G720_MC7-1796262385.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "motorola_one_hyper",
-    "device": "Adreno__TM__612",
-    "timestamp": 1796254412,
-    "filename": "Pro_Evolution_Soccer_2013-motorola-motorola_one_hyper-Adreno__TM__612-1796254412.json"
   }
 ]
