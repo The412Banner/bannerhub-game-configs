@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1796280466,
+    "filename": "Grand_Theft_Auto_V_Legacy-TECNO-TECNO_CL6-Mali-G57_MC2-1796280466.json"
+  },
+  {
     "game": "Race_Max_Pro",
     "manufacturer": "CPH2819",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "G78",
     "timestamp": 1796240753,
     "filename": "Pro_Evolution_Soccer_2013-samsung-SM-G990E-Mali-G78-1796240753.json"
-  },
-  {
-    "game": "CarX_Drift_Racing_Online",
-    "manufacturer": "CPH2819",
-    "device": "Adreno__TM__610",
-    "timestamp": 1796239810,
-    "filename": "CarX_Drift_Racing_Online-OPPO-CPH2819-Adreno__TM__610-1796239810.json"
   }
 ]
