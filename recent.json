@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "A556E",
+    "device": "ANGLE___Samsung_Xclipse_530__on_Vulkan_1_3_279_",
+    "timestamp": 1796329034,
+    "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-A556E-ANGLE___Samsung_Xclipse_530__on_Vulkan_1_3_279_-1796329034.json"
+  },
+  {
     "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
     "manufacturer": "Mali",
     "device": "G57",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__640",
     "timestamp": 1796266010,
     "filename": "Bully-Xiaomi-M2102J20SG-Adreno__TM__640-1796266010.json"
-  },
-  {
-    "game": "Gears_of_War",
-    "manufacturer": "A376B",
-    "device": "ANGLE___Samsung_Xclipse_530__on_Vulkan_1_3_304_",
-    "timestamp": 1796265110,
-    "filename": "Gears_of_War-samsung-SM-A376B-ANGLE___Samsung_Xclipse_530__on_Vulkan_1_3_304_-1796265110.json"
   }
 ]
