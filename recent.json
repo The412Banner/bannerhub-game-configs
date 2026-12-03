@@ -1,5 +1,12 @@
 [
   {
+    "game": "the-hunter",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1796297272,
+    "filename": "the-hunter-TECNO-TECNO_CK7n-Mali-G57_MC2-1796297272.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "RMX3461",
     "device": "Adreno__TM__642L",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__612",
     "timestamp": 1796250614,
     "filename": "Pro_Evolution_Soccer_2013-motorola-motorola_one_hyper-Adreno__TM__612-1796250614.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "X216B",
-    "device": "Adreno__TM__619",
-    "timestamp": 1796249610,
-    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-X216B-Adreno__TM__619-1796249610.json"
   }
 ]
