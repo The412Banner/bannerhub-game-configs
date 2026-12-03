@@ -1,5 +1,12 @@
 [
   {
+    "game": "Battlefield__Bad_Company_2_Vietnam",
+    "manufacturer": "Mali",
+    "device": "G615_MC2",
+    "timestamp": 1796314372,
+    "filename": "Battlefield__Bad_Company_2_Vietnam-Xiaomi-24095PCADG-Mali-G615_MC2-1796314372.json"
+  },
+  {
     "game": "unins000",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__612",
     "timestamp": 1796254412,
     "filename": "Pro_Evolution_Soccer_2013-motorola-motorola_one_hyper-Adreno__TM__612-1796254412.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "motorola_one_hyper",
-    "device": "Adreno__TM__612",
-    "timestamp": 1796254396,
-    "filename": "Pro_Evolution_Soccer_2013-motorola-motorola_one_hyper-Adreno__TM__612-1796254396.json"
   }
 ]
