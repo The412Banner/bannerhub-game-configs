@@ -1,5 +1,12 @@
 [
   {
+    "game": "TheAmazingSpider-Man",
+    "manufacturer": "Mali",
+    "device": "G68",
+    "timestamp": 1796424379,
+    "filename": "TheAmazingSpider-Man-samsung-SM-A356B-Mali-G68-1796424379.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "8",
     "device": "256",
@@ -131,12 +138,5 @@
     "device": "ANGLE___Samsung_Xclipse_550__on_Vulkan_1_4_304_",
     "timestamp": 1796385175,
     "filename": "Batman_Arkham_Asylum_GOTY___________________________________-samsung-SM-A576B-ANGLE___Samsung_Xclipse_550__on_Vulkan_1_4_304_-1796385175.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G615_MC6",
-    "timestamp": 1796384898,
-    "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-2311DRK48G-Mali-G615_MC6-1796384898.json"
   }
 ]
