@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "Mali",
+    "device": "G76_MC4",
+    "timestamp": 1796409744,
+    "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-Redmi_Note_8_Pro-Mali-G76_MC4-1796409744.json"
+  },
+  {
     "game": "BootstrapPackagedGame",
     "manufacturer": "2510EPC8BG",
     "device": "Adreno__TM__810",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__830",
     "timestamp": 1796373935,
     "filename": "Red_Dead_Redemption-samsung-SM-S931B-Adreno__TM__830-1796373935.json"
-  },
-  {
-    "game": "MotoGP_24",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1796373797,
-    "filename": "MotoGP_24-HONOR-CRT-NX1-Mali-G57_MC2-1796373797.json"
   }
 ]
