@@ -1,5 +1,12 @@
 [
   {
+    "game": "Race_Max_Pro",
+    "manufacturer": "CPH2819",
+    "device": "Adreno__TM__610",
+    "timestamp": 1796342588,
+    "filename": "Race_Max_Pro-OPPO-CPH2819-Adreno__TM__610-1796342588.json"
+  },
+  {
     "game": "Mall_Simulator__Prologue",
     "manufacturer": "CPH2819",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1796297272,
     "filename": "the-hunter-TECNO-TECNO_CK7n-Mali-G57_MC2-1796297272.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "RMX3461",
-    "device": "Adreno__TM__642L",
-    "timestamp": 1796296965,
-    "filename": "Grand_Theft_Auto_V_Legacy-realme-RMX3461-Adreno__TM__642L-1796296965.json"
   }
 ]
