@@ -1,5 +1,12 @@
 [
   {
+    "game": "BootstrapPackagedGame",
+    "manufacturer": "2510EPC8BG",
+    "device": "Adreno__TM__810",
+    "timestamp": 1796409438,
+    "filename": "BootstrapPackagedGame-Xiaomi-2510EPC8BG-Adreno__TM__810-1796409438.json"
+  },
+  {
     "game": "Bloody_Knuckles_Street_Boxing",
     "manufacturer": "Mali",
     "device": "G615_MC2",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1796373797,
     "filename": "MotoGP_24-HONOR-CRT-NX1-Mali-G57_MC2-1796373797.json"
-  },
-  {
-    "game": "MotoGP_24",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1796373704,
-    "filename": "MotoGP_24-HONOR-CRT-NX1-Mali-G57_MC2-1796373704.json"
   }
 ]
