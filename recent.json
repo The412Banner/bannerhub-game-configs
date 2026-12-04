@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "A556E",
+    "device": "ANGLE___Samsung_Xclipse_530__on_Vulkan_1_3_279_",
+    "timestamp": 1796389374,
+    "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-A556E-ANGLE___Samsung_Xclipse_530__on_Vulkan_1_3_279_-1796389374.json"
+  },
+  {
     "game": "Batman_Arkham_Asylum_GOTY___________________________________",
     "manufacturer": "A576B",
     "device": "ANGLE___Samsung_Xclipse_550__on_Vulkan_1_4_304_",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__610",
     "timestamp": 1796342182,
     "filename": "Mall_Simulator__Prologue-OPPO-CPH2819-Adreno__TM__610-1796342182.json"
-  },
-  {
-    "game": "Microsoft__Windows__Operating_System",
-    "manufacturer": "2509ARPBDG",
-    "device": "Adreno__TM__810",
-    "timestamp": 1796341600,
-    "filename": "Microsoft__Windows__Operating_System-Xiaomi-2509ARPBDG-Adreno__TM__810-1796341600.json"
   }
 ]
