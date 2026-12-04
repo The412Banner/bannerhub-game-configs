@@ -1,5 +1,12 @@
 [
   {
+    "game": "GTA_VI",
+    "manufacturer": "23113RKC6G",
+    "device": "Adreno__TM__740",
+    "timestamp": 1796396426,
+    "filename": "GTA_VI-Xiaomi-23113RKC6G-Adreno__TM__740-1796396426.json"
+  },
+  {
     "game": "Mafia_II__Classic_",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "G68",
     "timestamp": 1796347115,
     "filename": "The_Amazing_Spider_Man______________________________________-samsung-SM-A356B-Mali-G68-1796347115.json"
-  },
-  {
-    "game": "Resident_Evil_6",
-    "manufacturer": "2201116SG",
-    "device": "Adreno__TM__619",
-    "timestamp": 1796346647,
-    "filename": "Resident_Evil_6-Xiaomi-2201116SG-Adreno__TM__619-1796346647.json"
   }
 ]
