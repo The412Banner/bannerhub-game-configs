@@ -1,5 +1,12 @@
 [
   {
+    "game": "Resident_Evil_7_Biohazard",
+    "manufacturer": "Mali",
+    "device": "G720_MC8",
+    "timestamp": 1796343293,
+    "filename": "Resident_Evil_7_Biohazard-Xiaomi-2511FPC34G-Mali-G720_MC8-1796343293.json"
+  },
+  {
     "game": "Race_Max_Pro",
     "manufacturer": "CPH2819",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "Immortalis_MC12",
     "timestamp": 1796304594,
     "filename": "God_of_War-vivo-V2507A-Mali-G925-Immortalis_MC12-1796304594.json"
-  },
-  {
-    "game": "the-hunter",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1796297272,
-    "filename": "the-hunter-TECNO-TECNO_CK7n-Mali-G57_MC2-1796297272.json"
   }
 ]
