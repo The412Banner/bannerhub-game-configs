@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "Mali",
+    "device": "G76",
+    "timestamp": 1796346560,
+    "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-N975F-Mali-G76-1796346560.json"
+  },
+  {
     "game": "Resident_Evil_7_Biohazard",
     "manufacturer": "Mali",
     "device": "G720_MC8",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__650",
     "timestamp": 1796304691,
     "filename": "Crysis_2_-_Maximum_Edition-LENOVO-TB371FC-Adreno__TM__650-1796304691.json"
-  },
-  {
-    "game": "God_of_War",
-    "manufacturer": "G925",
-    "device": "Immortalis_MC12",
-    "timestamp": 1796304594,
-    "filename": "God_of_War-vivo-V2507A-Mali-G925-Immortalis_MC12-1796304594.json"
   }
 ]
