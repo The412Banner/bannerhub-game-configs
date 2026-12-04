@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "Mali",
+    "device": "G615_MC6",
+    "timestamp": 1796384898,
+    "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-2311DRK48G-Mali-G615_MC6-1796384898.json"
+  },
+  {
     "game": "No__I_m_not_a_Human",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__810",
     "timestamp": 1796341588,
     "filename": "PRO_EVOLUTION_SOCCER_2018-Xiaomi-2509ARPBDG-Adreno__TM__810-1796341588.json"
-  },
-  {
-    "game": "PRO_EVOLUTION_SOCCER_2018",
-    "manufacturer": "2509ARPBDG",
-    "device": "Adreno__TM__810",
-    "timestamp": 1796341363,
-    "filename": "PRO_EVOLUTION_SOCCER_2018-Xiaomi-2509ARPBDG-Adreno__TM__810-1796341363.json"
   }
 ]
