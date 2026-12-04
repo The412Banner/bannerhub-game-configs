@@ -1,5 +1,12 @@
 [
   {
+    "game": "THE_KING_OF_FIGHTERS_XIII_GLOBAL_MATCH",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1796397383,
+    "filename": "THE_KING_OF_FIGHTERS_XIII_GLOBAL_MATCH-HONOR-LAB-LX1-Mali-G52_MC2-1796397383.json"
+  },
+  {
     "game": "GTA_VI",
     "manufacturer": "23113RKC6G",
     "device": "Adreno__TM__740",
@@ -131,12 +138,5 @@
     "device": "G68",
     "timestamp": 1796347158,
     "filename": "The_Amazing_Spider_Man______________________________________-samsung-SM-A356B-Mali-G68-1796347158.json"
-  },
-  {
-    "game": "The_Amazing_Spider_Man______________________________________",
-    "manufacturer": "Mali",
-    "device": "G68",
-    "timestamp": 1796347115,
-    "filename": "The_Amazing_Spider_Man______________________________________-samsung-SM-A356B-Mali-G68-1796347115.json"
   }
 ]
