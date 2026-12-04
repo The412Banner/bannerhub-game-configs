@@ -1,5 +1,12 @@
 [
   {
+    "game": "Red_Dead_Redemption",
+    "manufacturer": "S931B",
+    "device": "Adreno__TM__830",
+    "timestamp": 1796373935,
+    "filename": "Red_Dead_Redemption-samsung-SM-S931B-Adreno__TM__830-1796373935.json"
+  },
+  {
     "game": "MotoGP_24",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__830",
     "timestamp": 1796334781,
     "filename": "Alan_Wake-realme-RMX5090-Adreno__TM__830-1796334781.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "A556E",
-    "device": "ANGLE___Samsung_Xclipse_530__on_Vulkan_1_3_279_",
-    "timestamp": 1796329173,
-    "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-A556E-ANGLE___Samsung_Xclipse_530__on_Vulkan_1_3_279_-1796329173.json"
   }
 ]
