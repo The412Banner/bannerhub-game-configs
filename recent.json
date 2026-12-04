@@ -1,5 +1,12 @@
 [
   {
+    "game": "The_Not-Deer_Stew",
+    "manufacturer": "CPH2059",
+    "device": "Adreno__TM__610",
+    "timestamp": 1796392882,
+    "filename": "The_Not-Deer_Stew-OPPO-CPH2059-Adreno__TM__610-1796392882.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "A556E",
     "device": "ANGLE___Samsung_Xclipse_530__on_Vulkan_1_3_279_",
@@ -131,12 +138,5 @@
     "device": "G720_MC8",
     "timestamp": 1796343293,
     "filename": "Resident_Evil_7_Biohazard-Xiaomi-2511FPC34G-Mali-G720_MC8-1796343293.json"
-  },
-  {
-    "game": "Race_Max_Pro",
-    "manufacturer": "CPH2819",
-    "device": "Adreno__TM__610",
-    "timestamp": 1796342588,
-    "filename": "Race_Max_Pro-OPPO-CPH2819-Adreno__TM__610-1796342588.json"
   }
 ]
