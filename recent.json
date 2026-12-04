@@ -1,5 +1,12 @@
 [
   {
+    "game": "TheAmazingSpider-Man",
+    "manufacturer": "Mali",
+    "device": "G68",
+    "timestamp": 1796421680,
+    "filename": "TheAmazingSpider-Man-samsung-SM-A356B-Mali-G68-1796421680.json"
+  },
+  {
     "game": "God_of_War",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1796384869,
     "filename": "No__I_m_not_a_Human-samsung-SM-A245F-Mali-G57_MC2-1796384869.json"
-  },
-  {
-    "game": "Fallout_4",
-    "manufacturer": "S938B",
-    "device": "Adreno__TM__830",
-    "timestamp": 1796381383,
-    "filename": "Fallout_4-samsung-SM-S938B-Adreno__TM__830-1796381383.json"
   }
 ]
