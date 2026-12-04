@@ -1,5 +1,12 @@
 [
   {
+    "game": "Mafia_II__Classic_",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1796395901,
+    "filename": "Mafia_II__Classic_-HONOR-LAB-LX1-Mali-G52_MC2-1796395901.json"
+  },
+  {
     "game": "PEAK",
     "manufacturer": "2405CRPFDG",
     "device": "Adreno__TM__710",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__619",
     "timestamp": 1796346647,
     "filename": "Resident_Evil_6-Xiaomi-2201116SG-Adreno__TM__619-1796346647.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G76",
-    "timestamp": 1796346560,
-    "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-N975F-Mali-G76-1796346560.json"
   }
 ]
