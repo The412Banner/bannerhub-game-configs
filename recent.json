@@ -1,5 +1,12 @@
 [
   {
+    "game": "Resident_Evil_7_Biohazard",
+    "manufacturer": "M2101K6G",
+    "device": "Adreno__TM__618",
+    "timestamp": 1796472739,
+    "filename": "Resident_Evil_7_Biohazard-Xiaomi-M2101K6G-Adreno__TM__618-1796472739.json"
+  },
+  {
     "game": "Sekiro___Shadows_Die_Twice_-_GOTY_Edition",
     "manufacturer": "25062RN2DE",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1796398930,
     "filename": "Grand_Theft_Auto_V_Legacy-TECNO-TECNO_KN4-Mali-G52_MC2-1796398930.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1796398923,
-    "filename": "Grand_Theft_Auto_V_Legacy-TECNO-TECNO_KN4-Mali-G52_MC2-1796398923.json"
   }
 ]
