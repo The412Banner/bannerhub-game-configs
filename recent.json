@@ -1,6 +1,13 @@
 [
   {
     "game": "Red_Dead_Redemption_2",
+    "manufacturer": "23122PCD1G",
+    "device": "Adreno__TM__710",
+    "timestamp": 1796507409,
+    "filename": "Red_Dead_Redemption_2-Xiaomi-23122PCD1G-Adreno__TM__710-1796507409.json"
+  },
+  {
+    "game": "Red_Dead_Redemption_2",
     "manufacturer": "VILLAON_V654L",
     "device": "PowerVR_Rogue_GE8322",
     "timestamp": 1796505058,
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__840",
     "timestamp": 1796476800,
     "filename": "Silver_Pines-vivo-I2501-Adreno__TM__840-1796476800.json"
-  },
-  {
-    "game": "Resident_Evil_7_Biohazard",
-    "manufacturer": "M2101K6G",
-    "device": "Adreno__TM__618",
-    "timestamp": 1796472739,
-    "filename": "Resident_Evil_7_Biohazard-Xiaomi-M2101K6G-Adreno__TM__618-1796472739.json"
   }
 ]
