@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
+    "manufacturer": "2109119DG",
+    "device": "Adreno__TM__642L",
+    "timestamp": 1796503219,
+    "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-Xiaomi-2109119DG-Adreno__TM__642L-1796503219.json"
+  },
+  {
     "game": "PES_2013",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__619",
     "timestamp": 1796456433,
     "filename": "Souls_of_the_Reaper_________________________________________-Xiaomi-2201116SG-Adreno__TM__619-1796456433.json"
-  },
-  {
-    "game": "GTA_V_Launcher",
-    "manufacturer": "24116RNC1I",
-    "device": "Adreno__TM__611",
-    "timestamp": 1796452762,
-    "filename": "GTA_V_Launcher-Xiaomi-24116RNC1I-Adreno__TM__611-1796452762.json"
   }
 ]
