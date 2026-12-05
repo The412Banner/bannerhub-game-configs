@@ -1,5 +1,12 @@
 [
   {
+    "game": "Sonic_Generations",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1796489078,
+    "filename": "Sonic_Generations-samsung-SM-A165M-Mali-G57_MC2-1796489078.json"
+  },
+  {
     "game": "Ice_Age_Continental_Drift-_Arctic_Games_____________________",
     "manufacturer": "Mali",
     "device": "G51",
@@ -131,12 +138,5 @@
     "device": "G68",
     "timestamp": 1796424379,
     "filename": "TheAmazingSpider-Man-samsung-SM-A356B-Mali-G68-1796424379.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "8",
-    "device": "256",
-    "timestamp": 1796424232,
-    "filename": "Pro_Evolution_Soccer_2013-motorola-moto_g54_5G-PowerVR_B-Series_BXM-8-256-1796424232.json"
   }
 ]
