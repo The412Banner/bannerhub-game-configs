@@ -1,5 +1,12 @@
 [
   {
+    "game": "GTA_V_Launcher",
+    "manufacturer": "24116RNC1I",
+    "device": "Adreno__TM__611",
+    "timestamp": 1796452762,
+    "filename": "GTA_V_Launcher-Xiaomi-24116RNC1I-Adreno__TM__611-1796452762.json"
+  },
+  {
     "game": "Celeste",
     "manufacturer": "moto_g32",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1796395901,
     "filename": "Mafia_II__Classic_-HONOR-LAB-LX1-Mali-G52_MC2-1796395901.json"
-  },
-  {
-    "game": "PEAK",
-    "manufacturer": "2405CRPFDG",
-    "device": "Adreno__TM__710",
-    "timestamp": 1796392948,
-    "filename": "PEAK-Xiaomi-2405CRPFDG-Adreno__TM__710-1796392948.json"
   }
 ]
