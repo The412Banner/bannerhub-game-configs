@@ -1,5 +1,12 @@
 [
   {
+    "game": "Red_Dead_Redemption_2",
+    "manufacturer": "VILLAON_V654L",
+    "device": "PowerVR_Rogue_GE8322",
+    "timestamp": 1796505058,
+    "filename": "Red_Dead_Redemption_2-VILLAON-VILLAON_V654L-PowerVR_Rogue_GE8322-1796505058.json"
+  },
+  {
     "game": "God_of_War",
     "manufacturer": "VILLAON_V654L",
     "device": "PowerVR_Rogue_GE8322",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__618",
     "timestamp": 1796472739,
     "filename": "Resident_Evil_7_Biohazard-Xiaomi-M2101K6G-Adreno__TM__618-1796472739.json"
-  },
-  {
-    "game": "Sekiro___Shadows_Die_Twice_-_GOTY_Edition",
-    "manufacturer": "25062RN2DE",
-    "device": "Adreno__TM__610",
-    "timestamp": 1796468820,
-    "filename": "Sekiro___Shadows_Die_Twice_-_GOTY_Edition-Xiaomi-25062RN2DE-Adreno__TM__610-1796468820.json"
   }
 ]
