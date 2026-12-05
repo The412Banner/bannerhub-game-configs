@@ -1,5 +1,12 @@
 [
   {
+    "game": "God_of_War",
+    "manufacturer": "VILLAON_V654L",
+    "device": "PowerVR_Rogue_GE8322",
+    "timestamp": 1796504975,
+    "filename": "God_of_War-VILLAON-VILLAON_V654L-PowerVR_Rogue_GE8322-1796504975.json"
+  },
+  {
     "game": "God_of_War_Ragnar_k",
     "manufacturer": "VILLAON_V654L",
     "device": "PowerVR_Rogue_GE8322",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__610",
     "timestamp": 1796468820,
     "filename": "Sekiro___Shadows_Die_Twice_-_GOTY_Edition-Xiaomi-25062RN2DE-Adreno__TM__610-1796468820.json"
-  },
-  {
-    "game": "BIOHAZARD_7_resident_evil",
-    "manufacturer": "Mali",
-    "device": "G615_MC6",
-    "timestamp": 1796461096,
-    "filename": "BIOHAZARD_7_resident_evil-Xiaomi-2406APNFAG-Mali-G615_MC6-1796461096.json"
   }
 ]
