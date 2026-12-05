@@ -1,5 +1,12 @@
 [
   {
+    "game": "Celeste",
+    "manufacturer": "moto_g32",
+    "device": "Adreno__TM__610",
+    "timestamp": 1796443771,
+    "filename": "Celeste-motorola-moto_g32-Adreno__TM__610-1796443771.json"
+  },
+  {
     "game": "Russian_Fishing_4",
     "manufacturer": "Mali",
     "device": "G615_MC6",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__710",
     "timestamp": 1796392948,
     "filename": "PEAK-Xiaomi-2405CRPFDG-Adreno__TM__710-1796392948.json"
-  },
-  {
-    "game": "The_Not-Deer_Stew",
-    "manufacturer": "CPH2059",
-    "device": "Adreno__TM__610",
-    "timestamp": 1796392882,
-    "filename": "The_Not-Deer_Stew-OPPO-CPH2059-Adreno__TM__610-1796392882.json"
   }
 ]
