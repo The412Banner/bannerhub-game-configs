@@ -1,5 +1,12 @@
 [
   {
+    "game": "Ice_Age_Continental_Drift-_Arctic_Games_____________________",
+    "manufacturer": "Mali",
+    "device": "G51",
+    "timestamp": 1796486046,
+    "filename": "Ice_Age_Continental_Drift-_Arctic_Games_____________________-HUAWEI-LRA-LX1-Mali-G51-1796486046.json"
+  },
+  {
     "game": "Red_Dead_Redemption_2",
     "manufacturer": "25053PC47G",
     "device": "Adreno__TM__825",
@@ -131,12 +138,5 @@
     "device": "256",
     "timestamp": 1796424232,
     "filename": "Pro_Evolution_Soccer_2013-motorola-moto_g54_5G-PowerVR_B-Series_BXM-8-256-1796424232.json"
-  },
-  {
-    "game": "TheAmazingSpider-Man",
-    "manufacturer": "Mali",
-    "device": "G68",
-    "timestamp": 1796421680,
-    "filename": "TheAmazingSpider-Man-samsung-SM-A356B-Mali-G68-1796421680.json"
   }
 ]
