@@ -1,5 +1,12 @@
 [
   {
+    "game": "Need_for_Speed__Heat",
+    "manufacturer": "I2405",
+    "device": "Adreno__TM__825",
+    "timestamp": 1796491231,
+    "filename": "Need_for_Speed__Heat-vivo-I2405-Adreno__TM__825-1796491231.json"
+  },
+  {
     "game": "Sonic_Generations",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__830",
     "timestamp": 1796438727,
     "filename": "DRAGON_QUEST_MONSTERS__The_Withered_World-ayn-Odin3-Adreno__TM__830-1796438727.json"
-  },
-  {
-    "game": "TheAmazingSpider-Man",
-    "manufacturer": "Mali",
-    "device": "G68",
-    "timestamp": 1796424379,
-    "filename": "TheAmazingSpider-Man-samsung-SM-A356B-Mali-G68-1796424379.json"
   }
 ]
