@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1796585155,
+    "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-Xiaomi-2310FPCA4I-Mali-G52_MC2-1796585155.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__825",
     "timestamp": 1796534174,
     "filename": "_________________________________100___-OPPO-PLE110-Adreno__TM__825-1796534174.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1796529174,
-    "filename": "Pro_Evolution_Soccer_2013-Xiaomi-25078RA3EE-Mali-G52_MC2-1796529174.json"
   }
 ]
