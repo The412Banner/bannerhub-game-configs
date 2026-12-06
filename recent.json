@@ -1,6 +1,13 @@
 [
   {
     "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1796540113,
+    "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-A165F-Mali-G57_MC2-1796540113.json"
+  },
+  {
+    "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "V2339",
     "device": "Adreno__TM__710",
     "timestamp": 1796534522,
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__825",
     "timestamp": 1796485467,
     "filename": "Red_Dead_Redemption_2-Xiaomi-25053PC47G-Adreno__TM__825-1796485467.json"
-  },
-  {
-    "game": "GSE",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1796484383,
-    "filename": "GSE-Xiaomi-23117RA68G-Mali-G57_MC2-1796484383.json"
   }
 ]
