@@ -3,6 +3,13 @@
     "game": "TLKOE",
     "manufacturer": "Mali",
     "device": "G57_MC2",
+    "timestamp": 1796587978,
+    "filename": "TLKOE-samsung-SM-X110-Mali-G57_MC2-1796587978.json"
+  },
+  {
+    "game": "TLKOE",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
     "timestamp": 1796587972,
     "filename": "TLKOE-samsung-SM-X110-Mali-G57_MC2-1796587972.json"
   },
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__825",
     "timestamp": 1796545210,
     "filename": "PRO_EVOLUTION_SOCCER_2018-Xiaomi-25053PC47G-Adreno__TM__825-1796545210.json"
-  },
-  {
-    "game": "The_Sinking_City_2",
-    "manufacturer": "AN00",
-    "device": "Adreno__TM__850",
-    "timestamp": 1796541417,
-    "filename": "The_Sinking_City_2-HONOR-BRM-AN00-Adreno__TM__850-1796541417.json"
   }
 ]
