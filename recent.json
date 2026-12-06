@@ -1,5 +1,12 @@
 [
   {
+    "game": "Euro_Truck_Simulator_2",
+    "manufacturer": "Mali",
+    "device": "G68",
+    "timestamp": 1796592278,
+    "filename": "Euro_Truck_Simulator_2-samsung-SM-A266M-Mali-G68-1796592278.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "G720_MC8",
     "timestamp": 1796554085,
     "filename": "Prototype_-Xiaomi-2511FPC34G-Mali-G720_MC8-1796554085.json"
-  },
-  {
-    "game": "PRO_EVOLUTION_SOCCER_2018",
-    "manufacturer": "25053PC47G",
-    "device": "Adreno__TM__825",
-    "timestamp": 1796550210,
-    "filename": "PRO_EVOLUTION_SOCCER_2018-Xiaomi-25053PC47G-Adreno__TM__825-1796550210.json"
   }
 ]
