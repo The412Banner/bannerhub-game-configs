@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1796580903,
+    "filename": "Pro_Evolution_Soccer_2013-Xiaomi-23106RN0DA-Mali-G52_MC2-1796580903.json"
+  },
+  {
     "game": "sonic-1-2-3-rom",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1796529174,
     "filename": "Pro_Evolution_Soccer_2013-Xiaomi-25078RA3EE-Mali-G52_MC2-1796529174.json"
-  },
-  {
-    "game": "The_Last_of_Us__Part_II_Remastered",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1796519850,
-    "filename": "The_Last_of_Us__Part_II_Remastered-Xiaomi-22041219G-Mali-G57_MC2-1796519850.json"
   }
 ]
