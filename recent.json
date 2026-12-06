@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "23129RA5FL",
+    "device": "Adreno__TM__610",
+    "timestamp": 1796576593,
+    "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-23129RA5FL-Adreno__TM__610-1796576593.json"
+  },
+  {
     "game": "BootstrapPackagedGame",
     "manufacturer": "Mali",
     "device": "G720_MC7",
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1796511778,
     "filename": "Microsoft__Windows__Operating_System-realme-RMX3710-Mali-G52_MC2-1796511778.json"
-  },
-  {
-    "game": "Red_Dead_Redemption_2",
-    "manufacturer": "23122PCD1G",
-    "device": "Adreno__TM__710",
-    "timestamp": 1796507409,
-    "filename": "Red_Dead_Redemption_2-Xiaomi-23122PCD1G-Adreno__TM__710-1796507409.json"
   }
 ]
