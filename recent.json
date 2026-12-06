@@ -1,5 +1,12 @@
 [
   {
+    "game": "PlayGTAV",
+    "manufacturer": "Mali",
+    "device": "G52",
+    "timestamp": 1796587585,
+    "filename": "PlayGTAV-samsung-SM-M127F-Mali-G52-1796587585.json"
+  },
+  {
     "game": "_____________________________________1___________",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1796540113,
     "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-A165F-Mali-G57_MC2-1796540113.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "V2339",
-    "device": "Adreno__TM__710",
-    "timestamp": 1796534522,
-    "filename": "Grand_Theft_Auto_V_Legacy-vivo-V2339-Adreno__TM__710-1796534522.json"
   }
 ]
