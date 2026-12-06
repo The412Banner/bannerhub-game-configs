@@ -1,5 +1,12 @@
 [
   {
+    "game": "The_Sinking_City_2",
+    "manufacturer": "AN00",
+    "device": "Adreno__TM__850",
+    "timestamp": 1796541417,
+    "filename": "The_Sinking_City_2-HONOR-BRM-AN00-Adreno__TM__850-1796541417.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__825",
     "timestamp": 1796485616,
     "filename": "Red_Dead_Redemption_2-Xiaomi-25053PC47G-Adreno__TM__825-1796485616.json"
-  },
-  {
-    "game": "Red_Dead_Redemption_2",
-    "manufacturer": "25053PC47G",
-    "device": "Adreno__TM__825",
-    "timestamp": 1796485467,
-    "filename": "Red_Dead_Redemption_2-Xiaomi-25053PC47G-Adreno__TM__825-1796485467.json"
   }
 ]
