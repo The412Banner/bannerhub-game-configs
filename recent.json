@@ -1,5 +1,12 @@
 [
   {
+    "game": "sonic-1-2-3-rom",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1796578054,
+    "filename": "sonic-1-2-3-rom-realme-RMX3910-Mali-G52_MC2-1796578054.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "23129RA5FL",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1796519850,
     "filename": "The_Last_of_Us__Part_II_Remastered-Xiaomi-22041219G-Mali-G57_MC2-1796519850.json"
-  },
-  {
-    "game": "Microsoft__Windows__Operating_System",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1796511778,
-    "filename": "Microsoft__Windows__Operating_System-realme-RMX3710-Mali-G52_MC2-1796511778.json"
   }
 ]
