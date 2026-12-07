@@ -1,5 +1,12 @@
 [
   {
+    "game": "Resident_Evil_4",
+    "manufacturer": "F976B",
+    "device": "Adreno__TM__840",
+    "timestamp": 1796651315,
+    "filename": "Resident_Evil_4-samsung-SM-F976B-Adreno__TM__840-1796651315.json"
+  },
+  {
     "game": "Outlast_2",
     "manufacturer": "2312DRA50G",
     "device": "Adreno__TM__710",
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1796605580,
     "filename": "shadPS4-realme-RMX3710-Mali-G52_MC2-1796605580.json"
-  },
-  {
-    "game": "Driver",
-    "manufacturer": "Mali",
-    "device": "G615_MC6",
-    "timestamp": 1796598822,
-    "filename": "Driver-TECNO-TECNO_LJ9-Mali-G615_MC6-1796598822.json"
   }
 ]
