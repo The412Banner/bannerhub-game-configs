@@ -1,5 +1,12 @@
 [
   {
+    "game": "NBA_2K23",
+    "manufacturer": "NX9",
+    "device": "Adreno__TM__750",
+    "timestamp": 1796637677,
+    "filename": "NBA_2K23-HONOR-DNP-NX9-Adreno__TM__750-1796637677.json"
+  },
+  {
     "game": "Resident_Evil_2",
     "manufacturer": "24069PC21G",
     "device": "Adreno__TM__735",
@@ -131,12 +138,5 @@
     "device": "G52",
     "timestamp": 1796587585,
     "filename": "PlayGTAV-samsung-SM-M127F-Mali-G52-1796587585.json"
-  },
-  {
-    "game": "_____________________________________1___________",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1796587473,
-    "filename": "_____________________________________1___________-realme-RMX3630-Mali-G57_MC2-1796587473.json"
   }
 ]
