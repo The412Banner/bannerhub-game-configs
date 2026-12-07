@@ -1,5 +1,12 @@
 [
   {
+    "game": "Megabonk",
+    "manufacturer": "I2405",
+    "device": "Adreno__TM__825",
+    "timestamp": 1796652325,
+    "filename": "Megabonk-vivo-I2405-Adreno__TM__825-1796652325.json"
+  },
+  {
     "game": "Resident_Evil_4",
     "manufacturer": "F976B",
     "device": "Adreno__TM__840",
@@ -131,12 +138,5 @@
     "device": "G57",
     "timestamp": 1796609567,
     "filename": "Resident_Evil_7_Biohazard-realme-realme_C63-Mali-G57-1796609567.json"
-  },
-  {
-    "game": "shadPS4",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1796605580,
-    "filename": "shadPS4-realme-RMX3710-Mali-G52_MC2-1796605580.json"
   }
 ]
