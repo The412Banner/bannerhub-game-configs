@@ -1,5 +1,12 @@
 [
   {
+    "game": "Resident_Evil_7_Biohazard",
+    "manufacturer": "Mali",
+    "device": "G57",
+    "timestamp": 1796609567,
+    "filename": "Resident_Evil_7_Biohazard-realme-realme_C63-Mali-G57-1796609567.json"
+  },
+  {
     "game": "shadPS4",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__610",
     "timestamp": 1796572866,
     "filename": "BootstrapPackagedGame-vivo-V2247-Adreno__TM__610-1796572866.json"
-  },
-  {
-    "game": "BootstrapPackagedGame",
-    "manufacturer": "V2247",
-    "device": "Adreno__TM__610",
-    "timestamp": 1796572861,
-    "filename": "BootstrapPackagedGame-vivo-V2247-Adreno__TM__610-1796572861.json"
   }
 ]
