@@ -1,5 +1,12 @@
 [
   {
+    "game": "shadPS4",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1796605580,
+    "filename": "shadPS4-realme-RMX3710-Mali-G52_MC2-1796605580.json"
+  },
+  {
     "game": "Driver",
     "manufacturer": "Mali",
     "device": "G615_MC6",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__610",
     "timestamp": 1796572861,
     "filename": "BootstrapPackagedGame-vivo-V2247-Adreno__TM__610-1796572861.json"
-  },
-  {
-    "game": "Resident_Evil_6",
-    "manufacturer": "2201116SG",
-    "device": "Adreno__TM__619",
-    "timestamp": 1796562662,
-    "filename": "Resident_Evil_6-Xiaomi-2201116SG-Adreno__TM__619-1796562662.json"
   }
 ]
