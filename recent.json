@@ -1,5 +1,12 @@
 [
   {
+    "game": "rFactor",
+    "manufacturer": "Mali",
+    "device": "G78",
+    "timestamp": 1796617393,
+    "filename": "rFactor-samsung-SM-G991B-Mali-G78-1796617393.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "Mali",
     "device": "G76_MC4",
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1796578054,
     "filename": "sonic-1-2-3-rom-realme-RMX3910-Mali-G52_MC2-1796578054.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "23129RA5FL",
-    "device": "Adreno__TM__610",
-    "timestamp": 1796576593,
-    "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-23129RA5FL-Adreno__TM__610-1796576593.json"
   }
 ]
