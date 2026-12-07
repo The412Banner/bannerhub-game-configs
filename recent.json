@@ -1,5 +1,12 @@
 [
   {
+    "game": "Microsoft_R__DirectX_for_Windows_R_",
+    "manufacturer": "23021RAAEG",
+    "device": "Adreno__TM__610",
+    "timestamp": 1796644153,
+    "filename": "Microsoft_R__DirectX_for_Windows_R_-Xiaomi-23021RAAEG-Adreno__TM__610-1796644153.json"
+  },
+  {
     "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
     "manufacturer": "Mali",
     "device": "G68",
@@ -131,12 +138,5 @@
     "device": "G68",
     "timestamp": 1796592278,
     "filename": "Euro_Truck_Simulator_2-samsung-SM-A266M-Mali-G68-1796592278.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1796591492,
-    "filename": "Pro_Evolution_Soccer_2013-Xiaomi-2212ARNC4L-Mali-G52_MC2-1796591492.json"
   }
 ]
