@@ -1,5 +1,12 @@
 [
   {
+    "game": "Resident_Evil_2",
+    "manufacturer": "24069PC21G",
+    "device": "Adreno__TM__735",
+    "timestamp": 1796637448,
+    "filename": "Resident_Evil_2-Xiaomi-24069PC21G-Adreno__TM__735-1796637448.json"
+  },
+  {
     "game": "Resident_Evil_4",
     "manufacturer": "F976B",
     "device": "Adreno__TM__840",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1796587473,
     "filename": "_____________________________________1___________-realme-RMX3630-Mali-G57_MC2-1796587473.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1796585155,
-    "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-Xiaomi-2310FPCA4I-Mali-G52_MC2-1796585155.json"
   }
 ]
