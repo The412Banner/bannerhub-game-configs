@@ -1,5 +1,12 @@
 [
   {
+    "game": "Solo_Leveling_ARISE_OVERDRIVE",
+    "manufacturer": "23043RP34G",
+    "device": "Adreno__TM__650",
+    "timestamp": 1796663560,
+    "filename": "Solo_Leveling_ARISE_OVERDRIVE-Xiaomi-23043RP34G-Adreno__TM__650-1796663560.json"
+  },
+  {
     "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
     "manufacturer": "Mali",
     "device": "G720_MC7",
@@ -131,12 +138,5 @@
     "device": "G68",
     "timestamp": 1796629822,
     "filename": "BootstrapPackagedGame-samsung-SM-A336E-Mali-G68-1796629822.json"
-  },
-  {
-    "game": "rFactor",
-    "manufacturer": "Mali",
-    "device": "G78",
-    "timestamp": 1796617393,
-    "filename": "rFactor-samsung-SM-G991B-Mali-G78-1796617393.json"
   }
 ]
