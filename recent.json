@@ -1,5 +1,12 @@
 [
   {
+    "game": "Granny_Dark_Revival_V2",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1796661211,
+    "filename": "Granny_Dark_Revival_V2-TECNO-TECNO_KL7-Mali-G57_MC2-1796661211.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "G76_MC4",
     "timestamp": 1796615600,
     "filename": "Pro_Evolution_Soccer_2013-TECNO_MOBILE_LIMITED-TECNO_CG8-Mali-G76_MC4-1796615600.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "Mali",
-    "device": "G76_MC4",
-    "timestamp": 1796615593,
-    "filename": "Pro_Evolution_Soccer_2013-TECNO_MOBILE_LIMITED-TECNO_CG8-Mali-G76_MC4-1796615593.json"
   }
 ]
