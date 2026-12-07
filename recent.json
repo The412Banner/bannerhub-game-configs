@@ -1,5 +1,12 @@
 [
   {
+    "game": "OpenIV",
+    "manufacturer": "25053PC47G",
+    "device": "Adreno__TM__825",
+    "timestamp": 1796664044,
+    "filename": "OpenIV-Xiaomi-25053PC47G-Adreno__TM__825-1796664044.json"
+  },
+  {
     "game": "Solo_Leveling_ARISE_OVERDRIVE",
     "manufacturer": "23043RP34G",
     "device": "Adreno__TM__650",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__840",
     "timestamp": 1796636431,
     "filename": "Resident_Evil_4-samsung-SM-F976B-Adreno__TM__840-1796636431.json"
-  },
-  {
-    "game": "BootstrapPackagedGame",
-    "manufacturer": "Mali",
-    "device": "G68",
-    "timestamp": 1796629822,
-    "filename": "BootstrapPackagedGame-samsung-SM-A336E-Mali-G68-1796629822.json"
   }
 ]
