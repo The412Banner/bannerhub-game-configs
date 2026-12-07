@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
+    "manufacturer": "Mali",
+    "device": "G68",
+    "timestamp": 1796638056,
+    "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-samsung-SM-A336E-Mali-G68-1796638056.json"
+  },
+  {
     "game": "NBA_2K23",
     "manufacturer": "NX9",
     "device": "Adreno__TM__750",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1796587972,
     "filename": "TLKOE-samsung-SM-X110-Mali-G57_MC2-1796587972.json"
-  },
-  {
-    "game": "PlayGTAV",
-    "manufacturer": "Mali",
-    "device": "G52",
-    "timestamp": 1796587585,
-    "filename": "PlayGTAV-samsung-SM-M127F-Mali-G52-1796587585.json"
   }
 ]
