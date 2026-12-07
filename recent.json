@@ -1,5 +1,12 @@
 [
   {
+    "game": "BootstrapPackagedGame",
+    "manufacturer": "Mali",
+    "device": "G68",
+    "timestamp": 1796629822,
+    "filename": "BootstrapPackagedGame-samsung-SM-A336E-Mali-G68-1796629822.json"
+  },
+  {
     "game": "rFactor",
     "manufacturer": "Mali",
     "device": "G78",
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1796580903,
     "filename": "Pro_Evolution_Soccer_2013-Xiaomi-23106RN0DA-Mali-G52_MC2-1796580903.json"
-  },
-  {
-    "game": "sonic-1-2-3-rom",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1796578054,
-    "filename": "sonic-1-2-3-rom-realme-RMX3910-Mali-G52_MC2-1796578054.json"
   }
 ]
