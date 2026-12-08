@@ -1,5 +1,12 @@
 [
   {
+    "game": "_____2019",
+    "manufacturer": "G925",
+    "device": "Immortalis_MC12",
+    "timestamp": 1796726776,
+    "filename": "_____2019-Xiaomi-2602BRT18C-Mali-G925-Immortalis_MC12-1796726776.json"
+  },
+  {
     "game": "The_Witcher",
     "manufacturer": "G1",
     "device": "Ultra_MC11",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__610",
     "timestamp": 1796678205,
     "filename": "Pro_Evolution_Soccer_2013-Xiaomi-25062RN2DL-Adreno__TM__610-1796678205.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
-    "manufacturer": "Mali",
-    "device": "G720_MC7",
-    "timestamp": 1796676976,
-    "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-Xiaomi-2412DPC0AG-Mali-G720_MC7-1796676976.json"
   }
 ]
