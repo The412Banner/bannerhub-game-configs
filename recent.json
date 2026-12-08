@@ -1,5 +1,12 @@
 [
   {
+    "game": "F1_2012",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1796714796,
+    "filename": "F1_2012-TECNO-TECNO_T1103-Mali-G57_MC2-1796714796.json"
+  },
+  {
     "game": "Euro_Truck_Simulator_2",
     "manufacturer": "RMX5566",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "G720_MC7",
     "timestamp": 1796671904,
     "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-Xiaomi-2412DPC0AG-Mali-G720_MC7-1796671904.json"
-  },
-  {
-    "game": "Euro_Truck_Simulator_2______________________________________",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1796670078,
-    "filename": "Euro_Truck_Simulator_2______________________________________-samsung-SM-A155F-Mali-G57_MC2-1796670078.json"
   }
 ]
