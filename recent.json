@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "24069PC21G",
+    "device": "Adreno__TM__735",
+    "timestamp": 1796701376,
+    "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-24069PC21G-Adreno__TM__735-1796701376.json"
+  },
+  {
     "game": "Red_Dead_Redemption_2",
     "manufacturer": "2607APCA5G",
     "device": "Adreno__TM__840",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1796661211,
     "filename": "Granny_Dark_Revival_V2-TECNO-TECNO_KL7-Mali-G57_MC2-1796661211.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1796654685,
-    "filename": "Grand_Theft_Auto_V-INFINIX-Infinix_X6882-Mali-G57_MC2-1796654685.json"
   }
 ]
