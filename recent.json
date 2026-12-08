@@ -1,5 +1,12 @@
 [
   {
+    "game": "Red_Dead_Redemption_2",
+    "manufacturer": "25053PC47G",
+    "device": "Adreno__TM__825",
+    "timestamp": 1796689316,
+    "filename": "Red_Dead_Redemption_2-Xiaomi-25053PC47G-Adreno__TM__825-1796689316.json"
+  },
+  {
     "game": "Sonic_and_the_Fallen_Star",
     "manufacturer": "Mali",
     "device": "G78",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__840",
     "timestamp": 1796651315,
     "filename": "Resident_Evil_4-samsung-SM-F976B-Adreno__TM__840-1796651315.json"
-  },
-  {
-    "game": "Outlast_2",
-    "manufacturer": "2312DRA50G",
-    "device": "Adreno__TM__710",
-    "timestamp": 1796648398,
-    "filename": "Outlast_2-Xiaomi-2312DRA50G-Adreno__TM__710-1796648398.json"
   }
 ]
