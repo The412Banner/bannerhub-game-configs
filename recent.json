@@ -1,5 +1,12 @@
 [
   {
+    "game": "Euro_Truck_Simulator_2",
+    "manufacturer": "RMX5566",
+    "device": "Adreno__TM__610",
+    "timestamp": 1796712997,
+    "filename": "Euro_Truck_Simulator_2-realme-RMX5566-Adreno__TM__610-1796712997.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1796670078,
     "filename": "Euro_Truck_Simulator_2______________________________________-samsung-SM-A155F-Mali-G57_MC2-1796670078.json"
-  },
-  {
-    "game": "OpenIV",
-    "manufacturer": "25053PC47G",
-    "device": "Adreno__TM__825",
-    "timestamp": 1796664044,
-    "filename": "OpenIV-Xiaomi-25053PC47G-Adreno__TM__825-1796664044.json"
   }
 ]
