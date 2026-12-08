@@ -1,5 +1,12 @@
 [
   {
+    "game": "The_Last_of_Us__Part_I",
+    "manufacturer": "Mali",
+    "device": "G610_MC6",
+    "timestamp": 1796748544,
+    "filename": "The_Last_of_Us__Part_I-INFINIX-Infinix_X6871-Mali-G610_MC6-1796748544.json"
+  },
+  {
     "game": "Little_Nightmares_II",
     "manufacturer": "23073RPBFG",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1796691504,
     "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A165M-Mali-G57_MC2-1796691504.json"
-  },
-  {
-    "game": "Red_Dead_Redemption_2",
-    "manufacturer": "25053PC47G",
-    "device": "Adreno__TM__825",
-    "timestamp": 1796689316,
-    "filename": "Red_Dead_Redemption_2-Xiaomi-25053PC47G-Adreno__TM__825-1796689316.json"
   }
 ]
