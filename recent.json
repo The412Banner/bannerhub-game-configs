@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1796702442,
+    "filename": "Pro_Evolution_Soccer_2013-realme-RMX3710-Mali-G52_MC2-1796702442.json"
+  },
+  {
     "game": "Mafia_II__Classic_",
     "manufacturer": "Mali",
     "device": "G615_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__825",
     "timestamp": 1796664044,
     "filename": "OpenIV-Xiaomi-25053PC47G-Adreno__TM__825-1796664044.json"
-  },
-  {
-    "game": "Solo_Leveling_ARISE_OVERDRIVE",
-    "manufacturer": "23043RP34G",
-    "device": "Adreno__TM__650",
-    "timestamp": 1796663560,
-    "filename": "Solo_Leveling_ARISE_OVERDRIVE-Xiaomi-23043RP34G-Adreno__TM__650-1796663560.json"
   }
 ]
