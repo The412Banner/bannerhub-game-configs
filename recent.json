@@ -1,5 +1,12 @@
 [
   {
+    "game": "Assassin_s_Creed__IV_Black_Flag_",
+    "manufacturer": "S938B",
+    "device": "Adreno__TM__830",
+    "timestamp": 1796759203,
+    "filename": "Assassin_s_Creed__IV_Black_Flag_-samsung-SM-S938B-Adreno__TM__830-1796759203.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "Mali",
     "device": "G615_MC2",
@@ -131,12 +138,5 @@
     "device": "G615_MC2",
     "timestamp": 1796701828,
     "filename": "Mafia_II__Classic_-motorola-moto_g86_power_5G-Mali-G615_MC2-1796701828.json"
-  },
-  {
-    "game": "Mafia_II__Classic_",
-    "manufacturer": "Mali",
-    "device": "G615_MC2",
-    "timestamp": 1796701647,
-    "filename": "Mafia_II__Classic_-motorola-moto_g86_power_5G-Mali-G615_MC2-1796701647.json"
   }
 ]
