@@ -1,5 +1,12 @@
 [
   {
+    "game": "Little_Nightmares_II",
+    "manufacturer": "23073RPBFG",
+    "device": "Adreno__TM__610",
+    "timestamp": 1796746122,
+    "filename": "Little_Nightmares_II-Xiaomi-23073RPBFG-Adreno__TM__610-1796746122.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Mali",
     "device": "G615_MC6",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__825",
     "timestamp": 1796689316,
     "filename": "Red_Dead_Redemption_2-Xiaomi-25053PC47G-Adreno__TM__825-1796689316.json"
-  },
-  {
-    "game": "Sonic_and_the_Fallen_Star",
-    "manufacturer": "Mali",
-    "device": "G78",
-    "timestamp": 1796686783,
-    "filename": "Sonic_and_the_Fallen_Star-samsung-SM-G990E-Mali-G78-1796686783.json"
   }
 ]
