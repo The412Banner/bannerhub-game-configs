@@ -1,5 +1,12 @@
 [
   {
+    "game": "Red_Dead_Redemption_2",
+    "manufacturer": "2607APCA5G",
+    "device": "Adreno__TM__840",
+    "timestamp": 1796696480,
+    "filename": "Red_Dead_Redemption_2-Xiaomi-2607APCA5G-Adreno__TM__840-1796696480.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "24069PC21G",
     "device": "Adreno__TM__735",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1796654685,
     "filename": "Grand_Theft_Auto_V-INFINIX-Infinix_X6882-Mali-G57_MC2-1796654685.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
-    "manufacturer": "23021RAAEG",
-    "device": "Adreno__TM__610",
-    "timestamp": 1796654088,
-    "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-Xiaomi-23021RAAEG-Adreno__TM__610-1796654088.json"
   }
 ]
