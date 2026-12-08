@@ -1,5 +1,12 @@
 [
   {
+    "game": "Assassin_s_Creed__IV_Black_Flag_",
+    "manufacturer": "S938B",
+    "device": "Adreno__TM__830",
+    "timestamp": 1796769879,
+    "filename": "Assassin_s_Creed__IV_Black_Flag_-samsung-SM-S938B-Adreno__TM__830-1796769879.json"
+  },
+  {
     "game": "7l_euro-truck-simulator-2_setup",
     "manufacturer": "CPH2727",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1796714796,
     "filename": "F1_2012-TECNO-TECNO_T1103-Mali-G57_MC2-1796714796.json"
-  },
-  {
-    "game": "Euro_Truck_Simulator_2",
-    "manufacturer": "RMX5566",
-    "device": "Adreno__TM__610",
-    "timestamp": 1796712997,
-    "filename": "Euro_Truck_Simulator_2-realme-RMX5566-Adreno__TM__610-1796712997.json"
   }
 ]
