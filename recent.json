@@ -1,5 +1,12 @@
 [
   {
+    "game": "NBA_2K23",
+    "manufacturer": "S928U1",
+    "device": "Adreno__TM__750",
+    "timestamp": 1796734020,
+    "filename": "NBA_2K23-samsung-SM-S928U1-Adreno__TM__750-1796734020.json"
+  },
+  {
     "game": "Resident_Evil_6",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__650",
     "timestamp": 1796682571,
     "filename": "Castlevania_Belmont_s_Curse-Moorechip-Retroid_Pocket_5-Adreno__TM__650-1796682571.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "25062RN2DL",
-    "device": "Adreno__TM__610",
-    "timestamp": 1796682267,
-    "filename": "Pro_Evolution_Soccer_2013-Xiaomi-25062RN2DL-Adreno__TM__610-1796682267.json"
   }
 ]
