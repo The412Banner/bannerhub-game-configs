@@ -1,5 +1,12 @@
 [
   {
+    "game": "Resident_Evil_7_Biohazard",
+    "manufacturer": "Mali",
+    "device": "G720_MC8",
+    "timestamp": 1796777974,
+    "filename": "Resident_Evil_7_Biohazard-Xiaomi-2511FPC34G-Mali-G720_MC8-1796777974.json"
+  },
+  {
     "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
     "manufacturer": "LX3",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__750",
     "timestamp": 1796734020,
     "filename": "NBA_2K23-samsung-SM-S928U1-Adreno__TM__750-1796734020.json"
-  },
-  {
-    "game": "Resident_Evil_6",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1796733852,
-    "filename": "Resident_Evil_6-ITEL-itel_S666LN-Mali-G57_MC2-1796733852.json"
   }
 ]
