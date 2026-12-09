@@ -1,5 +1,12 @@
 [
   {
+    "game": "Red_Dead_Redemption",
+    "manufacturer": "A235F",
+    "device": "Adreno__TM__610",
+    "timestamp": 1796829311,
+    "filename": "Red_Dead_Redemption-samsung-SM-A235F-Adreno__TM__610-1796829311.json"
+  },
+  {
     "game": "Warcraft___Frozen_Throne",
     "manufacturer": "N09",
     "device": "Adreno__TM__710",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__830",
     "timestamp": 1796769879,
     "filename": "Assassin_s_Creed__IV_Black_Flag_-samsung-SM-S938B-Adreno__TM__830-1796769879.json"
-  },
-  {
-    "game": "7l_euro-truck-simulator-2_setup",
-    "manufacturer": "CPH2727",
-    "device": "Adreno__TM__610",
-    "timestamp": 1796764077,
-    "filename": "7l_euro-truck-simulator-2_setup-OPPO-CPH2727-Adreno__TM__610-1796764077.json"
   }
 ]
