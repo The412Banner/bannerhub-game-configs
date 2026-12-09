@@ -1,5 +1,12 @@
 [
   {
+    "game": "SonicFrontiers",
+    "manufacturer": "S918B",
+    "device": "Adreno__TM__740",
+    "timestamp": 1796797023,
+    "filename": "SonicFrontiers-samsung-SM-S918B-Adreno__TM__740-1796797023.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "A556E",
     "device": "ANGLE___Samsung_Xclipse_530__on_Vulkan_1_3_304_",
@@ -131,12 +138,5 @@
     "device": "G610_MC6",
     "timestamp": 1796748544,
     "filename": "The_Last_of_Us__Part_I-INFINIX-Infinix_X6871-Mali-G610_MC6-1796748544.json"
-  },
-  {
-    "game": "Little_Nightmares_II",
-    "manufacturer": "23073RPBFG",
-    "device": "Adreno__TM__610",
-    "timestamp": 1796746122,
-    "filename": "Little_Nightmares_II-Xiaomi-23073RPBFG-Adreno__TM__610-1796746122.json"
   }
 ]
