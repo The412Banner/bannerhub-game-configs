@@ -1,5 +1,12 @@
 [
   {
+    "game": "Euro_Truck_Simulator_2",
+    "manufacturer": "G998U1",
+    "device": "Adreno__TM__660",
+    "timestamp": 1796840448,
+    "filename": "Euro_Truck_Simulator_2-samsung-SM-G998U1-Adreno__TM__660-1796840448.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "moto_g_30_",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "G720_MC8",
     "timestamp": 1796777974,
     "filename": "Resident_Evil_7_Biohazard-Xiaomi-2511FPC34G-Mali-G720_MC8-1796777974.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
-    "manufacturer": "LX3",
-    "device": "Adreno__TM__610",
-    "timestamp": 1796777425,
-    "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-HONOR-LLY-LX3-Adreno__TM__610-1796777425.json"
   }
 ]
