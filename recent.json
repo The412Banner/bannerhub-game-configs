@@ -1,5 +1,12 @@
 [
   {
+    "game": "Castle_Crashers_",
+    "manufacturer": "moto_g85_5G",
+    "device": "Adreno__TM__619",
+    "timestamp": 1796838293,
+    "filename": "Castle_Crashers_-motorola-moto_g85_5G-Adreno__TM__619-1796838293.json"
+  },
+  {
     "game": "LEGO__Marvel__Super_Heroes",
     "manufacturer": "Mali",
     "device": "G615_MC2",
@@ -131,12 +138,5 @@
     "device": "G720_MC8",
     "timestamp": 1796775858,
     "filename": "Resident_Evil_7_Biohazard-Xiaomi-2511FPC34G-Mali-G720_MC8-1796775858.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "S928B",
-    "device": "Adreno__TM__750",
-    "timestamp": 1796774150,
-    "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-S928B-Adreno__TM__750-1796774150.json"
   }
 ]
