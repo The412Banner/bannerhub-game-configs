@@ -1,5 +1,12 @@
 [
   {
+    "game": "Resident_Evil_2",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1796823229,
+    "filename": "Resident_Evil_2-motorola-moto_g06-Mali-G52_MC2-1796823229.json"
+  },
+  {
     "game": "Assassin_s_Creed__IV_Black_Flag_",
     "manufacturer": "S938B",
     "device": "Adreno__TM__830",
@@ -131,12 +138,5 @@
     "device": "G615_MC2",
     "timestamp": 1796758267,
     "filename": "Pro_Evolution_Soccer_2013-Xiaomi-24095PCADG-Mali-G615_MC2-1796758267.json"
-  },
-  {
-    "game": "Pes_2013",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1796752124,
-    "filename": "Pes_2013-samsung-SM-A155M-Mali-G57_MC2-1796752124.json"
   }
 ]
