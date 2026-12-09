@@ -1,5 +1,12 @@
 [
   {
+    "game": "Batman__Arkham_Asylum_Game_of_the_Year_Edition",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1796805991,
+    "filename": "Batman__Arkham_Asylum_Game_of_the_Year_Edition-realme-RMX3941-Mali-G52_MC2-1796805991.json"
+  },
+  {
     "game": "Resident_Evil_5",
     "manufacturer": "25118PC98G",
     "device": "Adreno__TM__710",
@@ -131,12 +138,5 @@
     "device": "G615_MC6",
     "timestamp": 1796749939,
     "filename": "Grand_Theft_Auto_V_Legacy-INFINIX-Infinix_X6873-Mali-G615_MC6-1796749939.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1796749311,
-    "filename": "Pro_Evolution_Soccer_2013-INFINIX-Infinix_X6531B-Mali-G52_MC2-1796749311.json"
   }
 ]
