@@ -1,5 +1,12 @@
 [
   {
+    "game": "Resident_Evil_7_Biohazard",
+    "manufacturer": "Mali",
+    "device": "G720_MC8",
+    "timestamp": 1796775858,
+    "filename": "Resident_Evil_7_Biohazard-Xiaomi-2511FPC34G-Mali-G720_MC8-1796775858.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "S928B",
     "device": "Adreno__TM__750",
@@ -131,12 +138,5 @@
     "device": "Immortalis_MC12",
     "timestamp": 1796726776,
     "filename": "_____2019-Xiaomi-2602BRT18C-Mali-G925-Immortalis_MC12-1796726776.json"
-  },
-  {
-    "game": "The_Witcher",
-    "manufacturer": "G1",
-    "device": "Ultra_MC11",
-    "timestamp": 1796717263,
-    "filename": "The_Witcher-vivo-V2573A-Mali-G1-Ultra_MC11-1796717263.json"
   }
 ]
