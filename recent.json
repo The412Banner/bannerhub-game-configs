@@ -1,5 +1,12 @@
 [
   {
+    "game": "Resident_Evil_5",
+    "manufacturer": "25118PC98G",
+    "device": "Adreno__TM__710",
+    "timestamp": 1796797509,
+    "filename": "Resident_Evil_5-Xiaomi-25118PC98G-Adreno__TM__710-1796797509.json"
+  },
+  {
     "game": "SonicFrontiers",
     "manufacturer": "S918B",
     "device": "Adreno__TM__740",
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1796749311,
     "filename": "Pro_Evolution_Soccer_2013-INFINIX-Infinix_X6531B-Mali-G52_MC2-1796749311.json"
-  },
-  {
-    "game": "The_Last_of_Us__Part_I",
-    "manufacturer": "Mali",
-    "device": "G610_MC6",
-    "timestamp": 1796748544,
-    "filename": "The_Last_of_Us__Part_I-INFINIX-Infinix_X6871-Mali-G610_MC6-1796748544.json"
   }
 ]
