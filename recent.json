@@ -1,5 +1,12 @@
 [
   {
+    "game": "Red_Dead_Redemption_2",
+    "manufacturer": "Mali",
+    "device": "G615_MC6",
+    "timestamp": 1796858752,
+    "filename": "Red_Dead_Redemption_2-Xiaomi-2311DRK48G-Mali-G615_MC6-1796858752.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Mali",
     "device": "G57",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__740",
     "timestamp": 1796797023,
     "filename": "SonicFrontiers-samsung-SM-S918B-Adreno__TM__740-1796797023.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "A556E",
-    "device": "ANGLE___Samsung_Xclipse_530__on_Vulkan_1_3_304_",
-    "timestamp": 1796795423,
-    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A556E-ANGLE___Samsung_Xclipse_530__on_Vulkan_1_3_304_-1796795423.json"
   }
 ]
