@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
+    "manufacturer": "X210",
+    "device": "Adreno__TM__619",
+    "timestamp": 1796887031,
+    "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-samsung-SM-X210-Adreno__TM__619-1796887031.json"
+  },
+  {
     "game": "Rise_of_the_Tomb_Raider",
     "manufacturer": "V2339",
     "device": "Adreno__TM__710",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__710",
     "timestamp": 1796829294,
     "filename": "Warcraft___Frozen_Throne-HONOR-HEY2-N09-Adreno__TM__710-1796829294.json"
-  },
-  {
-    "game": "Red_Dead_Redemption",
-    "manufacturer": "A235F",
-    "device": "Adreno__TM__610",
-    "timestamp": 1796829235,
-    "filename": "Red_Dead_Redemption-samsung-SM-A235F-Adreno__TM__610-1796829235.json"
   }
 ]
