@@ -1,5 +1,12 @@
 [
   {
+    "game": "Dev-MS_CS_1_6_Launcher",
+    "manufacturer": "Mali",
+    "device": "G610",
+    "timestamp": 1796863817,
+    "filename": "Dev-MS_CS_1_6_Launcher-HUAWEI-CHZ-LX1-Mali-G610-1796863817.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Mali",
     "device": "G615_MC6",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__618",
     "timestamp": 1796807853,
     "filename": "Pro_Evolution_Soccer_2013-Xiaomi-2209116AG-Adreno__TM__618-1796807853.json"
-  },
-  {
-    "game": "Batman__Arkham_Asylum_Game_of_the_Year_Edition",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1796805991,
-    "filename": "Batman__Arkham_Asylum_Game_of_the_Year_Edition-realme-RMX3941-Mali-G52_MC2-1796805991.json"
   }
 ]
