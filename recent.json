@@ -1,5 +1,12 @@
 [
   {
+    "game": "God_of_War",
+    "manufacturer": "25053PC47G",
+    "device": "Adreno__TM__825",
+    "timestamp": 1796909596,
+    "filename": "God_of_War-Xiaomi-25053PC47G-Adreno__TM__825-1796909596.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "motorola_one",
     "device": "Adreno__TM__506",
@@ -131,12 +138,5 @@
     "device": "G57",
     "timestamp": 1796840870,
     "filename": "Left_4_Dead_2-realme-RMX3834-Mali-G57-1796840870.json"
-  },
-  {
-    "game": "Euro_Truck_Simulator_2",
-    "manufacturer": "G998U1",
-    "device": "Adreno__TM__660",
-    "timestamp": 1796840448,
-    "filename": "Euro_Truck_Simulator_2-samsung-SM-G998U1-Adreno__TM__660-1796840448.json"
   }
 ]
