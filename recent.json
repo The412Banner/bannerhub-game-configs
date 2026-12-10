@@ -1,5 +1,12 @@
 [
   {
+    "game": "Launcher",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1796901501,
+    "filename": "Launcher-samsung-SM-A155F-Mali-G57_MC2-1796901501.json"
+  },
+  {
     "game": "Euro_Truck_Simulator_2",
     "manufacturer": "Mali",
     "device": "G76_MC4",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__619",
     "timestamp": 1796838293,
     "filename": "Castle_Crashers_-motorola-moto_g85_5G-Adreno__TM__619-1796838293.json"
-  },
-  {
-    "game": "LEGO__Marvel__Super_Heroes",
-    "manufacturer": "Mali",
-    "device": "G615_MC2",
-    "timestamp": 1796836012,
-    "filename": "LEGO__Marvel__Super_Heroes-TECNO-TECNO_LJ7-Mali-G615_MC2-1796836012.json"
   }
 ]
