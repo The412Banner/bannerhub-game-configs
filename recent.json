@@ -1,5 +1,12 @@
 [
   {
+    "game": "Sonic_and_the_Fallen_Star",
+    "manufacturer": "Mali",
+    "device": "G78",
+    "timestamp": 1796944273,
+    "filename": "Sonic_and_the_Fallen_Star-samsung-SM-G990E-Mali-G78-1796944273.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2017",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__619",
     "timestamp": 1796870376,
     "filename": "eFootball_-HONOR-RMO-NX1-Adreno__TM__619-1796870376.json"
-  },
-  {
-    "game": "Dev-MS_CS_1_6_Launcher",
-    "manufacturer": "Mali",
-    "device": "G610",
-    "timestamp": 1796863817,
-    "filename": "Dev-MS_CS_1_6_Launcher-HUAWEI-CHZ-LX1-Mali-G610-1796863817.json"
   }
 ]
