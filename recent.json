@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "motorola_one",
+    "device": "Adreno__TM__506",
+    "timestamp": 1796907060,
+    "filename": "Pro_Evolution_Soccer_2013-motorola-motorola_one-Adreno__TM__506-1796907060.json"
+  },
+  {
     "game": "OpenAL_Installer",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__660",
     "timestamp": 1796840448,
     "filename": "Euro_Truck_Simulator_2-samsung-SM-G998U1-Adreno__TM__660-1796840448.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "moto_g_30_",
-    "device": "Adreno__TM__610",
-    "timestamp": 1796838609,
-    "filename": "Pro_Evolution_Soccer_2013-motorola-moto_g_30_-Adreno__TM__610-1796838609.json"
   }
 ]
