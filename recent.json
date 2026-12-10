@@ -1,5 +1,12 @@
 [
   {
+    "game": "Rise_of_the_Tomb_Raider",
+    "manufacturer": "V2339",
+    "device": "Adreno__TM__710",
+    "timestamp": 1796881832,
+    "filename": "Rise_of_the_Tomb_Raider-vivo-V2339-Adreno__TM__710-1796881832.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "Redmi_Note_8",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__610",
     "timestamp": 1796829235,
     "filename": "Red_Dead_Redemption-samsung-SM-A235F-Adreno__TM__610-1796829235.json"
-  },
-  {
-    "game": "Farming_Simulator_25________________________________________",
-    "manufacturer": "Mali",
-    "device": "G77_MC9",
-    "timestamp": 1796824667,
-    "filename": "Farming_Simulator_25________________________________________-Xiaomi-21081111RG-Mali-G77_MC9-1796824667.json"
   }
 ]
