@@ -1,6 +1,13 @@
 [
   {
     "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "A057M",
+    "device": "Adreno__TM__610",
+    "timestamp": 1796957108,
+    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A057M-Adreno__TM__610-1796957108.json"
+  },
+  {
+    "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "Mali",
     "device": "G57",
     "timestamp": 1796956002,
@@ -131,12 +138,5 @@
     "device": "G76_MC4",
     "timestamp": 1796899485,
     "filename": "Euro_Truck_Simulator_2-realme-RMX3085-Mali-G76_MC4-1796899485.json"
-  },
-  {
-    "game": "BootstrapPackagedGame",
-    "manufacturer": "LX2",
-    "device": "Adreno__TM__610",
-    "timestamp": 1796887373,
-    "filename": "BootstrapPackagedGame-HONOR-ALT-LX2-Adreno__TM__610-1796887373.json"
   }
 ]
