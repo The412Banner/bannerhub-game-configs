@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
+    "manufacturer": "Mali",
+    "device": "G57",
+    "timestamp": 1797006210,
+    "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-motorola-moto_e13-Mali-G57-1797006210.json"
+  },
+  {
     "game": "God_of_War",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "G78",
     "timestamp": 1796944273,
     "filename": "Sonic_and_the_Fallen_Star-samsung-SM-G990E-Mali-G78-1796944273.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2017",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1796941719,
-    "filename": "Pro_Evolution_Soccer_2017-TECNO-TECNO_KM7-Mali-G57_MC2-1796941719.json"
   }
 ]
