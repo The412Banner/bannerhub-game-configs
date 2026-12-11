@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "Mali",
+    "device": "G57",
+    "timestamp": 1796955989,
+    "filename": "Pro_Evolution_Soccer_2013-Xiaomi-25028RN03A-Mali-G57-1796955989.json"
+  },
+  {
     "game": "Resident_Evil_4",
     "manufacturer": "25053PC47G",
     "device": "Adreno__TM__825",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__619",
     "timestamp": 1796887031,
     "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-samsung-SM-X210-Adreno__TM__619-1796887031.json"
-  },
-  {
-    "game": "Rise_of_the_Tomb_Raider",
-    "manufacturer": "V2339",
-    "device": "Adreno__TM__710",
-    "timestamp": 1796881832,
-    "filename": "Rise_of_the_Tomb_Raider-vivo-V2339-Adreno__TM__710-1796881832.json"
   }
 ]
