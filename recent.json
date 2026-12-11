@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "TB321FU",
+    "device": "Adreno__TM__750",
+    "timestamp": 1796998741,
+    "filename": "Grand_Theft_Auto_V_Legacy-LENOVO-TB321FU-Adreno__TM__750-1796998741.json"
+  },
+  {
     "game": "Grounded",
     "manufacturer": "S936B",
     "device": "Adreno__TM__830",
@@ -131,12 +138,5 @@
     "device": "G57",
     "timestamp": 1796935331,
     "filename": "GTA_V_Launcher-samsung-SM-A035F-Mali-G57-1796935331.json"
-  },
-  {
-    "game": "Assassin_s_Creed__IV_Black_Flag_",
-    "manufacturer": "S938B",
-    "device": "Adreno__TM__830",
-    "timestamp": 1796923048,
-    "filename": "Assassin_s_Creed__IV_Black_Flag_-samsung-SM-S938B-Adreno__TM__830-1796923048.json"
   }
 ]
