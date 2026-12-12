@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
+    "manufacturer": "Mali",
+    "device": "G615_MC6",
+    "timestamp": 1797113655,
+    "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-INFINIX-Infinix_X6873-Mali-G615_MC6-1797113655.json"
+  },
+  {
     "game": "Days_Gone",
     "manufacturer": "V2463A",
     "device": "Adreno__TM__830",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__610",
     "timestamp": 1797030916,
     "filename": "Pro_Evolution_Soccer_2013-motorola-moto_g_30_-Adreno__TM__610-1797030916.json"
-  },
-  {
-    "game": "Huss_Huss_Huss",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1797017184,
-    "filename": "Huss_Huss_Huss-samsung-SM-A165F-Mali-G57_MC2-1797017184.json"
   }
 ]
