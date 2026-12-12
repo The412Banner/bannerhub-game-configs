@@ -1,5 +1,12 @@
 [
   {
+    "game": "Stonemachia",
+    "manufacturer": "S938B",
+    "device": "Adreno__TM__830",
+    "timestamp": 1797039463,
+    "filename": "Stonemachia-samsung-SM-S938B-Adreno__TM__830-1797039463.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "moto_g_30_",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "G57",
     "timestamp": 1796956002,
     "filename": "Pro_Evolution_Soccer_2013-Xiaomi-25028RN03A-Mali-G57-1796956002.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "Mali",
-    "device": "G57",
-    "timestamp": 1796955989,
-    "filename": "Pro_Evolution_Soccer_2013-Xiaomi-25028RN03A-Mali-G57-1796955989.json"
   }
 ]
