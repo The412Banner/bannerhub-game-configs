@@ -1,5 +1,12 @@
 [
   {
+    "game": "GTA_Vice_City_Stories_______________________________________",
+    "manufacturer": "Mali",
+    "device": "G52",
+    "timestamp": 1797043647,
+    "filename": "GTA_Vice_City_Stories_______________________________________-Xiaomi-21061119AL-Mali-G52-1797043647.json"
+  },
+  {
     "game": "Fallout__New_Vegas",
     "manufacturer": "2405CRPFDG",
     "device": "Adreno__TM__710",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1796957284,
     "filename": "Need_for_Speed__Heat-TECNO-TECNO_CM5-Mali-G57_MC2-1796957284.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "A057M",
-    "device": "Adreno__TM__610",
-    "timestamp": 1796957108,
-    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A057M-Adreno__TM__610-1796957108.json"
   }
 ]
