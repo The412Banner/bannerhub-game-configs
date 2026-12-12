@@ -1,5 +1,12 @@
 [
   {
+    "game": "TEKKEN_7",
+    "manufacturer": "2410CRP4CG",
+    "device": "Adreno__TM__732",
+    "timestamp": 1797087081,
+    "filename": "TEKKEN_7-Xiaomi-2410CRP4CG-Adreno__TM__732-1797087081.json"
+  },
+  {
     "game": "Resident_Evil_2",
     "manufacturer": "A566E",
     "device": "ANGLE___Samsung_Xclipse_540__on_Vulkan_1_3_279_",
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1797005179,
     "filename": "God_of_War-Xiaomi-2404APC5FG-Mali-G52_MC2-1797005179.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "TB321FU",
-    "device": "Adreno__TM__750",
-    "timestamp": 1796998741,
-    "filename": "Grand_Theft_Auto_V_Legacy-LENOVO-TB321FU-Adreno__TM__750-1796998741.json"
   }
 ]
