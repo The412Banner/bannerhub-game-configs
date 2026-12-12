@@ -1,5 +1,12 @@
 [
   {
+    "game": "Elf_Girl_Pinball",
+    "manufacturer": "Mali",
+    "device": "G68",
+    "timestamp": 1797089754,
+    "filename": "Elf_Girl_Pinball-samsung-SM-A546E-Mali-G68-1797089754.json"
+  },
+  {
     "game": "TEKKEN_7",
     "manufacturer": "2410CRP4CG",
     "device": "Adreno__TM__732",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__610",
     "timestamp": 1797014011,
     "filename": "Pro_Evolution_Soccer_2013-motorola-moto_g_30_-Adreno__TM__610-1797014011.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
-    "manufacturer": "Mali",
-    "device": "G57",
-    "timestamp": 1797006210,
-    "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-motorola-moto_e13-Mali-G57-1797006210.json"
   }
 ]
