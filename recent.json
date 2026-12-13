@@ -2,6 +2,13 @@
   {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1797123558,
+    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A065M-Mali-G52_MC2-1797123558.json"
+  },
+  {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "Mali",
     "device": "G57_MC2",
     "timestamp": 1797120494,
     "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A075M-Mali-G57_MC2-1797120494.json"
@@ -131,12 +138,5 @@
     "device": "PowerVR_Rogue_GE8320",
     "timestamp": 1797043950,
     "filename": "Call_of_Duty__4__Modern_Warfare___2007_-OPPO-CPH2015-PowerVR_Rogue_GE8320-1797043950.json"
-  },
-  {
-    "game": "GTA_Vice_City_Stories_______________________________________",
-    "manufacturer": "Mali",
-    "device": "G52",
-    "timestamp": 1797043647,
-    "filename": "GTA_Vice_City_Stories_______________________________________-Xiaomi-21061119AL-Mali-G52-1797043647.json"
   }
 ]
