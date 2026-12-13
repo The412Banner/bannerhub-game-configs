@@ -1,5 +1,12 @@
 [
   {
+    "game": "Dead_Space__2",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1797181392,
+    "filename": "Dead_Space__2-ITEL-itel_P661N-Mali-G57_MC2-1797181392.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Mali",
     "device": "G615_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__830",
     "timestamp": 1797112353,
     "filename": "Days_Gone-vivo-V2463A-Adreno__TM__830-1797112353.json"
-  },
-  {
-    "game": "Microsoft_Visual_C___v14_Redistributable__x86__-_14_50_35719",
-    "manufacturer": "LX2",
-    "device": "Adreno__TM__610",
-    "timestamp": 1797091715,
-    "filename": "Microsoft_Visual_C___v14_Redistributable__x86__-_14_50_35719-HONOR-ALT-LX2-Adreno__TM__610-1797091715.json"
   }
 ]
