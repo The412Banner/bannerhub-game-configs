@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "Mali",
+    "device": "G615_MC6",
+    "timestamp": 1797125115,
+    "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-2311DRK48G-Mali-G615_MC6-1797125115.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "G57_MC3",
     "timestamp": 1797047648,
     "filename": "Prototype_-OPPO-CPH2211-Mali-G57_MC3-1797047648.json"
-  },
-  {
-    "game": "Call_of_Duty__4__Modern_Warfare___2007_",
-    "manufacturer": "CPH2015",
-    "device": "PowerVR_Rogue_GE8320",
-    "timestamp": 1797043950,
-    "filename": "Call_of_Duty__4__Modern_Warfare___2007_-OPPO-CPH2015-PowerVR_Rogue_GE8320-1797043950.json"
   }
 ]
