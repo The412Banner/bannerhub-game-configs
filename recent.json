@@ -1,5 +1,12 @@
 [
   {
+    "game": "_________________________________100___",
+    "manufacturer": "Redmi_K20_Pro",
+    "device": "Adreno__TM__640",
+    "timestamp": 1797186262,
+    "filename": "_________________________________100___-Xiaomi-Redmi_K20_Pro-Adreno__TM__640-1797186262.json"
+  },
+  {
     "game": "007_First_Light",
     "manufacturer": "OPD2514",
     "device": "Adreno__TM__840",
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1797123558,
     "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A065M-Mali-G52_MC2-1797123558.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1797120494,
-    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A075M-Mali-G57_MC2-1797120494.json"
   }
 ]
