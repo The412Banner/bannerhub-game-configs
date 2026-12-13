@@ -1,5 +1,12 @@
 [
   {
+    "game": "Tomb_Raider",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1797156791,
+    "filename": "Tomb_Raider-OPPO-CPH2833-Mali-G57_MC2-1797156791.json"
+  },
+  {
     "game": "DARK_SOULS__II",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "Immortalis_MC12",
     "timestamp": 1797070378,
     "filename": "EA_SPORTS__FIFA_23-realme-RMX5061-Mali-G720-Immortalis_MC12-1797070378.json"
-  },
-  {
-    "game": "IGI",
-    "manufacturer": "2405CPCFBG",
-    "device": "Adreno__TM__710",
-    "timestamp": 1797059305,
-    "filename": "IGI-Xiaomi-2405CPCFBG-Adreno__TM__710-1797059305.json"
   }
 ]
