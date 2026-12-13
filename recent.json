@@ -1,5 +1,12 @@
 [
   {
+    "game": "MONSTER_HUNTER_RISE",
+    "manufacturer": "2510DPC44G",
+    "device": "Adreno__TM__830",
+    "timestamp": 1797172948,
+    "filename": "MONSTER_HUNTER_RISE-Xiaomi-2510DPC44G-Adreno__TM__830-1797172948.json"
+  },
+  {
     "game": "TinyTeacher",
     "manufacturer": "Mali",
     "device": "G72_MP3",
@@ -131,12 +138,5 @@
     "device": "ANGLE___Samsung_Xclipse_540__on_Vulkan_1_3_279_",
     "timestamp": 1797076758,
     "filename": "Resident_Evil_2-samsung-SM-A566E-ANGLE___Samsung_Xclipse_540__on_Vulkan_1_3_279_-1797076758.json"
-  },
-  {
-    "game": "Resident_Evil_2",
-    "manufacturer": "A566E",
-    "device": "ANGLE___Samsung_Xclipse_540__on_Vulkan_1_3_279_",
-    "timestamp": 1797076721,
-    "filename": "Resident_Evil_2-samsung-SM-A566E-ANGLE___Samsung_Xclipse_540__on_Vulkan_1_3_279_-1797076721.json"
   }
 ]
