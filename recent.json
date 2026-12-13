@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1797161349,
+    "filename": "Grand_Theft_Auto_V-Xiaomi-2312FPCA6G-Mali-G57_MC2-1797161349.json"
+  },
+  {
     "game": "Tomb_Raider",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__610",
     "timestamp": 1797075621,
     "filename": "Grand_Theft_Auto_V_Legacy-HONOR-ALT-LX2-Adreno__TM__610-1797075621.json"
-  },
-  {
-    "game": "EA_SPORTS__FIFA_23",
-    "manufacturer": "G720",
-    "device": "Immortalis_MC12",
-    "timestamp": 1797070378,
-    "filename": "EA_SPORTS__FIFA_23-realme-RMX5061-Mali-G720-Immortalis_MC12-1797070378.json"
   }
 ]
