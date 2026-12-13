@@ -1,5 +1,12 @@
 [
   {
+    "game": "Call_of_Duty___Black_Ops_II",
+    "manufacturer": "CPH2015",
+    "device": "PowerVR_Rogue_GE8320",
+    "timestamp": 1797175474,
+    "filename": "Call_of_Duty___Black_Ops_II-OPPO-CPH2015-PowerVR_Rogue_GE8320-1797175474.json"
+  },
+  {
     "game": "MONSTER_HUNTER_RISE",
     "manufacturer": "2510DPC44G",
     "device": "Adreno__TM__830",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__732",
     "timestamp": 1797087081,
     "filename": "TEKKEN_7-Xiaomi-2410CRP4CG-Adreno__TM__732-1797087081.json"
-  },
-  {
-    "game": "Resident_Evil_2",
-    "manufacturer": "A566E",
-    "device": "ANGLE___Samsung_Xclipse_540__on_Vulkan_1_3_279_",
-    "timestamp": 1797076758,
-    "filename": "Resident_Evil_2-samsung-SM-A566E-ANGLE___Samsung_Xclipse_540__on_Vulkan_1_3_279_-1797076758.json"
   }
 ]
