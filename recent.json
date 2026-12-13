@@ -1,5 +1,12 @@
 [
   {
+    "game": "TinyTeacher",
+    "manufacturer": "Mali",
+    "device": "G72_MP3",
+    "timestamp": 1797164114,
+    "filename": "TinyTeacher-OPPO-CPH1911-Mali-G72_MP3-1797164114.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "ANGLE___Samsung_Xclipse_540__on_Vulkan_1_3_279_",
     "timestamp": 1797076721,
     "filename": "Resident_Evil_2-samsung-SM-A566E-ANGLE___Samsung_Xclipse_540__on_Vulkan_1_3_279_-1797076721.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "LX2",
-    "device": "Adreno__TM__610",
-    "timestamp": 1797075621,
-    "filename": "Grand_Theft_Auto_V_Legacy-HONOR-ALT-LX2-Adreno__TM__610-1797075621.json"
   }
 ]
