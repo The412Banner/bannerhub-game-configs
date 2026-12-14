@@ -1,5 +1,12 @@
 [
   {
+    "game": "Mafia_II__Classic_",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1797269081,
+    "filename": "Mafia_II__Classic_-INFINIX-Infinix_X6853-Mali-G57_MC2-1797269081.json"
+  },
+  {
     "game": "Max_Payne_3",
     "manufacturer": "Mali",
     "device": "G720_MC7",
@@ -131,12 +138,5 @@
     "device": "ANGLE___Samsung_Xclipse_530__on_Vulkan_1_3_304_",
     "timestamp": 1797187183,
     "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-samsung-SM-A556E-ANGLE___Samsung_Xclipse_530__on_Vulkan_1_3_304_-1797187183.json"
-  },
-  {
-    "game": "_________________________________100___",
-    "manufacturer": "Redmi_K20_Pro",
-    "device": "Adreno__TM__640",
-    "timestamp": 1797186262,
-    "filename": "_________________________________100___-Xiaomi-Redmi_K20_Pro-Adreno__TM__640-1797186262.json"
   }
 ]
