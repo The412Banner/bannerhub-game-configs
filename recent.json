@@ -1,5 +1,12 @@
 [
   {
+    "game": "Launcher",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1797235304,
+    "filename": "Launcher-INFINIX-Infinix_X6885-Mali-G57_MC2-1797235304.json"
+  },
+  {
     "game": "Euro_Truck_Simulator_2",
     "manufacturer": "Mali",
     "device": "G615_MC6",
@@ -131,12 +138,5 @@
     "device": "G615_MC2",
     "timestamp": 1797180311,
     "filename": "Grand_Theft_Auto_V_Legacy-TECNO-TECNO_LJ7-Mali-G615_MC2-1797180311.json"
-  },
-  {
-    "game": "Ni_no_Kuni_Wrath_of_the_White_Witch__Remastered",
-    "manufacturer": "S938B",
-    "device": "Adreno__TM__830",
-    "timestamp": 1797176977,
-    "filename": "Ni_no_Kuni_Wrath_of_the_White_Witch__Remastered-samsung-SM-S938B-Adreno__TM__830-1797176977.json"
   }
 ]
