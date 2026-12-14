@@ -1,5 +1,12 @@
 [
   {
+    "game": "Max_Payne_3",
+    "manufacturer": "Mali",
+    "device": "G720_MC7",
+    "timestamp": 1797262414,
+    "filename": "Max_Payne_3-Xiaomi-2412DPC0AG-Mali-G720_MC7-1797262414.json"
+  },
+  {
     "game": "Crysis_WARHEAD_R_",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__640",
     "timestamp": 1797186262,
     "filename": "_________________________________100___-Xiaomi-Redmi_K20_Pro-Adreno__TM__640-1797186262.json"
-  },
-  {
-    "game": "007_First_Light",
-    "manufacturer": "OPD2514",
-    "device": "Adreno__TM__840",
-    "timestamp": 1797186153,
-    "filename": "007_First_Light-OnePlus-OPD2514-Adreno__TM__840-1797186153.json"
   }
 ]
