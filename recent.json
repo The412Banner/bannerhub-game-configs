@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2026",
+    "manufacturer": "24069PC21G",
+    "device": "Adreno__TM__735",
+    "timestamp": 1797337818,
+    "filename": "Pro_Evolution_Soccer_2026-Xiaomi-24069PC21G-Adreno__TM__735-1797337818.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__650",
     "timestamp": 1797270804,
     "filename": "Resident_Evil_5-Xiaomi-23043RP34G-Adreno__TM__650-1797270804.json"
-  },
-  {
-    "game": "Mafia_II__Classic_",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1797269081,
-    "filename": "Mafia_II__Classic_-INFINIX-Infinix_X6853-Mali-G57_MC2-1797269081.json"
   }
 ]
