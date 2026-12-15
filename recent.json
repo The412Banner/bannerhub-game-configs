@@ -2,6 +2,13 @@
   {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Mali",
+    "device": "G57",
+    "timestamp": 1797300480,
+    "filename": "Grand_Theft_Auto_V_Legacy-realme-RMX3938-Mali-G57-1797300480.json"
+  },
+  {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "Mali",
     "device": "G57_MC2",
     "timestamp": 1797292545,
     "filename": "Grand_Theft_Auto_V_Legacy-OPPO-CPH2695-Mali-G57_MC2-1797292545.json"
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__750",
     "timestamp": 1797211682,
     "filename": "Need_for_Speed__Heat-samsung-SM-F741B-Adreno__TM__750-1797211682.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1797204177,
-    "filename": "Grand_Theft_Auto_V_Legacy-INFINIX-Infinix_X6882-Mali-G57_MC2-1797204177.json"
   }
 ]
