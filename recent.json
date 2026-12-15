@@ -1,5 +1,12 @@
 [
   {
+    "game": "Mafia__Definitive_Edition",
+    "manufacturer": "Pocket_FIT",
+    "device": "Adreno__TM__750",
+    "timestamp": 1797358163,
+    "filename": "Mafia__Definitive_Edition-AYANEO-Pocket_FIT-Adreno__TM__750-1797358163.json"
+  },
+  {
     "game": "Mortal_Kombat_Komplete_Edition",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "G78",
     "timestamp": 1797288018,
     "filename": "rFactor-samsung-SM-G991B-Mali-G78-1797288018.json"
-  },
-  {
-    "game": "Left_4_Dead_2",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1797278744,
-    "filename": "Left_4_Dead_2-Xiaomi-2201116TG-Mali-G57_MC2-1797278744.json"
   }
 ]
