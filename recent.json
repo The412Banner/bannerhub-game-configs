@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
+    "manufacturer": "Odin3",
+    "device": "Adreno__TM__830",
+    "timestamp": 1797308113,
+    "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-ayn-Odin3-Adreno__TM__830-1797308113.json"
+  },
+  {
     "game": "PRO_EVOLUTION_SOCCER_2018",
     "manufacturer": "CPH2825",
     "device": "Adreno__TM__722",
@@ -131,12 +138,5 @@
     "device": "G57",
     "timestamp": 1797248423,
     "filename": "Pro_Evolution_Soccer_2013-INFINIX-Infinix_X6725-Mali-G57-1797248423.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G57",
-    "timestamp": 1797245796,
-    "filename": "Grand_Theft_Auto_V_Legacy-TECNO-TECNO_KI5k-Mali-G57-1797245796.json"
   }
 ]
