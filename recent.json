@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "RMX3709",
+    "device": "Adreno__TM__730",
+    "timestamp": 1797361911,
+    "filename": "Pro_Evolution_Soccer_2013-realme-RMX3709-Adreno__TM__730-1797361911.json"
+  },
+  {
     "game": "Mafia__Definitive_Edition",
     "manufacturer": "Pocket_FIT",
     "device": "Adreno__TM__750",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1797289493,
     "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A155M-Mali-G57_MC2-1797289493.json"
-  },
-  {
-    "game": "rFactor",
-    "manufacturer": "Mali",
-    "device": "G78",
-    "timestamp": 1797288018,
-    "filename": "rFactor-samsung-SM-G991B-Mali-G78-1797288018.json"
   }
 ]
