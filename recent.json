@@ -1,6 +1,13 @@
 [
   {
     "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1797361999,
+    "filename": "Pro_Evolution_Soccer_2013-motorola-moto_g06-Mali-G52_MC2-1797361999.json"
+  },
+  {
+    "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "RMX3709",
     "device": "Adreno__TM__730",
     "timestamp": 1797361911,
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1797292545,
     "filename": "Grand_Theft_Auto_V_Legacy-OPPO-CPH2695-Mali-G57_MC2-1797292545.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1797289493,
-    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A155M-Mali-G57_MC2-1797289493.json"
   }
 ]
