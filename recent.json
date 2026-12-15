@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "Mali",
+    "device": "G68",
+    "timestamp": 1797372615,
+    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A176B-Mali-G68-1797372615.json"
+  },
+  {
     "game": "Matriarch",
     "manufacturer": "24117RK2CG",
     "device": "Adreno__TM__750",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__722",
     "timestamp": 1797307458,
     "filename": "PRO_EVOLUTION_SOCCER_2018-OPPO-CPH2825-Adreno__TM__722-1797307458.json"
-  },
-  {
-    "game": "PRO_EVOLUTION_SOCCER_2018",
-    "manufacturer": "CPH2825",
-    "device": "Adreno__TM__722",
-    "timestamp": 1797307419,
-    "filename": "PRO_EVOLUTION_SOCCER_2018-OPPO-CPH2825-Adreno__TM__722-1797307419.json"
   }
 ]
