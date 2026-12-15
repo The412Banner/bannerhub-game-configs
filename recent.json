@@ -1,5 +1,12 @@
 [
   {
+    "game": "Matriarch",
+    "manufacturer": "24117RK2CG",
+    "device": "Adreno__TM__750",
+    "timestamp": 1797369739,
+    "filename": "Matriarch-Xiaomi-24117RK2CG-Adreno__TM__750-1797369739.json"
+  },
+  {
     "game": "Microsoft__Windows__Operating_System",
     "manufacturer": "Mali",
     "device": "G615_MC6",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__722",
     "timestamp": 1797307419,
     "filename": "PRO_EVOLUTION_SOCCER_2018-OPPO-CPH2825-Adreno__TM__722-1797307419.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G57",
-    "timestamp": 1797300480,
-    "filename": "Grand_Theft_Auto_V_Legacy-realme-RMX3938-Mali-G57-1797300480.json"
   }
 ]
