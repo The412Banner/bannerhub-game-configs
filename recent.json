@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "Mali",
+    "device": "G57",
+    "timestamp": 1797447890,
+    "filename": "Pro_Evolution_Soccer_2013-realme-RMX3938-Mali-G57-1797447890.json"
+  },
+  {
     "game": "Grand_Theft_Auto_IV_________________________________________",
     "manufacturer": "Mali",
     "device": "G68_MC4",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__735",
     "timestamp": 1797395830,
     "filename": "FIFA_19-Xiaomi-24069PC21G-Adreno__TM__735-1797395830.json"
-  },
-  {
-    "game": "FIFA_19",
-    "manufacturer": "24069PC21G",
-    "device": "Adreno__TM__735",
-    "timestamp": 1797395820,
-    "filename": "FIFA_19-Xiaomi-24069PC21G-Adreno__TM__735-1797395820.json"
   }
 ]
