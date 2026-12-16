@@ -1,5 +1,12 @@
 [
   {
+    "game": "Microsoft__Games_for_Windows__-_LIVE",
+    "manufacturer": "Mali",
+    "device": "G57",
+    "timestamp": 1797433943,
+    "filename": "Microsoft__Games_for_Windows__-_LIVE-INFINIX-Infinix_X6725-Mali-G57-1797433943.json"
+  },
+  {
     "game": "rockstar-games-launcher-1-0-111-3202",
     "manufacturer": "Mali",
     "device": "G57",
@@ -131,12 +138,5 @@
     "device": "G68",
     "timestamp": 1797372615,
     "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A176B-Mali-G68-1797372615.json"
-  },
-  {
-    "game": "Matriarch",
-    "manufacturer": "24117RK2CG",
-    "device": "Adreno__TM__750",
-    "timestamp": 1797369739,
-    "filename": "Matriarch-Xiaomi-24117RK2CG-Adreno__TM__750-1797369739.json"
   }
 ]
