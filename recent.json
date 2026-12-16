@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_IV_________________________________________",
+    "manufacturer": "Mali",
+    "device": "G68_MC4",
+    "timestamp": 1797442101,
+    "filename": "Grand_Theft_Auto_IV_________________________________________-Xiaomi-22101316UG-Mali-G68_MC4-1797442101.json"
+  },
+  {
     "game": "The_Last_of_Us__Part_II_Remastered",
     "manufacturer": "I2501",
     "device": "Adreno__TM__840",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__735",
     "timestamp": 1797395820,
     "filename": "FIFA_19-Xiaomi-24069PC21G-Adreno__TM__735-1797395820.json"
-  },
-  {
-    "game": "THE_KING_OF_FIGHTERS_XIII_GLOBAL_MATCH",
-    "manufacturer": "Mi_9T",
-    "device": "Adreno__TM__618",
-    "timestamp": 1797393213,
-    "filename": "THE_KING_OF_FIGHTERS_XIII_GLOBAL_MATCH-Xiaomi-Mi_9T-Adreno__TM__618-1797393213.json"
   }
 ]
