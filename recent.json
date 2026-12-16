@@ -1,5 +1,12 @@
 [
   {
+    "game": "Simpsons_Hit___Run__TM_",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1797449361,
+    "filename": "Simpsons_Hit___Run__TM_-Xiaomi-24117RN76L-Mali-G57_MC2-1797449361.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "Mali",
     "device": "G57",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1797401348,
     "filename": "acShowroom-Xiaomi-2510DRA23G-Mali-G57_MC2-1797401348.json"
-  },
-  {
-    "game": "FIFA_19",
-    "manufacturer": "24069PC21G",
-    "device": "Adreno__TM__735",
-    "timestamp": 1797395830,
-    "filename": "FIFA_19-Xiaomi-24069PC21G-Adreno__TM__735-1797395830.json"
   }
 ]
