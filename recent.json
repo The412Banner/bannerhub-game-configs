@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1797438508,
+    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A155M-Mali-G57_MC2-1797438508.json"
+  },
+  {
     "game": "Microsoft__Games_for_Windows__-_LIVE",
     "manufacturer": "Mali",
     "device": "G57",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__619",
     "timestamp": 1797390350,
     "filename": "Pro_Evolution_Soccer_2013-samsung-SM-M236B-Adreno__TM__619-1797390350.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "Mali",
-    "device": "G68",
-    "timestamp": 1797372615,
-    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A176B-Mali-G68-1797372615.json"
   }
 ]
