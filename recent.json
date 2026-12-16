@@ -1,5 +1,12 @@
 [
   {
+    "game": "Sonic_and_the_Fallen_Star",
+    "manufacturer": "BV5200_Pro",
+    "device": "PowerVR_Rogue_GE8320",
+    "timestamp": 1797462816,
+    "filename": "Sonic_and_the_Fallen_Star-Blackview-BV5200_Pro-PowerVR_Rogue_GE8320-1797462816.json"
+  },
+  {
     "game": "God_of_War_________",
     "manufacturer": "NX741J",
     "device": "Adreno__TM__840",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1797406860,
     "filename": "Pro_Evolution_Soccer_2013-INFINIX-Infinix_X6731B-Mali-G57_MC2-1797406860.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G615_MC2",
-    "timestamp": 1797403540,
-    "filename": "Grand_Theft_Auto_V_Legacy-motorola-motorola_edge_60_fusion-Mali-G615_MC2-1797403540.json"
   }
 ]
