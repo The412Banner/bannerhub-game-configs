@@ -1,5 +1,12 @@
 [
   {
+    "game": "FIFA_19",
+    "manufacturer": "24069PC21G",
+    "device": "Adreno__TM__735",
+    "timestamp": 1797395820,
+    "filename": "FIFA_19-Xiaomi-24069PC21G-Adreno__TM__735-1797395820.json"
+  },
+  {
     "game": "THE_KING_OF_FIGHTERS_XIII_GLOBAL_MATCH",
     "manufacturer": "Mi_9T",
     "device": "Adreno__TM__618",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__722",
     "timestamp": 1797307908,
     "filename": "PRO_EVOLUTION_SOCCER_2018-OPPO-CPH2825-Adreno__TM__722-1797307908.json"
-  },
-  {
-    "game": "PRO_EVOLUTION_SOCCER_2018",
-    "manufacturer": "CPH2825",
-    "device": "Adreno__TM__722",
-    "timestamp": 1797307870,
-    "filename": "PRO_EVOLUTION_SOCCER_2018-OPPO-CPH2825-Adreno__TM__722-1797307870.json"
   }
 ]
