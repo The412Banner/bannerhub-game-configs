@@ -1,5 +1,12 @@
 [
   {
+    "game": "Ryse__Son_of_Rome",
+    "manufacturer": "G925",
+    "device": "Immortalis_MC11",
+    "timestamp": 1797540615,
+    "filename": "Ryse__Son_of_Rome-Xiaomi-2602BPC18G-Mali-G925-Immortalis_MC11-1797540615.json"
+  },
+  {
     "game": "Euro_Truck_Simulator_2_Demo",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "G68_MC4",
     "timestamp": 1797442101,
     "filename": "Grand_Theft_Auto_IV_________________________________________-Xiaomi-22101316UG-Mali-G68_MC4-1797442101.json"
-  },
-  {
-    "game": "The_Last_of_Us__Part_II_Remastered",
-    "manufacturer": "I2501",
-    "device": "Adreno__TM__840",
-    "timestamp": 1797440922,
-    "filename": "The_Last_of_Us__Part_II_Remastered-vivo-I2501-Adreno__TM__840-1797440922.json"
   }
 ]
