@@ -1,5 +1,12 @@
 [
   {
+    "game": "Prototype_2",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1797518148,
+    "filename": "Prototype_2-TECNO-TECNO_LJ6-Mali-G57_MC2-1797518148.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "G68",
     "timestamp": 1797429460,
     "filename": "GSE-samsung-SM-A266B-Mali-G68-1797429460.json"
-  },
-  {
-    "game": "Red_Dead_Redemption_2",
-    "manufacturer": "2410DPN6CC",
-    "device": "Adreno__TM__830",
-    "timestamp": 1797428236,
-    "filename": "Red_Dead_Redemption_2-Xiaomi-2410DPN6CC-Adreno__TM__830-1797428236.json"
   }
 ]
