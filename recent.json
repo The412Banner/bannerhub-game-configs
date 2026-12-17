@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1797548753,
+    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A075M-Mali-G57_MC2-1797548753.json"
+  },
+  {
     "game": "BootstrapPackagedGame",
     "manufacturer": "S721B",
     "device": "ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_304_",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1797449361,
     "filename": "Simpsons_Hit___Run__TM_-Xiaomi-24117RN76L-Mali-G57_MC2-1797449361.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "Mali",
-    "device": "G57",
-    "timestamp": 1797447890,
-    "filename": "Pro_Evolution_Soccer_2013-realme-RMX3938-Mali-G57-1797447890.json"
   }
 ]
