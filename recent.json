@@ -1,5 +1,12 @@
 [
   {
+    "game": "MotoGp08",
+    "manufacturer": "24069PC21G",
+    "device": "Adreno__TM__735",
+    "timestamp": 1797520384,
+    "filename": "MotoGp08-Xiaomi-24069PC21G-Adreno__TM__735-1797520384.json"
+  },
+  {
     "game": "Prototype_2",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "G57",
     "timestamp": 1797433256,
     "filename": "rockstar-games-launcher-1-0-111-3202-INFINIX-Infinix_X6725-Mali-G57-1797433256.json"
-  },
-  {
-    "game": "GSE",
-    "manufacturer": "Mali",
-    "device": "G68",
-    "timestamp": 1797429460,
-    "filename": "GSE-samsung-SM-A266B-Mali-G68-1797429460.json"
   }
 ]
