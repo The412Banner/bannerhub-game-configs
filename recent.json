@@ -1,5 +1,12 @@
 [
   {
+    "game": "Legends_Untold__Achilles",
+    "manufacturer": "Mali",
+    "device": "G68",
+    "timestamp": 1797467255,
+    "filename": "Legends_Untold__Achilles-samsung-SM-A356B-Mali-G68-1797467255.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1797407092,
     "filename": "Pro_Evolution_Soccer_2013-INFINIX-Infinix_X6731B-Mali-G57_MC2-1797407092.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1797407077,
-    "filename": "Pro_Evolution_Soccer_2013-INFINIX-Infinix_X6731B-Mali-G57_MC2-1797407077.json"
   }
 ]
