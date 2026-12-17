@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1797466499,
+    "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-2311DRN14I-Mali-G52_MC2-1797466499.json"
+  },
+  {
     "game": "Sonic_and_the_Fallen_Star",
     "manufacturer": "BV5200_Pro",
     "device": "PowerVR_Rogue_GE8320",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1797407077,
     "filename": "Pro_Evolution_Soccer_2013-INFINIX-Infinix_X6731B-Mali-G57_MC2-1797407077.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1797406860,
-    "filename": "Pro_Evolution_Soccer_2013-INFINIX-Infinix_X6731B-Mali-G57_MC2-1797406860.json"
   }
 ]
