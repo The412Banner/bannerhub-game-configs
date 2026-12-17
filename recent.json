@@ -1,5 +1,12 @@
 [
   {
+    "game": "BootstrapPackagedGame",
+    "manufacturer": "S721B",
+    "device": "ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_304_",
+    "timestamp": 1797540666,
+    "filename": "BootstrapPackagedGame-samsung-SM-S721B-ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_304_-1797540666.json"
+  },
+  {
     "game": "Ryse__Son_of_Rome",
     "manufacturer": "G925",
     "device": "Immortalis_MC11",
@@ -131,12 +138,5 @@
     "device": "G57",
     "timestamp": 1797447890,
     "filename": "Pro_Evolution_Soccer_2013-realme-RMX3938-Mali-G57-1797447890.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_IV_________________________________________",
-    "manufacturer": "Mali",
-    "device": "G68_MC4",
-    "timestamp": 1797442101,
-    "filename": "Grand_Theft_Auto_IV_________________________________________-Xiaomi-22101316UG-Mali-G68_MC4-1797442101.json"
   }
 ]
