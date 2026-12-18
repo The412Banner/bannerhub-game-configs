@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "Mali",
+    "device": "G52",
+    "timestamp": 1797636445,
+    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A145M-Mali-G52-1797636445.json"
+  },
+  {
     "game": "Deus_Ex__Human_Revolution_-_Director_s_Cut",
     "manufacturer": "X808U",
     "device": "Adreno__TM__730",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__735",
     "timestamp": 1797520384,
     "filename": "MotoGp08-Xiaomi-24069PC21G-Adreno__TM__735-1797520384.json"
-  },
-  {
-    "game": "Prototype_2",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1797518148,
-    "filename": "Prototype_2-TECNO-TECNO_LJ6-Mali-G57_MC2-1797518148.json"
   }
 ]
