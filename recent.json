@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "26012RN62L",
+    "device": "Adreno__TM__610",
+    "timestamp": 1797604053,
+    "filename": "Pro_Evolution_Soccer_2013-Xiaomi-26012RN62L-Adreno__TM__610-1797604053.json"
+  },
+  {
     "game": "Mafia_II__Classic_",
     "manufacturer": "25098RA98G",
     "device": "Adreno__TM__710",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__840",
     "timestamp": 1797486519,
     "filename": "God_of_War-samsung-SM-S948B-Adreno__TM__840-1797486519.json"
-  },
-  {
-    "game": "Euro_Truck_Simulator_2",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1797481209,
-    "filename": "Euro_Truck_Simulator_2-Xiaomi-2510DRA23L-Mali-G57_MC2-1797481209.json"
   }
 ]
