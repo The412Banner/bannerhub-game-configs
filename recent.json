@@ -1,5 +1,12 @@
 [
   {
+    "game": "Devil_May_Cry_4_Special_Edition",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1797581681,
+    "filename": "Devil_May_Cry_4_Special_Edition-samsung-SM-A155F-Mali-G57_MC2-1797581681.json"
+  },
+  {
     "game": "God_of_War_________",
     "manufacturer": "NX741J",
     "device": "Adreno__TM__840",
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1797466499,
     "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-2311DRN14I-Mali-G52_MC2-1797466499.json"
-  },
-  {
-    "game": "Sonic_and_the_Fallen_Star",
-    "manufacturer": "BV5200_Pro",
-    "device": "PowerVR_Rogue_GE8320",
-    "timestamp": 1797462816,
-    "filename": "Sonic_and_the_Fallen_Star-Blackview-BV5200_Pro-PowerVR_Rogue_GE8320-1797462816.json"
   }
 ]
