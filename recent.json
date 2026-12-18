@@ -1,5 +1,12 @@
 [
   {
+    "game": "Wolverine",
+    "manufacturer": "F711B",
+    "device": "Adreno__TM__660",
+    "timestamp": 1797599690,
+    "filename": "Wolverine-samsung-SM-F711B-Adreno__TM__660-1797599690.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "Mali",
     "device": "G68",
@@ -131,12 +138,5 @@
     "device": "Immortalis_MC11",
     "timestamp": 1797476044,
     "filename": "_____2019-Xiaomi-2602BPC18G-Mali-G925-Immortalis_MC11-1797476044.json"
-  },
-  {
-    "game": "Legends_Untold__Achilles",
-    "manufacturer": "Mali",
-    "device": "G68",
-    "timestamp": 1797467255,
-    "filename": "Legends_Untold__Achilles-samsung-SM-A356B-Mali-G68-1797467255.json"
   }
 ]
