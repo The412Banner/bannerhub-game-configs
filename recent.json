@@ -1,5 +1,12 @@
 [
   {
+    "game": "Deus_Ex__Human_Revolution_-_Director_s_Cut",
+    "manufacturer": "X808U",
+    "device": "Adreno__TM__730",
+    "timestamp": 1797632036,
+    "filename": "Deus_Ex__Human_Revolution_-_Director_s_Cut-samsung-SM-X808U-Adreno__TM__730-1797632036.json"
+  },
+  {
     "game": "FIFA_18",
     "manufacturer": "G925",
     "device": "Immortalis_MC12",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1797518148,
     "filename": "Prototype_2-TECNO-TECNO_LJ6-Mali-G57_MC2-1797518148.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1797517035,
-    "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-2502FRA65G-Mali-G57_MC2-1797517035.json"
   }
 ]
