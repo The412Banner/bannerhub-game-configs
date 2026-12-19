@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "Mali",
+    "device": "G57",
+    "timestamp": 1797713401,
+    "filename": "Pro_Evolution_Soccer_2013-realme-RMX5313-Mali-G57-1797713401.json"
+  },
+  {
     "game": "Launcher",
     "manufacturer": "S931B",
     "device": "Adreno__TM__830",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__650",
     "timestamp": 1797656911,
     "filename": "Rise_of_the_Tomb_Raider_-Xiaomi-23043RP34I-Adreno__TM__650-1797656911.json"
-  },
-  {
-    "game": "Mafia_II__Classic_",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1797646857,
-    "filename": "Mafia_II__Classic_-TECNO-TECNO_LH7n-Mali-G57_MC2-1797646857.json"
   }
 ]
