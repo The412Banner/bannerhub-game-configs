@@ -1,5 +1,12 @@
 [
   {
+    "game": "Launcher",
+    "manufacturer": "S931B",
+    "device": "Adreno__TM__830",
+    "timestamp": 1797709723,
+    "filename": "Launcher-samsung-SM-S931B-Adreno__TM__830-1797709723.json"
+  },
+  {
     "game": "PRO_EVOLUTION_SOCCER_2018",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1797646857,
     "filename": "Mafia_II__Classic_-TECNO-TECNO_LH7n-Mali-G57_MC2-1797646857.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "Mali",
-    "device": "G52",
-    "timestamp": 1797636445,
-    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A145M-Mali-G52-1797636445.json"
   }
 ]
