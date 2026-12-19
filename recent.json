@@ -1,5 +1,12 @@
 [
   {
+    "game": "Mafia_II__Classic_",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1797646857,
+    "filename": "Mafia_II__Classic_-TECNO-TECNO_LH7n-Mali-G57_MC2-1797646857.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "Mali",
     "device": "G52",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__810",
     "timestamp": 1797526441,
     "filename": "Tomb_Raider-INFINIX-Infinix_X6878-Adreno__TM__810-1797526441.json"
-  },
-  {
-    "game": "MotoGp08",
-    "manufacturer": "24069PC21G",
-    "device": "Adreno__TM__735",
-    "timestamp": 1797520384,
-    "filename": "MotoGp08-Xiaomi-24069PC21G-Adreno__TM__735-1797520384.json"
   }
 ]
