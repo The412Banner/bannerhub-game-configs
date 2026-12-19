@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "23122PCD1G",
+    "device": "Adreno__TM__710",
+    "timestamp": 1797663649,
+    "filename": "Pro_Evolution_Soccer_2013-Xiaomi-23122PCD1G-Adreno__TM__710-1797663649.json"
+  },
+  {
     "game": "CS_GO_Launcher______________________________________________",
     "manufacturer": "Mali",
     "device": "G57",
@@ -131,12 +138,5 @@
     "device": "ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_304_",
     "timestamp": 1797540666,
     "filename": "BootstrapPackagedGame-samsung-SM-S721B-ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_304_-1797540666.json"
-  },
-  {
-    "game": "Ryse__Son_of_Rome",
-    "manufacturer": "G925",
-    "device": "Immortalis_MC11",
-    "timestamp": 1797540615,
-    "filename": "Ryse__Son_of_Rome-Xiaomi-2602BPC18G-Mali-G925-Immortalis_MC11-1797540615.json"
   }
 ]
