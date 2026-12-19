@@ -1,5 +1,12 @@
 [
   {
+    "game": "PRO_EVOLUTION_SOCCER_2018",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1797698886,
+    "filename": "PRO_EVOLUTION_SOCCER_2018-samsung-SM-A165F-Mali-G57_MC2-1797698886.json"
+  },
+  {
     "game": "NINJA_GAIDEN_3__Razor_s_Edge__NINJA_GAIDEN__Master_Collection_",
     "manufacturer": "S911B",
     "device": "Adreno__TM__740",
@@ -131,12 +138,5 @@
     "device": "G52",
     "timestamp": 1797636445,
     "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A145M-Mali-G52-1797636445.json"
-  },
-  {
-    "game": "Deus_Ex__Human_Revolution_-_Director_s_Cut",
-    "manufacturer": "X808U",
-    "device": "Adreno__TM__730",
-    "timestamp": 1797632036,
-    "filename": "Deus_Ex__Human_Revolution_-_Director_s_Cut-samsung-SM-X808U-Adreno__TM__730-1797632036.json"
   }
 ]
