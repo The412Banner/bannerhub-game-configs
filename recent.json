@@ -1,5 +1,12 @@
 [
   {
+    "game": "CS_GO_Launcher______________________________________________",
+    "manufacturer": "Mali",
+    "device": "G57",
+    "timestamp": 1797661533,
+    "filename": "CS_GO_Launcher______________________________________________-Xiaomi-25028RN03A-Mali-G57-1797661533.json"
+  },
+  {
     "game": "Assassin_s_Creed__IV_Black_Flag_",
     "manufacturer": "Retroid_Pocket_6",
     "device": "Adreno__TM__740",
@@ -131,12 +138,5 @@
     "device": "Immortalis_MC11",
     "timestamp": 1797540615,
     "filename": "Ryse__Son_of_Rome-Xiaomi-2602BPC18G-Mali-G925-Immortalis_MC11-1797540615.json"
-  },
-  {
-    "game": "Euro_Truck_Simulator_2_Demo",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1797539009,
-    "filename": "Euro_Truck_Simulator_2_Demo-Xiaomi-2510DRA23E-Mali-G57_MC2-1797539009.json"
   }
 ]
