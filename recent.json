@@ -1,5 +1,12 @@
 [
   {
+    "game": "PRO_EVOLUTION_SOCCER_2018",
+    "manufacturer": "Mali",
+    "device": "G68_MC4",
+    "timestamp": 1797657886,
+    "filename": "PRO_EVOLUTION_SOCCER_2018-Xiaomi-21091116UG-Mali-G68_MC4-1797657886.json"
+  },
+  {
     "game": "Rise_of_the_Tomb_Raider_",
     "manufacturer": "23043RP34I",
     "device": "Adreno__TM__650",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1797538989,
     "filename": "Euro_Truck_Simulator_2_Demo-Xiaomi-2510DRA23E-Mali-G57_MC2-1797538989.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G720_MC7",
-    "timestamp": 1797538837,
-    "filename": "Grand_Theft_Auto_V_Legacy-INFINIX-Infinix_X6891-Mali-G720_MC7-1797538837.json"
   }
 ]
