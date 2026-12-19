@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "V2348",
+    "device": "Adreno__TM__720",
+    "timestamp": 1797668992,
+    "filename": "Grand_Theft_Auto_V_Legacy-vivo-V2348-Adreno__TM__720-1797668992.json"
+  },
+  {
     "game": "Sandcastle",
     "manufacturer": "Mali",
     "device": "G615_MC6",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__610",
     "timestamp": 1797604053,
     "filename": "Pro_Evolution_Soccer_2013-Xiaomi-26012RN62L-Adreno__TM__610-1797604053.json"
-  },
-  {
-    "game": "Mafia_II__Classic_",
-    "manufacturer": "25098RA98G",
-    "device": "Adreno__TM__710",
-    "timestamp": 1797601115,
-    "filename": "Mafia_II__Classic_-Xiaomi-25098RA98G-Adreno__TM__710-1797601115.json"
   }
 ]
