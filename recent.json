@@ -1,5 +1,12 @@
 [
   {
+    "game": "Guitar_Hero_III",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1797811064,
+    "filename": "Guitar_Hero_III-Xiaomi-24117RN76L-Mali-G57_MC2-1797811064.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "NX1",
     "device": "Adreno__TM__810",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1797778204,
     "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A075M-Mali-G57_MC2-1797778204.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1797778105,
-    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A075M-Mali-G57_MC2-1797778105.json"
   }
 ]
