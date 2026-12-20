@@ -1,5 +1,12 @@
 [
   {
+    "game": "birdgame",
+    "manufacturer": "Mali",
+    "device": "G720_MC8",
+    "timestamp": 1797754859,
+    "filename": "birdgame-Xiaomi-2511FPC34G-Mali-G720_MC8-1797754859.json"
+  },
+  {
     "game": "Shadow_of_the_Tomb_Raider__Definitive_Edition",
     "manufacturer": "23043RP34I",
     "device": "Adreno__TM__650",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__710",
     "timestamp": 1797663649,
     "filename": "Pro_Evolution_Soccer_2013-Xiaomi-23122PCD1G-Adreno__TM__710-1797663649.json"
-  },
-  {
-    "game": "CS_GO_Launcher______________________________________________",
-    "manufacturer": "Mali",
-    "device": "G57",
-    "timestamp": 1797661533,
-    "filename": "CS_GO_Launcher______________________________________________-Xiaomi-25028RN03A-Mali-G57-1797661533.json"
   }
 ]
