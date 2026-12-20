@@ -1,5 +1,12 @@
 [
   {
+    "game": "Microsoft_Visual_C___v14_Redistributable__x64__-_14_50_35719",
+    "manufacturer": "24048RN6CG",
+    "device": "PowerVR_Rogue_GE8322",
+    "timestamp": 1797790667,
+    "filename": "Microsoft_Visual_C___v14_Redistributable__x64__-_14_50_35719-Xiaomi-24048RN6CG-PowerVR_Rogue_GE8322-1797790667.json"
+  },
+  {
     "game": "ULTRAKILL",
     "manufacturer": "Mali",
     "device": "G615_MC6",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__830",
     "timestamp": 1797697835,
     "filename": "DOOM__3__BFG_Edition_-samsung-SM-S931B-Adreno__TM__830-1797697835.json"
-  },
-  {
-    "game": "Assassin_s_Creed__IV_Black_Flag_",
-    "manufacturer": "25053PC47G",
-    "device": "Adreno__TM__825",
-    "timestamp": 1797686688,
-    "filename": "Assassin_s_Creed__IV_Black_Flag_-Xiaomi-25053PC47G-Adreno__TM__825-1797686688.json"
   }
 ]
