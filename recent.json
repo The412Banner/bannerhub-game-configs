@@ -1,5 +1,12 @@
 [
   {
+    "game": "DRAGON_BALL_FighterZ",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1797732837,
+    "filename": "DRAGON_BALL_FighterZ-Xiaomi-23106RN0DA-Mali-G52_MC2-1797732837.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "Mali",
     "device": "G57",
@@ -131,12 +138,5 @@
     "device": "G68_MC4",
     "timestamp": 1797657886,
     "filename": "PRO_EVOLUTION_SOCCER_2018-Xiaomi-21091116UG-Mali-G68_MC4-1797657886.json"
-  },
-  {
-    "game": "Rise_of_the_Tomb_Raider_",
-    "manufacturer": "23043RP34I",
-    "device": "Adreno__TM__650",
-    "timestamp": 1797656911,
-    "filename": "Rise_of_the_Tomb_Raider_-Xiaomi-23043RP34I-Adreno__TM__650-1797656911.json"
   }
 ]
