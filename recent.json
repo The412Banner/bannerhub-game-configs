@@ -1,5 +1,12 @@
 [
   {
+    "game": "DRAGON_BALL_XENOVERSE_2",
+    "manufacturer": "25053PC47G",
+    "device": "Adreno__TM__825",
+    "timestamp": 1797801948,
+    "filename": "DRAGON_BALL_XENOVERSE_2-Xiaomi-25053PC47G-Adreno__TM__825-1797801948.json"
+  },
+  {
     "game": "Euro_Truck_Simulator_2",
     "manufacturer": "Mali",
     "device": "G615_MC6",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1797777626,
     "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A075M-Mali-G57_MC2-1797777626.json"
-  },
-  {
-    "game": "MaxPayne2___________________________________________________",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1797769323,
-    "filename": "MaxPayne2___________________________________________________-realme-RMX2020-Mali-G52_MC2-1797769323.json"
   }
 ]
