@@ -1,5 +1,12 @@
 [
   {
+    "game": "Shadow_of_the_Tomb_Raider__Definitive_Edition",
+    "manufacturer": "23043RP34I",
+    "device": "Adreno__TM__650",
+    "timestamp": 1797741772,
+    "filename": "Shadow_of_the_Tomb_Raider__Definitive_Edition-Xiaomi-23043RP34I-Adreno__TM__650-1797741772.json"
+  },
+  {
     "game": "DRAGON_BALL_FighterZ",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__740",
     "timestamp": 1797660118,
     "filename": "Assassin_s_Creed__IV_Black_Flag_-Moorechip-Retroid_Pocket_6-Adreno__TM__740-1797660118.json"
-  },
-  {
-    "game": "PRO_EVOLUTION_SOCCER_2018",
-    "manufacturer": "Mali",
-    "device": "G68_MC4",
-    "timestamp": 1797657886,
-    "filename": "PRO_EVOLUTION_SOCCER_2018-Xiaomi-21091116UG-Mali-G68_MC4-1797657886.json"
   }
 ]
