@@ -1,5 +1,12 @@
 [
   {
+    "game": "Battlefield__1",
+    "manufacturer": "A528B",
+    "device": "Adreno__TM__642L",
+    "timestamp": 1797801713,
+    "filename": "Battlefield__1-samsung-SM-A528B-Adreno__TM__642L-1797801713.json"
+  },
+  {
     "game": "Sleeping_Dogs",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__650",
     "timestamp": 1797742951,
     "filename": "Shadow_of_the_Tomb_Raider__Definitive_Edition-Xiaomi-23043RP34I-Adreno__TM__650-1797742951.json"
-  },
-  {
-    "game": "Shadow_of_the_Tomb_Raider__Definitive_Edition",
-    "manufacturer": "23043RP34I",
-    "device": "Adreno__TM__650",
-    "timestamp": 1797741772,
-    "filename": "Shadow_of_the_Tomb_Raider__Definitive_Edition-Xiaomi-23043RP34I-Adreno__TM__650-1797741772.json"
   }
 ]
