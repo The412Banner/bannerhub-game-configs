@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
+    "manufacturer": "Redmi_Note_8_Pro",
+    "device": "mt6785",
+    "timestamp": 1797792487,
+    "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-Xiaomi-Redmi_Note_8_Pro-mt6785-1797792487.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2017",
     "manufacturer": "Mali",
     "device": "G57",
@@ -131,12 +138,5 @@
     "device": "G57",
     "timestamp": 1797713401,
     "filename": "Pro_Evolution_Soccer_2013-realme-RMX5313-Mali-G57-1797713401.json"
-  },
-  {
-    "game": "Launcher",
-    "manufacturer": "S931B",
-    "device": "Adreno__TM__830",
-    "timestamp": 1797709723,
-    "filename": "Launcher-samsung-SM-S931B-Adreno__TM__830-1797709723.json"
   }
 ]
