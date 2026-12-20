@@ -1,5 +1,12 @@
 [
   {
+    "game": "Subnautica",
+    "manufacturer": "Mali",
+    "device": "G720_MC8",
+    "timestamp": 1797791289,
+    "filename": "Subnautica-Xiaomi-2511FPC34G-Mali-G720_MC8-1797791289.json"
+  },
+  {
     "game": "ULTRAKILL",
     "manufacturer": "Mali",
     "device": "G615_MC6",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1797698886,
     "filename": "PRO_EVOLUTION_SOCCER_2018-samsung-SM-A165F-Mali-G57_MC2-1797698886.json"
-  },
-  {
-    "game": "NINJA_GAIDEN_3__Razor_s_Edge__NINJA_GAIDEN__Master_Collection_",
-    "manufacturer": "S911B",
-    "device": "Adreno__TM__740",
-    "timestamp": 1797698795,
-    "filename": "NINJA_GAIDEN_3__Razor_s_Edge__NINJA_GAIDEN__Master_Collection_-samsung-SM-S911B-Adreno__TM__740-1797698795.json"
   }
 ]
