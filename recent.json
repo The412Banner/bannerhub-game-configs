@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2017",
+    "manufacturer": "Mali",
+    "device": "G57",
+    "timestamp": 1797791555,
+    "filename": "Pro_Evolution_Soccer_2017-realme-RMX3830-Mali-G57-1797791555.json"
+  },
+  {
     "game": "Subnautica",
     "manufacturer": "Mali",
     "device": "G720_MC8",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__830",
     "timestamp": 1797709723,
     "filename": "Launcher-samsung-SM-S931B-Adreno__TM__830-1797709723.json"
-  },
-  {
-    "game": "PRO_EVOLUTION_SOCCER_2018",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1797698886,
-    "filename": "PRO_EVOLUTION_SOCCER_2018-samsung-SM-A165F-Mali-G57_MC2-1797698886.json"
   }
 ]
