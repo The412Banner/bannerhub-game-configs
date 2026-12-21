@@ -1,5 +1,12 @@
 [
   {
+    "game": "Microsoft_Visual_C___v14_Redistributable__x64__-_14_50_35719",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1797885362,
+    "filename": "Microsoft_Visual_C___v14_Redistributable__x64__-_14_50_35719-Xiaomi-2404ARN45A-Mali-G52_MC2-1797885362.json"
+  },
+  {
     "game": "Souldiers",
     "manufacturer": "RMX2170",
     "device": "Adreno__TM__618",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__840",
     "timestamp": 1797836311,
     "filename": "Marvel_Rivals-samsung-SM-S948B-Adreno__TM__840-1797836311.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1797832446,
-    "filename": "Pro_Evolution_Soccer_2013-motorola-moto_g_50__5G-Mali-G57_MC2-1797832446.json"
   }
 ]
