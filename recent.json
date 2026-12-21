@@ -1,5 +1,12 @@
 [
   {
+    "game": "mcclauncher",
+    "manufacturer": "G925",
+    "device": "Immortalis_MC11",
+    "timestamp": 1797863513,
+    "filename": "mcclauncher-Xiaomi-2602BPC18G-Mali-G925-Immortalis_MC11-1797863513.json"
+  },
+  {
     "game": "Castlevania__Lords_of_Shadow_2",
     "manufacturer": "G925",
     "device": "Immortalis_MC11",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__710",
     "timestamp": 1797821154,
     "filename": "Assassin_s_Creed__Rogue-Xiaomi-2312DRA50G-Adreno__TM__710-1797821154.json"
-  },
-  {
-    "game": "Guitar_Hero_III",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1797811064,
-    "filename": "Guitar_Hero_III-Xiaomi-24117RN76L-Mali-G57_MC2-1797811064.json"
   }
 ]
