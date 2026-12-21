@@ -1,5 +1,12 @@
 [
   {
+    "game": "Sniper_Ghost_Warrior_2",
+    "manufacturer": "RMX3363",
+    "device": "Adreno__TM__642L",
+    "timestamp": 1797888128,
+    "filename": "Sniper_Ghost_Warrior_2-realme-RMX3363-Adreno__TM__642L-1797888128.json"
+  },
+  {
     "game": "Microsoft_Visual_C___v14_Redistributable__x64__-_14_50_35719",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "G57",
     "timestamp": 1797837090,
     "filename": "The_LEGO__NINJAGO__Movie_Video_Game-INFINIX-Infinix_X6725-Mali-G57-1797837090.json"
-  },
-  {
-    "game": "Marvel_Rivals",
-    "manufacturer": "S948B",
-    "device": "Adreno__TM__840",
-    "timestamp": 1797836311,
-    "filename": "Marvel_Rivals-samsung-SM-S948B-Adreno__TM__840-1797836311.json"
   }
 ]
