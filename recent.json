@@ -1,5 +1,12 @@
 [
   {
+    "game": "DmC__Devil_May_Cry",
+    "manufacturer": "RMX3363",
+    "device": "Adreno__TM__642L",
+    "timestamp": 1797888148,
+    "filename": "DmC__Devil_May_Cry-realme-RMX3363-Adreno__TM__642L-1797888148.json"
+  },
+  {
     "game": "Castlevania__Lords_of_Shadow_2",
     "manufacturer": "RMX3363",
     "device": "Adreno__TM__642L",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__650",
     "timestamp": 1797848959,
     "filename": "Mafia_II__Classic_-Xiaomi-M2012K11AG-Adreno__TM__650-1797848959.json"
-  },
-  {
-    "game": "Promise_Mascot_Agency",
-    "manufacturer": "8",
-    "device": "256",
-    "timestamp": 1797842076,
-    "filename": "Promise_Mascot_Agency-Xiaomi-2409FPCC4G-PowerVR_B-Series_BXM-8-256-1797842076.json"
   }
 ]
