@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
+    "manufacturer": "Mali",
+    "device": "G720_MC7",
+    "timestamp": 1797824594,
+    "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-Xiaomi-2412DPC0AI-Mali-G720_MC7-1797824594.json"
+  },
+  {
     "game": "Assassin_s_Creed__Rogue",
     "manufacturer": "2312DRA50G",
     "device": "Adreno__TM__710",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1797782186,
     "filename": "Grand_Theft_Auto_V-Xiaomi-2303ERA42L-Mali-G57_MC2-1797782186.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1797779064,
-    "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-2303ERA42L-Mali-G57_MC2-1797779064.json"
   }
 ]
