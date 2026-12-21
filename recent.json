@@ -1,5 +1,12 @@
 [
   {
+    "game": "Castlevania__Lords_of_Shadow_2",
+    "manufacturer": "RMX3363",
+    "device": "Adreno__TM__642L",
+    "timestamp": 1797888139,
+    "filename": "Castlevania__Lords_of_Shadow_2-realme-RMX3363-Adreno__TM__642L-1797888139.json"
+  },
+  {
     "game": "Sniper_Ghost_Warrior_2",
     "manufacturer": "RMX3363",
     "device": "Adreno__TM__642L",
@@ -131,12 +138,5 @@
     "device": "256",
     "timestamp": 1797842076,
     "filename": "Promise_Mascot_Agency-Xiaomi-2409FPCC4G-PowerVR_B-Series_BXM-8-256-1797842076.json"
-  },
-  {
-    "game": "The_LEGO__NINJAGO__Movie_Video_Game",
-    "manufacturer": "Mali",
-    "device": "G57",
-    "timestamp": 1797837090,
-    "filename": "The_LEGO__NINJAGO__Movie_Video_Game-INFINIX-Infinix_X6725-Mali-G57-1797837090.json"
   }
 ]
