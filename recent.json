@@ -1,5 +1,12 @@
 [
   {
+    "game": "Mafia_II__Classic_",
+    "manufacturer": "M2012K11AG",
+    "device": "Adreno__TM__650",
+    "timestamp": 1797848959,
+    "filename": "Mafia_II__Classic_-Xiaomi-M2012K11AG-Adreno__TM__650-1797848959.json"
+  },
+  {
     "game": "Promise_Mascot_Agency",
     "manufacturer": "8",
     "device": "256",
@@ -131,12 +138,5 @@
     "device": "G57",
     "timestamp": 1797791555,
     "filename": "Pro_Evolution_Soccer_2017-realme-RMX3830-Mali-G57-1797791555.json"
-  },
-  {
-    "game": "Subnautica",
-    "manufacturer": "Mali",
-    "device": "G720_MC8",
-    "timestamp": 1797791289,
-    "filename": "Subnautica-Xiaomi-2511FPC34G-Mali-G720_MC8-1797791289.json"
   }
 ]
