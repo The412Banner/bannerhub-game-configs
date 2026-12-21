@@ -1,5 +1,12 @@
 [
   {
+    "game": "HALLO_4",
+    "manufacturer": "G925",
+    "device": "Immortalis_MC11",
+    "timestamp": 1797863494,
+    "filename": "HALLO_4-Xiaomi-2602BPC18G-Mali-G925-Immortalis_MC11-1797863494.json"
+  },
+  {
     "game": "Mafia_II__Classic_",
     "manufacturer": "M2012K11AG",
     "device": "Adreno__TM__650",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__825",
     "timestamp": 1797801948,
     "filename": "DRAGON_BALL_XENOVERSE_2-Xiaomi-25053PC47G-Adreno__TM__825-1797801948.json"
-  },
-  {
-    "game": "Euro_Truck_Simulator_2",
-    "manufacturer": "Mali",
-    "device": "G615_MC6",
-    "timestamp": 1797801913,
-    "filename": "Euro_Truck_Simulator_2-INFINIX-Infinix_X6873-Mali-G615_MC6-1797801913.json"
   }
 ]
