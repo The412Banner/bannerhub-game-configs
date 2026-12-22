@@ -1,5 +1,12 @@
 [
   {
+    "game": "MudRunner",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1797956215,
+    "filename": "MudRunner-TECNO-TECNO_CK6-Mali-G52_MC2-1797956215.json"
+  },
+  {
     "game": "Mafia_II__Classic_",
     "manufacturer": "Mali",
     "device": "G615_MC2",
@@ -131,12 +138,5 @@
     "device": "PowerVR_Rogue_GE8320",
     "timestamp": 1797868518,
     "filename": "Microsoft_R__DirectX_for_Windows_R_-samsung-SM-A125F-PowerVR_Rogue_GE8320-1797868518.json"
-  },
-  {
-    "game": "Microsoft_Visual_C___v14_Redistributable__x64__-_14_50_35719",
-    "manufacturer": "A125F",
-    "device": "PowerVR_Rogue_GE8320",
-    "timestamp": 1797867493,
-    "filename": "Microsoft_Visual_C___v14_Redistributable__x64__-_14_50_35719-samsung-SM-A125F-PowerVR_Rogue_GE8320-1797867493.json"
   }
 ]
