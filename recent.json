@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pizza_Tower",
+    "manufacturer": "TB128FU",
+    "device": "Adreno__TM__610",
+    "timestamp": 1797933329,
+    "filename": "Pizza_Tower-LENOVO-TB128FU-Adreno__TM__610-1797933329.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "NX1",
     "device": "Adreno__TM__810",
@@ -131,12 +138,5 @@
     "device": "Immortalis_MC11",
     "timestamp": 1797863494,
     "filename": "HALLO_4-Xiaomi-2602BPC18G-Mali-G925-Immortalis_MC11-1797863494.json"
-  },
-  {
-    "game": "Mafia_II__Classic_",
-    "manufacturer": "M2012K11AG",
-    "device": "Adreno__TM__650",
-    "timestamp": 1797859677,
-    "filename": "Mafia_II__Classic_-Xiaomi-M2012K11AG-Adreno__TM__650-1797859677.json"
   }
 ]
