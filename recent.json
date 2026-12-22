@@ -1,5 +1,12 @@
 [
   {
+    "game": "Mafia_II__Classic_",
+    "manufacturer": "Mali",
+    "device": "G615_MC2",
+    "timestamp": 1797953596,
+    "filename": "Mafia_II__Classic_-INFINIX-Infinix_X6857-Mali-G615_MC2-1797953596.json"
+  },
+  {
     "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
     "manufacturer": "Mali",
     "device": "G615_MC6",
@@ -131,12 +138,5 @@
     "device": "PowerVR_Rogue_GE8320",
     "timestamp": 1797867493,
     "filename": "Microsoft_Visual_C___v14_Redistributable__x64__-_14_50_35719-samsung-SM-A125F-PowerVR_Rogue_GE8320-1797867493.json"
-  },
-  {
-    "game": "mcclauncher",
-    "manufacturer": "G925",
-    "device": "Immortalis_MC11",
-    "timestamp": 1797863513,
-    "filename": "mcclauncher-Xiaomi-2602BPC18G-Mali-G925-Immortalis_MC11-1797863513.json"
   }
 ]
