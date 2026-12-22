@@ -1,5 +1,12 @@
 [
   {
+    "game": "Red_Dead_Redemption_2",
+    "manufacturer": "I2405",
+    "device": "Adreno__TM__825",
+    "timestamp": 1797902832,
+    "filename": "Red_Dead_Redemption_2-vivo-I2405-Adreno__TM__825-1797902832.json"
+  },
+  {
     "game": "Sekiro___Shadows_Die_Twice_-_GOTY_Edition",
     "manufacturer": "RMX3363",
     "device": "Adreno__TM__642L",
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1797854116,
     "filename": "Pro_Evolution_Soccer_2013-Xiaomi-2404ARN45A-Mali-G52_MC2-1797854116.json"
-  },
-  {
-    "game": "Mafia_II__Classic_",
-    "manufacturer": "M2012K11AG",
-    "device": "Adreno__TM__650",
-    "timestamp": 1797849087,
-    "filename": "Mafia_II__Classic_-Xiaomi-M2012K11AG-Adreno__TM__650-1797849087.json"
   }
 ]
