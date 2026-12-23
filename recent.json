@@ -1,5 +1,12 @@
 [
   {
+    "game": "The_Crew__2",
+    "manufacturer": "Mali",
+    "device": "G57",
+    "timestamp": 1798027062,
+    "filename": "The_Crew__2-realme-RMX3760-Mali-G57-1798027062.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "23073RPBFG",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "G615_MC6",
     "timestamp": 1797946135,
     "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-INFINIX-Infinix_X6873-Mali-G615_MC6-1797946135.json"
-  },
-  {
-    "game": "NBA_2K19",
-    "manufacturer": "V2348",
-    "device": "Adreno__TM__720",
-    "timestamp": 1797939767,
-    "filename": "NBA_2K19-vivo-V2348-Adreno__TM__720-1797939767.json"
   }
 ]
