@@ -1,5 +1,12 @@
 [
   {
+    "game": "DARK_SOULS__II",
+    "manufacturer": "moto_g45_5G",
+    "device": "Adreno__TM__619",
+    "timestamp": 1798039606,
+    "filename": "DARK_SOULS__II-motorola-moto_g45_5G-Adreno__TM__619-1798039606.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "G9650",
     "device": "Adreno__TM__630",
@@ -131,12 +138,5 @@
     "device": "PowerVR_Rogue_GM9446",
     "timestamp": 1797957934,
     "filename": "PlayGTAV-OPPO-CPH2203-PowerVR_Rogue_GM9446-1797957934.json"
-  },
-  {
-    "game": "PlayGTAV",
-    "manufacturer": "CPH2203",
-    "device": "PowerVR_Rogue_GM9446",
-    "timestamp": 1797957871,
-    "filename": "PlayGTAV-OPPO-CPH2203-PowerVR_Rogue_GM9446-1797957871.json"
   }
 ]
