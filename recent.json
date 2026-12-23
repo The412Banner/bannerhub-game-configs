@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1798055222,
+    "filename": "Grand_Theft_Auto_V_Legacy-HONOR-JDY-LX2-Mali-G52_MC2-1798055222.json"
+  },
+  {
     "game": "HorizonChase",
     "manufacturer": "22021211RG",
     "device": "Adreno__TM__650",
@@ -131,12 +138,5 @@
     "device": "PowerVR_Rogue_GM9446",
     "timestamp": 1797957988,
     "filename": "PlayGTAV-OPPO-CPH2203-PowerVR_Rogue_GM9446-1797957988.json"
-  },
-  {
-    "game": "PlayGTAV",
-    "manufacturer": "CPH2203",
-    "device": "PowerVR_Rogue_GM9446",
-    "timestamp": 1797957951,
-    "filename": "PlayGTAV-OPPO-CPH2203-PowerVR_Rogue_GM9446-1797957951.json"
   }
 ]
