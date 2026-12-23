@@ -1,5 +1,12 @@
 [
   {
+    "game": "Microsoft_R__DirectX_for_Windows_R_",
+    "manufacturer": "23021RAAEG",
+    "device": "Adreno__TM__610",
+    "timestamp": 1798029167,
+    "filename": "Microsoft_R__DirectX_for_Windows_R_-Xiaomi-23021RAAEG-Adreno__TM__610-1798029167.json"
+  },
+  {
     "game": "Microsoft_Visual_C___v14_Redistributable__x64__-_14_50_35719",
     "manufacturer": "23021RAAEG",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1797956215,
     "filename": "MudRunner-TECNO-TECNO_CK6-Mali-G52_MC2-1797956215.json"
-  },
-  {
-    "game": "Mafia_II__Classic_",
-    "manufacturer": "Mali",
-    "device": "G615_MC2",
-    "timestamp": 1797953596,
-    "filename": "Mafia_II__Classic_-INFINIX-Infinix_X6857-Mali-G615_MC2-1797953596.json"
   }
 ]
