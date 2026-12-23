@@ -1,5 +1,12 @@
 [
   {
+    "game": "Shadow_of_the_Tomb_Raider__Definitive_Edition",
+    "manufacturer": "23043RP34I",
+    "device": "Adreno__TM__650",
+    "timestamp": 1798006291,
+    "filename": "Shadow_of_the_Tomb_Raider__Definitive_Edition-Xiaomi-23043RP34I-Adreno__TM__650-1798006291.json"
+  },
+  {
     "game": "eFootball",
     "manufacturer": "22021211RG",
     "device": "Adreno__TM__650",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__610",
     "timestamp": 1797933329,
     "filename": "Pizza_Tower-LENOVO-TB128FU-Adreno__TM__610-1797933329.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "NX1",
-    "device": "Adreno__TM__810",
-    "timestamp": 1797930662,
-    "filename": "Grand_Theft_Auto_V_Legacy-HONOR-MTN-NX1-Adreno__TM__810-1797930662.json"
   }
 ]
