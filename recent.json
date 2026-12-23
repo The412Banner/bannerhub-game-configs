@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1798062414,
+    "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-A175F-Mali-G57_MC2-1798062414.json"
+  },
+  {
     "game": "Runeomicon",
     "manufacturer": "OPD2514",
     "device": "Adreno__TM__840",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__710",
     "timestamp": 1797996045,
     "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A366E-Adreno__TM__710-1797996045.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "G9650",
-    "device": "Adreno__TM__630",
-    "timestamp": 1797996035,
-    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-G9650-Adreno__TM__630-1797996035.json"
   }
 ]
