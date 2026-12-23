@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1798015361,
+    "filename": "Pro_Evolution_Soccer_2013-Xiaomi-25078RA3EE-Mali-G52_MC2-1798015361.json"
+  },
+  {
     "game": "Shadow_of_the_Tomb_Raider__Definitive_Edition",
     "manufacturer": "23043RP34I",
     "device": "Adreno__TM__650",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__830",
     "timestamp": 1797935778,
     "filename": "eFootball_PES2021_DpFileList_Generator-nubia-NX799J-Adreno__TM__830-1797935778.json"
-  },
-  {
-    "game": "Pizza_Tower",
-    "manufacturer": "TB128FU",
-    "device": "Adreno__TM__610",
-    "timestamp": 1797933329,
-    "filename": "Pizza_Tower-LENOVO-TB128FU-Adreno__TM__610-1797933329.json"
   }
 ]
