@@ -1,5 +1,12 @@
 [
   {
+    "game": "eFootball",
+    "manufacturer": "22021211RG",
+    "device": "Adreno__TM__650",
+    "timestamp": 1798001830,
+    "filename": "eFootball-Xiaomi-22021211RG-Adreno__TM__650-1798001830.json"
+  },
+  {
     "game": "Pascal_s_Wager",
     "manufacturer": "Mali",
     "device": "G720_MC8",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__810",
     "timestamp": 1797930662,
     "filename": "Grand_Theft_Auto_V_Legacy-HONOR-MTN-NX1-Adreno__TM__810-1797930662.json"
-  },
-  {
-    "game": "Resident_Evil_2",
-    "manufacturer": "A057M",
-    "device": "Adreno__TM__610",
-    "timestamp": 1797919757,
-    "filename": "Resident_Evil_2-samsung-SM-A057M-Adreno__TM__610-1797919757.json"
   }
 ]
