@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "G9650",
+    "device": "Adreno__TM__630",
+    "timestamp": 1798033322,
+    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-G9650-Adreno__TM__630-1798033322.json"
+  },
+  {
     "game": "Microsoft_R__DirectX_for_Windows_R_",
     "manufacturer": "23021RAAEG",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "PowerVR_Rogue_GM9446",
     "timestamp": 1797957871,
     "filename": "PlayGTAV-OPPO-CPH2203-PowerVR_Rogue_GM9446-1797957871.json"
-  },
-  {
-    "game": "MudRunner",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1797956215,
-    "filename": "MudRunner-TECNO-TECNO_CK6-Mali-G52_MC2-1797956215.json"
   }
 ]
