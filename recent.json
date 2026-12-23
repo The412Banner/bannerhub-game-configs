@@ -1,6 +1,13 @@
 [
   {
     "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "A366E",
+    "device": "Adreno__TM__710",
+    "timestamp": 1797996045,
+    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A366E-Adreno__TM__710-1797996045.json"
+  },
+  {
+    "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "G9650",
     "device": "Adreno__TM__630",
     "timestamp": 1797996035,
@@ -131,12 +138,5 @@
     "device": "G615_MC6",
     "timestamp": 1797903512,
     "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-Xiaomi-2311DRK48G-Mali-G615_MC6-1797903512.json"
-  },
-  {
-    "game": "Red_Dead_Redemption_2",
-    "manufacturer": "I2405",
-    "device": "Adreno__TM__825",
-    "timestamp": 1797902832,
-    "filename": "Red_Dead_Redemption_2-vivo-I2405-Adreno__TM__825-1797902832.json"
   }
 ]
