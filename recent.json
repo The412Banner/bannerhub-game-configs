@@ -1,5 +1,12 @@
 [
   {
+    "game": "TRIANGLE_STRATEGY",
+    "manufacturer": "Odin2_Portal",
+    "device": "Adreno__TM__740",
+    "timestamp": 1798155281,
+    "filename": "TRIANGLE_STRATEGY-AYN-Odin2_Portal-Adreno__TM__740-1798155281.json"
+  },
+  {
     "game": "BeamNG_drive",
     "manufacturer": "S908N",
     "device": "Adreno__TM__730",
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1798055932,
     "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-2410FPCC5G-Mali-G52_MC2-1798055932.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1798055222,
-    "filename": "Grand_Theft_Auto_V_Legacy-HONOR-JDY-LX2-Mali-G52_MC2-1798055222.json"
   }
 ]
