@@ -1,5 +1,12 @@
 [
   {
+    "game": "BeamNG_drive",
+    "manufacturer": "S908N",
+    "device": "Adreno__TM__730",
+    "timestamp": 1798154473,
+    "filename": "BeamNG_drive-samsung-SM-S908N-Adreno__TM__730-1798154473.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1798055222,
     "filename": "Grand_Theft_Auto_V_Legacy-HONOR-JDY-LX2-Mali-G52_MC2-1798055222.json"
-  },
-  {
-    "game": "HorizonChase",
-    "manufacturer": "22021211RG",
-    "device": "Adreno__TM__650",
-    "timestamp": 1798046588,
-    "filename": "HorizonChase-Xiaomi-22021211RG-Adreno__TM__650-1798046588.json"
   }
 ]
