@@ -1,5 +1,12 @@
 [
   {
+    "game": "DP",
+    "manufacturer": "Mali",
+    "device": "G615_MC2",
+    "timestamp": 1798129506,
+    "filename": "DP-TECNO-TECNO_CM7-Mali-G615_MC2-1798129506.json"
+  },
+  {
     "game": "GTA_IV__San_Andreas_Setup",
     "manufacturer": "T101",
     "device": "PowerVR_Rogue_GE8322",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__610",
     "timestamp": 1798029167,
     "filename": "Microsoft_R__DirectX_for_Windows_R_-Xiaomi-23021RAAEG-Adreno__TM__610-1798029167.json"
-  },
-  {
-    "game": "Microsoft_Visual_C___v14_Redistributable__x64__-_14_50_35719",
-    "manufacturer": "23021RAAEG",
-    "device": "Adreno__TM__610",
-    "timestamp": 1798028780,
-    "filename": "Microsoft_Visual_C___v14_Redistributable__x64__-_14_50_35719-Xiaomi-23021RAAEG-Adreno__TM__610-1798028780.json"
   }
 ]
