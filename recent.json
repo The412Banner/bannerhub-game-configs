@@ -1,5 +1,12 @@
 [
   {
+    "game": "Microsoft_R__DirectX_for_Windows_R_",
+    "manufacturer": "2201116PG",
+    "device": "Adreno__TM__619",
+    "timestamp": 1798116701,
+    "filename": "Microsoft_R__DirectX_for_Windows_R_-Xiaomi-2201116PG-Adreno__TM__619-1798116701.json"
+  },
+  {
     "game": "Attack_on_Titan___A_O_T__Wings_of_Freedom",
     "manufacturer": "CPH2825",
     "device": "Adreno__TM__722",
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1798015361,
     "filename": "Pro_Evolution_Soccer_2013-Xiaomi-25078RA3EE-Mali-G52_MC2-1798015361.json"
-  },
-  {
-    "game": "Shadow_of_the_Tomb_Raider__Definitive_Edition",
-    "manufacturer": "23043RP34I",
-    "device": "Adreno__TM__650",
-    "timestamp": 1798006291,
-    "filename": "Shadow_of_the_Tomb_Raider__Definitive_Edition-Xiaomi-23043RP34I-Adreno__TM__650-1798006291.json"
   }
 ]
