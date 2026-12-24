@@ -1,5 +1,12 @@
 [
   {
+    "game": "Devil_May_Cry_3_Special_Edition",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1798093917,
+    "filename": "Devil_May_Cry_3_Special_Edition-Xiaomi-2201116TG-Mali-G57_MC2-1798093917.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__650",
     "timestamp": 1798001830,
     "filename": "eFootball-Xiaomi-22021211RG-Adreno__TM__650-1798001830.json"
-  },
-  {
-    "game": "Pascal_s_Wager",
-    "manufacturer": "Mali",
-    "device": "G720_MC8",
-    "timestamp": 1798000933,
-    "filename": "Pascal_s_Wager-motorola-motorola_edge_70_pro-Mali-G720_MC8-1798000933.json"
   }
 ]
