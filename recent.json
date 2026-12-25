@@ -1,5 +1,12 @@
 [
   {
+    "game": "Red_Dead_Redemption_2",
+    "manufacturer": "Pocket_FIT",
+    "device": "Adreno__TM__750",
+    "timestamp": 1798188607,
+    "filename": "Red_Dead_Redemption_2-AYANEO-Pocket_FIT-Adreno__TM__750-1798188607.json"
+  },
+  {
     "game": "Darksiders_II_Deathinitive_Edition",
     "manufacturer": "Mali",
     "device": "G610_MC6",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__722",
     "timestamp": 1798106521,
     "filename": "Attack_on_Titan___A_O_T__Wings_of_Freedom-OPPO-CPH2825-Adreno__TM__722-1798106521.json"
-  },
-  {
-    "game": "Devil_May_Cry_3_Special_Edition",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1798093917,
-    "filename": "Devil_May_Cry_3_Special_Edition-Xiaomi-2201116TG-Mali-G57_MC2-1798093917.json"
   }
 ]
