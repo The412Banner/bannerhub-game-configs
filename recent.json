@@ -1,5 +1,12 @@
 [
   {
+    "game": "AC3SP",
+    "manufacturer": "Mali",
+    "device": "G615_MC6",
+    "timestamp": 1798208755,
+    "filename": "AC3SP-Xiaomi-2311DRK48G-Mali-G615_MC6-1798208755.json"
+  },
+  {
     "game": "Call_of_Duty___Ghosts",
     "manufacturer": "25053PC47G",
     "device": "Adreno__TM__825",
@@ -131,12 +138,5 @@
     "device": "G57",
     "timestamp": 1798130226,
     "filename": "Gangs_of_Sherwood-INFINIX-Infinix_X6528B-Mali-G57-1798130226.json"
-  },
-  {
-    "game": "DP",
-    "manufacturer": "Mali",
-    "device": "G615_MC2",
-    "timestamp": 1798129506,
-    "filename": "DP-TECNO-TECNO_CM7-Mali-G615_MC2-1798129506.json"
   }
 ]
