@@ -1,5 +1,12 @@
 [
   {
+    "game": "Call_of_Duty___Ghosts",
+    "manufacturer": "25053PC47G",
+    "device": "Adreno__TM__825",
+    "timestamp": 1798195364,
+    "filename": "Call_of_Duty___Ghosts-Xiaomi-25053PC47G-Adreno__TM__825-1798195364.json"
+  },
+  {
     "game": "Far_Cry_3",
     "manufacturer": "S948B",
     "device": "Adreno__TM__840",
@@ -131,12 +138,5 @@
     "device": "G615_MC2",
     "timestamp": 1798129506,
     "filename": "DP-TECNO-TECNO_CM7-Mali-G615_MC2-1798129506.json"
-  },
-  {
-    "game": "GTA_IV__San_Andreas_Setup",
-    "manufacturer": "T101",
-    "device": "PowerVR_Rogue_GE8322",
-    "timestamp": 1798128318,
-    "filename": "GTA_IV__San_Andreas_Setup-D-TECH-DT10-TAB4G-T101-PowerVR_Rogue_GE8322-1798128318.json"
   }
 ]
