@@ -1,5 +1,12 @@
 [
   {
+    "game": "Sleeping_Dogs",
+    "manufacturer": "AN20",
+    "device": "Adreno__TM__850",
+    "timestamp": 1798190418,
+    "filename": "Sleeping_Dogs-HONOR-WKL-AN20-Adreno__TM__850-1798190418.json"
+  },
+  {
     "game": "Need_for_Speed__The_Run",
     "manufacturer": "Pocket_FIT",
     "device": "Adreno__TM__750",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__619",
     "timestamp": 1798116743,
     "filename": "Microsoft_R__DirectX_for_Windows_R_-Xiaomi-2201116PG-Adreno__TM__619-1798116743.json"
-  },
-  {
-    "game": "Microsoft_R__DirectX_for_Windows_R_",
-    "manufacturer": "2201116PG",
-    "device": "Adreno__TM__619",
-    "timestamp": 1798116701,
-    "filename": "Microsoft_R__DirectX_for_Windows_R_-Xiaomi-2201116PG-Adreno__TM__619-1798116701.json"
   }
 ]
