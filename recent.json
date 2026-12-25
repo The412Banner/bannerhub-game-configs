@@ -1,5 +1,12 @@
 [
   {
+    "game": "Darksiders_II_Deathinitive_Edition",
+    "manufacturer": "Mali",
+    "device": "G610_MC6",
+    "timestamp": 1798183889,
+    "filename": "Darksiders_II_Deathinitive_Edition-Xiaomi-2306EPN60G-Mali-G610_MC6-1798183889.json"
+  },
+  {
     "game": "Half-Life_2",
     "manufacturer": "S908E",
     "device": "Adreno__TM__730",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1798093917,
     "filename": "Devil_May_Cry_3_Special_Edition-Xiaomi-2201116TG-Mali-G57_MC2-1798093917.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1798093154,
-    "filename": "Pro_Evolution_Soccer_2013-Xiaomi-25078RA3EL-Mali-G52_MC2-1798093154.json"
   }
 ]
