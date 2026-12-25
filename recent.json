@@ -1,5 +1,12 @@
 [
   {
+    "game": "Baldur_s_Gate_3",
+    "manufacturer": "24069PC21G",
+    "device": "Adreno__TM__735",
+    "timestamp": 1798175554,
+    "filename": "Baldur_s_Gate_3-Xiaomi-24069PC21G-Adreno__TM__735-1798175554.json"
+  },
+  {
     "game": "Counter-Strike_Source_v34_Russian___________________________",
     "manufacturer": "S908E",
     "device": "Adreno__TM__730",
@@ -131,12 +138,5 @@
     "device": "G720_MC7",
     "timestamp": 1798087076,
     "filename": "Hollow_Knight__Silksong-Xiaomi-2412DPC0AG-Mali-G720_MC7-1798087076.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "motorola_edge_50",
-    "device": "Adreno__TM__644",
-    "timestamp": 1798066151,
-    "filename": "Pro_Evolution_Soccer_2013-motorola-motorola_edge_50-Adreno__TM__644-1798066151.json"
   }
 ]
