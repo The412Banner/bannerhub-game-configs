@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "23129RA5FL",
+    "device": "Adreno__TM__610",
+    "timestamp": 1798239928,
+    "filename": "Pro_Evolution_Soccer_2013-Xiaomi-23129RA5FL-Adreno__TM__610-1798239928.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Infinix_X1301",
     "device": "Adreno__TM__660",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1798159191,
     "filename": "Rise_of_the_Tomb_Raider-Xiaomi-24117RN76G-Mali-G57_MC2-1798159191.json"
-  },
-  {
-    "game": "Yu-Gi-Oh__Legacy_of_the_Duelist",
-    "manufacturer": "A042M",
-    "device": "PowerVR_Rogue_GE8320",
-    "timestamp": 1798158926,
-    "filename": "Yu-Gi-Oh__Legacy_of_the_Duelist-samsung-SM-A042M-PowerVR_Rogue_GE8320-1798158926.json"
   }
 ]
