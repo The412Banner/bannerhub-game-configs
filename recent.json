@@ -1,5 +1,12 @@
 [
   {
+    "game": "TheAmazingSpider-Man",
+    "manufacturer": "G781B",
+    "device": "Adreno__TM__650",
+    "timestamp": 1798218143,
+    "filename": "TheAmazingSpider-Man-samsung-SM-G781B-Adreno__TM__650-1798218143.json"
+  },
+  {
     "game": "F1_2014",
     "manufacturer": "S931B",
     "device": "Adreno__TM__830",
@@ -131,12 +138,5 @@
     "device": "G57",
     "timestamp": 1798141696,
     "filename": "Driver-INFINIX-Infinix_X6528-Mali-G57-1798141696.json"
-  },
-  {
-    "game": "Gangs_of_Sherwood",
-    "manufacturer": "Mali",
-    "device": "G57",
-    "timestamp": 1798132329,
-    "filename": "Gangs_of_Sherwood-INFINIX-Infinix_X6528B-Mali-G57-1798132329.json"
   }
 ]
