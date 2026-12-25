@@ -1,5 +1,12 @@
 [
   {
+    "game": "Resident_Evil_6",
+    "manufacturer": "vivo_1920",
+    "device": "Adreno__TM__610",
+    "timestamp": 1798229147,
+    "filename": "Resident_Evil_6-vivo-vivo_1920-Adreno__TM__610-1798229147.json"
+  },
+  {
     "game": "TheAmazingSpider-Man",
     "manufacturer": "G781B",
     "device": "Adreno__TM__650",
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1798146511,
     "filename": "Pro_Evolution_Soccer_2013-Xiaomi-23108RN04Y-Mali-G52_MC2-1798146511.json"
-  },
-  {
-    "game": "Driver",
-    "manufacturer": "Mali",
-    "device": "G57",
-    "timestamp": 1798141696,
-    "filename": "Driver-INFINIX-Infinix_X6528-Mali-G57-1798141696.json"
   }
 ]
