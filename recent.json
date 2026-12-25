@@ -1,5 +1,12 @@
 [
   {
+    "game": "Yu-Gi-Oh__Legacy_of_the_Duelist",
+    "manufacturer": "A042M",
+    "device": "PowerVR_Rogue_GE8320",
+    "timestamp": 1798158926,
+    "filename": "Yu-Gi-Oh__Legacy_of_the_Duelist-samsung-SM-A042M-PowerVR_Rogue_GE8320-1798158926.json"
+  },
+  {
     "game": "TRIANGLE_STRATEGY",
     "manufacturer": "Odin2_Portal",
     "device": "Adreno__TM__740",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__840",
     "timestamp": 1798060170,
     "filename": "Runeomicon-OnePlus-OPD2514-Adreno__TM__840-1798060170.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1798055932,
-    "filename": "Grand_Theft_Auto_V_Legacy-Xiaomi-2410FPCC5G-Mali-G52_MC2-1798055932.json"
   }
 ]
