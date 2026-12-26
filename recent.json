@@ -1,5 +1,12 @@
 [
   {
+    "game": "Rise_of_the_Tomb_Raider_",
+    "manufacturer": "vivo_1920",
+    "device": "Adreno__TM__610",
+    "timestamp": 1798255021,
+    "filename": "Rise_of_the_Tomb_Raider_-vivo-vivo_1920-Adreno__TM__610-1798255021.json"
+  },
+  {
     "game": "BootstrapPackagedGame",
     "manufacturer": "8",
     "device": "256",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__750",
     "timestamp": 1798188607,
     "filename": "Red_Dead_Redemption_2-AYANEO-Pocket_FIT-Adreno__TM__750-1798188607.json"
-  },
-  {
-    "game": "Darksiders_II_Deathinitive_Edition",
-    "manufacturer": "Mali",
-    "device": "G610_MC6",
-    "timestamp": 1798183889,
-    "filename": "Darksiders_II_Deathinitive_Edition-Xiaomi-2306EPN60G-Mali-G610_MC6-1798183889.json"
   }
 ]
