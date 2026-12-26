@@ -1,5 +1,12 @@
 [
   {
+    "game": "Rise_of_the_Tomb_Raider_",
+    "manufacturer": "vivo_1920",
+    "device": "Adreno__TM__610",
+    "timestamp": 1798286362,
+    "filename": "Rise_of_the_Tomb_Raider_-vivo-vivo_1920-Adreno__TM__610-1798286362.json"
+  },
+  {
     "game": "God_of_War_III_Remastered___________________________________",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "G615_MC6",
     "timestamp": 1798208755,
     "filename": "AC3SP-Xiaomi-2311DRK48G-Mali-G615_MC6-1798208755.json"
-  },
-  {
-    "game": "Call_of_Duty___Ghosts",
-    "manufacturer": "25053PC47G",
-    "device": "Adreno__TM__825",
-    "timestamp": 1798195364,
-    "filename": "Call_of_Duty___Ghosts-Xiaomi-25053PC47G-Adreno__TM__825-1798195364.json"
   }
 ]
