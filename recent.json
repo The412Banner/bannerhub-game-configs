@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1798275981,
+    "filename": "Grand_Theft_Auto_V_Legacy-INFINIX-Infinix_X1101-Mali-G57_MC2-1798275981.json"
+  },
+  {
     "game": "Rise_of_the_Tomb_Raider_",
     "manufacturer": "vivo_1920",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__840",
     "timestamp": 1798193940,
     "filename": "Far_Cry_3-samsung-SM-S948B-Adreno__TM__840-1798193940.json"
-  },
-  {
-    "game": "Resident_Evil_7_Biohazard",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1798191778,
-    "filename": "Resident_Evil_7_Biohazard-INFINIX-Infinix_X6855-Mali-G57_MC2-1798191778.json"
   }
 ]
