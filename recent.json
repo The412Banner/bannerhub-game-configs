@@ -1,5 +1,12 @@
 [
   {
+    "game": "BootstrapPackagedGame",
+    "manufacturer": "8",
+    "device": "256",
+    "timestamp": 1798254951,
+    "filename": "BootstrapPackagedGame-INFINIX-Infinix_X6852-PowerVR_B-Series_BXM-8-256-1798254951.json"
+  },
+  {
     "game": "Rise_of_the_Tomb_Raider_",
     "manufacturer": "vivo_1920",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "G610_MC6",
     "timestamp": 1798183889,
     "filename": "Darksiders_II_Deathinitive_Edition-Xiaomi-2306EPN60G-Mali-G610_MC6-1798183889.json"
-  },
-  {
-    "game": "Half-Life_2",
-    "manufacturer": "S908E",
-    "device": "Adreno__TM__730",
-    "timestamp": 1798181444,
-    "filename": "Half-Life_2-samsung-SM-S908E-Adreno__TM__730-1798181444.json"
   }
 ]
