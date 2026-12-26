@@ -1,5 +1,12 @@
 [
   {
+    "game": "Rise_of_the_Tomb_Raider_",
+    "manufacturer": "vivo_1920",
+    "device": "Adreno__TM__610",
+    "timestamp": 1798264927,
+    "filename": "Rise_of_the_Tomb_Raider_-vivo-vivo_1920-Adreno__TM__610-1798264927.json"
+  },
+  {
     "game": "Need_for_Speed_Most_Wanted__black_edition_",
     "manufacturer": "RMX2030",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1798191778,
     "filename": "Resident_Evil_7_Biohazard-INFINIX-Infinix_X6855-Mali-G57_MC2-1798191778.json"
-  },
-  {
-    "game": "Sleeping_Dogs",
-    "manufacturer": "AN20",
-    "device": "Adreno__TM__850",
-    "timestamp": 1798190418,
-    "filename": "Sleeping_Dogs-HONOR-WKL-AN20-Adreno__TM__850-1798190418.json"
   }
 ]
