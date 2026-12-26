@@ -1,5 +1,12 @@
 [
   {
+    "game": "gta7-vc",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1798322220,
+    "filename": "gta7-vc-realme-RMX3630-Mali-G57_MC2-1798322220.json"
+  },
+  {
     "game": "Need_for_Speed_9",
     "manufacturer": "Mali",
     "device": "G610_MC3",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__610",
     "timestamp": 1798239928,
     "filename": "Pro_Evolution_Soccer_2013-Xiaomi-23129RA5FL-Adreno__TM__610-1798239928.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Infinix_X1301",
-    "device": "Adreno__TM__660",
-    "timestamp": 1798239316,
-    "filename": "Grand_Theft_Auto_V_Legacy-INFINIX-Infinix_X1301-Adreno__TM__660-1798239316.json"
   }
 ]
