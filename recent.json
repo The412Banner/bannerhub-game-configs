@@ -1,5 +1,12 @@
 [
   {
+    "game": "Dungeon_Siege_II",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1798292595,
+    "filename": "Dungeon_Siege_II-Teclast-TLG01_EEA-Mali-G57_MC2-1798292595.json"
+  },
+  {
     "game": "Rise_of_the_Tomb_Raider_",
     "manufacturer": "vivo_1920",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__830",
     "timestamp": 1798217659,
     "filename": "F1_2014-samsung-SM-S931B-Adreno__TM__830-1798217659.json"
-  },
-  {
-    "game": "AC3SP",
-    "manufacturer": "Mali",
-    "device": "G615_MC6",
-    "timestamp": 1798208755,
-    "filename": "AC3SP-Xiaomi-2311DRK48G-Mali-G615_MC6-1798208755.json"
   }
 ]
