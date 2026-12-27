@@ -1,5 +1,12 @@
 [
   {
+    "game": "Activision_Spider-Man_3",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1798392461,
+    "filename": "Activision_Spider-Man_3-motorola-moto_g31-Mali-G52_MC2-1798392461.json"
+  },
+  {
     "game": "Vampire_Survivors",
     "manufacturer": "I2508",
     "device": "Adreno__TM__829",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__610",
     "timestamp": 1798286362,
     "filename": "Rise_of_the_Tomb_Raider_-vivo-vivo_1920-Adreno__TM__610-1798286362.json"
-  },
-  {
-    "game": "God_of_War_III_Remastered___________________________________",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1798280301,
-    "filename": "God_of_War_III_Remastered___________________________________-INFINIX-Infinix_X6850-Mali-G57_MC2-1798280301.json"
   }
 ]
