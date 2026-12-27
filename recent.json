@@ -1,5 +1,12 @@
 [
   {
+    "game": "Vampire_Survivors",
+    "manufacturer": "I2508",
+    "device": "Adreno__TM__829",
+    "timestamp": 1798389792,
+    "filename": "Vampire_Survivors-vivo-I2508-Adreno__TM__829-1798389792.json"
+  },
+  {
     "game": "Can__Em_All",
     "manufacturer": "W00",
     "device": "Adreno__TM__720",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1798280301,
     "filename": "God_of_War_III_Remastered___________________________________-INFINIX-Infinix_X6850-Mali-G57_MC2-1798280301.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1798275981,
-    "filename": "Grand_Theft_Auto_V_Legacy-INFINIX-Infinix_X1101-Mali-G57_MC2-1798275981.json"
   }
 ]
