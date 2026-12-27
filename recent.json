@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "P619",
+    "device": "Adreno__TM__618",
+    "timestamp": 1798377118,
+    "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-P619-Adreno__TM__618-1798377118.json"
+  },
+  {
     "game": "hell",
     "manufacturer": "2312DRA50G",
     "device": "Adreno__TM__710",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__610",
     "timestamp": 1798255021,
     "filename": "Rise_of_the_Tomb_Raider_-vivo-vivo_1920-Adreno__TM__610-1798255021.json"
-  },
-  {
-    "game": "BootstrapPackagedGame",
-    "manufacturer": "8",
-    "device": "256",
-    "timestamp": 1798254951,
-    "filename": "BootstrapPackagedGame-INFINIX-Infinix_X6852-PowerVR_B-Series_BXM-8-256-1798254951.json"
   }
 ]
