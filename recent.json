@@ -1,5 +1,12 @@
 [
   {
+    "game": "setup",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1798394235,
+    "filename": "setup-samsung-SM-A075M-Mali-G57_MC2-1798394235.json"
+  },
+  {
     "game": "Activision_Spider-Man_3",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1798292595,
     "filename": "Dungeon_Siege_II-Teclast-TLG01_EEA-Mali-G57_MC2-1798292595.json"
-  },
-  {
-    "game": "Rise_of_the_Tomb_Raider_",
-    "manufacturer": "vivo_1920",
-    "device": "Adreno__TM__610",
-    "timestamp": 1798286362,
-    "filename": "Rise_of_the_Tomb_Raider_-vivo-vivo_1920-Adreno__TM__610-1798286362.json"
   }
 ]
