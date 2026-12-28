@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1798477749,
+    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A055F-Mali-G52_MC2-1798477749.json"
+  },
+  {
     "game": "Call_of_Duty___Modern_Warfare__2__2009_",
     "manufacturer": "CPH2015",
     "device": "PowerVR_Rogue_GE8320",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__642L",
     "timestamp": 1798344885,
     "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A736B-Adreno__TM__642L-1798344885.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "CPH2711",
-    "device": "Adreno__TM__610",
-    "timestamp": 1798323599,
-    "filename": "Pro_Evolution_Soccer_2013-OPPO-CPH2711-Adreno__TM__610-1798323599.json"
   }
 ]
