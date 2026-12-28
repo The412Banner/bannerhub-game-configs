@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "NX1",
+    "device": "Adreno__TM__810",
+    "timestamp": 1798479824,
+    "filename": "Pro_Evolution_Soccer_2013-HONOR-MTN-NX1-Adreno__TM__810-1798479824.json"
+  },
+  {
     "game": "Euro_Truck_Simulator_2",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__840",
     "timestamp": 1798369011,
     "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-nubia-NX809J-Adreno__TM__840-1798369011.json"
-  },
-  {
-    "game": "2K_Sports_NBA_2K14",
-    "manufacturer": "S928U",
-    "device": "Adreno__TM__750",
-    "timestamp": 1798360081,
-    "filename": "2K_Sports_NBA_2K14-samsung-SM-S928U-Adreno__TM__750-1798360081.json"
   }
 ]
