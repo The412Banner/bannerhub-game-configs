@@ -1,5 +1,12 @@
 [
   {
+    "game": "Call_of_Duty___Modern_Warfare__2__2009_",
+    "manufacturer": "CPH2015",
+    "device": "PowerVR_Rogue_GE8320",
+    "timestamp": 1798473361,
+    "filename": "Call_of_Duty___Modern_Warfare__2__2009_-OPPO-CPH2015-PowerVR_Rogue_GE8320-1798473361.json"
+  },
+  {
     "game": "Marvel_s_Spider-Man__Miles_Morales",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__610",
     "timestamp": 1798323599,
     "filename": "Pro_Evolution_Soccer_2013-OPPO-CPH2711-Adreno__TM__610-1798323599.json"
-  },
-  {
-    "game": "gta7-vc",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1798322220,
-    "filename": "gta7-vc-realme-RMX3630-Mali-G57_MC2-1798322220.json"
   }
 ]
