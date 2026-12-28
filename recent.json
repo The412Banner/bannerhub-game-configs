@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1798468547,
+    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A055F-Mali-G52_MC2-1798468547.json"
+  },
+  {
     "game": "Tomb_Raider",
     "manufacturer": "vivo_1920",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "G610_MC3",
     "timestamp": 1798313640,
     "filename": "Need_for_Speed_9-motorola-motorola_edge_40_neo-Mali-G610_MC3-1798313640.json"
-  },
-  {
-    "game": "Yusyachan",
-    "manufacturer": "A024",
-    "device": "Adreno__TM__825",
-    "timestamp": 1798313021,
-    "filename": "Yusyachan-Nothing-A024-Adreno__TM__825-1798313021.json"
   }
 ]
