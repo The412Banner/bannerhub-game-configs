@@ -1,5 +1,12 @@
 [
   {
+    "game": "Rota_67__Horizonte_Brasileiro",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1798570789,
+    "filename": "Rota_67__Horizonte_Brasileiro-motorola-moto_g05-Mali-G52_MC2-1798570789.json"
+  },
+  {
     "game": "Microsoft__NET_Framework_4_Client_Profile",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__825",
     "timestamp": 1798409635,
     "filename": "TEKKEN_8-Xiaomi-25053PC47G-Adreno__TM__825-1798409635.json"
-  },
-  {
-    "game": "setup",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1798394235,
-    "filename": "setup-samsung-SM-A075M-Mali-G57_MC2-1798394235.json"
   }
 ]
