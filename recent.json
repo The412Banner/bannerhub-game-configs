@@ -1,5 +1,12 @@
 [
   {
+    "game": "Mafia_II__Classic_",
+    "manufacturer": "Mali",
+    "device": "G57",
+    "timestamp": 1798517796,
+    "filename": "Mafia_II__Classic_-realme-RMX3938-Mali-G57-1798517796.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "NX1",
     "device": "Adreno__TM__810",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__610",
     "timestamp": 1798378641,
     "filename": "Resident_Evil_6-vivo-vivo_1920-Adreno__TM__610-1798378641.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "P619",
-    "device": "Adreno__TM__618",
-    "timestamp": 1798377118,
-    "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-P619-Adreno__TM__618-1798377118.json"
   }
 ]
