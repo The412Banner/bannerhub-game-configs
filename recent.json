@@ -1,5 +1,12 @@
 [
   {
+    "game": "motogp2026",
+    "manufacturer": "V2030",
+    "device": "Adreno__TM__610",
+    "timestamp": 1798552967,
+    "filename": "motogp2026-vivo-V2030-Adreno__TM__610-1798552967.json"
+  },
+  {
     "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
     "manufacturer": "24069RA21C",
     "device": "Adreno__TM__735",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__829",
     "timestamp": 1798389792,
     "filename": "Vampire_Survivors-vivo-I2508-Adreno__TM__829-1798389792.json"
-  },
-  {
-    "game": "Can__Em_All",
-    "manufacturer": "W00",
-    "device": "Adreno__TM__720",
-    "timestamp": 1798388761,
-    "filename": "Can__Em_All-HONOR-HEY3-W00-Adreno__TM__720-1798388761.json"
   }
 ]
