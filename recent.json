@@ -1,5 +1,12 @@
 [
   {
+    "game": "Grand_Theft_Auto_V_Legacy",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1798584733,
+    "filename": "Grand_Theft_Auto_V_Legacy-samsung-SM-X130-Mali-G57_MC2-1798584733.json"
+  },
+  {
     "game": "Red_Dead_Redemption_2",
     "manufacturer": "24069PC21I",
     "device": "Adreno__TM__735",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__610",
     "timestamp": 1798464668,
     "filename": "Tomb_Raider-vivo-vivo_1920-Adreno__TM__610-1798464668.json"
-  },
-  {
-    "game": "Resident_Evil_5",
-    "manufacturer": "vivo_1920",
-    "device": "Adreno__TM__610",
-    "timestamp": 1798427390,
-    "filename": "Resident_Evil_5-vivo-vivo_1920-Adreno__TM__610-1798427390.json"
   }
 ]
