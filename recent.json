@@ -1,5 +1,12 @@
 [
   {
+    "game": "Resident_Evil_5",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1798613740,
+    "filename": "Resident_Evil_5-OPPO-CPH2735-Mali-G57_MC2-1798613740.json"
+  },
+  {
     "game": "Mafia_II__Classic_",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1798477749,
     "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A055F-Mali-G52_MC2-1798477749.json"
-  },
-  {
-    "game": "Call_of_Duty___Modern_Warfare__2__2009_",
-    "manufacturer": "CPH2015",
-    "device": "PowerVR_Rogue_GE8320",
-    "timestamp": 1798473361,
-    "filename": "Call_of_Duty___Modern_Warfare__2__2009_-OPPO-CPH2015-PowerVR_Rogue_GE8320-1798473361.json"
   }
 ]
