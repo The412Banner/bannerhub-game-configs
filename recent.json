@@ -1,5 +1,12 @@
 [
   {
+    "game": "F1",
+    "manufacturer": "Mali",
+    "device": "G57",
+    "timestamp": 1798629275,
+    "filename": "F1-vivo-V2419-Mali-G57-1798629275.json"
+  },
+  {
     "game": "_____2019",
     "manufacturer": "F731B",
     "device": "Adreno__TM__740",
@@ -131,12 +138,5 @@
     "device": "G57",
     "timestamp": 1798517796,
     "filename": "Mafia_II__Classic_-realme-RMX3938-Mali-G57-1798517796.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "NX1",
-    "device": "Adreno__TM__810",
-    "timestamp": 1798494070,
-    "filename": "Grand_Theft_Auto_V_Legacy-HONOR-MTN-NX1-Adreno__TM__810-1798494070.json"
   }
 ]
