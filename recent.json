@@ -1,5 +1,12 @@
 [
   {
+    "game": "Mafia_II__Classic_",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1798590412,
+    "filename": "Mafia_II__Classic_-INFINIX-Infinix_X6882-Mali-G57_MC2-1798590412.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "PowerVR_Rogue_GE8320",
     "timestamp": 1798473361,
     "filename": "Call_of_Duty___Modern_Warfare__2__2009_-OPPO-CPH2015-PowerVR_Rogue_GE8320-1798473361.json"
-  },
-  {
-    "game": "Marvel_s_Spider-Man__Miles_Morales",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1798473230,
-    "filename": "Marvel_s_Spider-Man__Miles_Morales-samsung-SM-A325M-Mali-G52_MC2-1798473230.json"
   }
 ]
