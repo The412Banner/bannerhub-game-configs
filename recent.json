@@ -1,5 +1,12 @@
 [
   {
+    "game": "Euro_Truck_Simulator_2",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1798698192,
+    "filename": "Euro_Truck_Simulator_2-TECNO-TECNO_KJ6-Mali-G57_MC2-1798698192.json"
+  },
+  {
     "game": "Gangs_of_Sherwood",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__610",
     "timestamp": 1798552967,
     "filename": "motogp2026-vivo-V2030-Adreno__TM__610-1798552967.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_IV__The_Complete_Edition",
-    "manufacturer": "24069RA21C",
-    "device": "Adreno__TM__735",
-    "timestamp": 1798550924,
-    "filename": "Grand_Theft_Auto_IV__The_Complete_Edition-Xiaomi-24069RA21C-Adreno__TM__735-1798550924.json"
   }
 ]
