@@ -1,5 +1,12 @@
 [
   {
+    "game": "Microsoft__NET_Framework_4",
+    "manufacturer": "M2012K11AG",
+    "device": "Adreno__TM__650",
+    "timestamp": 1798729499,
+    "filename": "Microsoft__NET_Framework_4-Xiaomi-M2012K11AG-Adreno__TM__650-1798729499.json"
+  },
+  {
     "game": "Content_Manager",
     "manufacturer": "Mali",
     "device": "G68",
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1798570789,
     "filename": "Rota_67__Horizonte_Brasileiro-motorola-moto_g05-Mali-G52_MC2-1798570789.json"
-  },
-  {
-    "game": "Microsoft__NET_Framework_4_Client_Profile",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1798556995,
-    "filename": "Microsoft__NET_Framework_4_Client_Profile-Xiaomi-23117RA68G-Mali-G57_MC2-1798556995.json"
   }
 ]
