@@ -1,5 +1,12 @@
 [
   {
+    "game": "pes_2013",
+    "manufacturer": "Mali",
+    "device": "G57_MC2",
+    "timestamp": 1798733873,
+    "filename": "pes_2013-samsung-SM-A075M-Mali-G57_MC2-1798733873.json"
+  },
+  {
     "game": "MADiSON",
     "manufacturer": "PLE110",
     "device": "Adreno__TM__825",
@@ -131,12 +138,5 @@
     "device": "G52_MC2",
     "timestamp": 1798586340,
     "filename": "Grand_Theft_Auto_V_Legacy-INFINIX-Infinix_X6840-Mali-G52_MC2-1798586340.json"
-  },
-  {
-    "game": "Grand_Theft_Auto_V_Legacy",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1798585848,
-    "filename": "Grand_Theft_Auto_V_Legacy-INFINIX-Infinix_X6840-Mali-G52_MC2-1798585848.json"
   }
 ]
