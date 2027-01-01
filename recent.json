@@ -1,5 +1,12 @@
 [
   {
+    "game": "MotoGP15",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1798769066,
+    "filename": "MotoGP15-INFINIX_MOBILITY_LIMITED-Infinix_X6812B-Mali-G52_MC2-1798769066.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "Mali",
     "device": "G52_MC2",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1798627908,
     "filename": "Poke_Abby-INFINIX-Infinix_X6837-Mali-G57_MC2-1798627908.json"
-  },
-  {
-    "game": "Pro_Evolution_Soccer_2013",
-    "manufacturer": "2201116PG",
-    "device": "Adreno__TM__619",
-    "timestamp": 1798624802,
-    "filename": "Pro_Evolution_Soccer_2013-Xiaomi-2201116PG-Adreno__TM__619-1798624802.json"
   }
 ]
