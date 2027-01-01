@@ -1,5 +1,12 @@
 [
   {
+    "game": "Stray",
+    "manufacturer": "8",
+    "device": "256",
+    "timestamp": 1798823725,
+    "filename": "Stray-HONOR-ABR-NX1-PowerVR_B-Series_BXM-8-256-1798823725.json"
+  },
+  {
     "game": "Pro_Evolution_Soccer_2013",
     "manufacturer": "Mali",
     "device": "G57",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__650",
     "timestamp": 1798729499,
     "filename": "Microsoft__NET_Framework_4-Xiaomi-M2012K11AG-Adreno__TM__650-1798729499.json"
-  },
-  {
-    "game": "Content_Manager",
-    "manufacturer": "Mali",
-    "device": "G68",
-    "timestamp": 1798720905,
-    "filename": "Content_Manager-samsung-SM-A266B-Mali-G68-1798720905.json"
   }
 ]
