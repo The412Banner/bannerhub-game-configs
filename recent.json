@@ -1,5 +1,12 @@
 [
   {
+    "game": "Pro_Evolution_Soccer_2013",
+    "manufacturer": "A235M",
+    "device": "Adreno__TM__610",
+    "timestamp": 1798826387,
+    "filename": "Pro_Evolution_Soccer_2013-samsung-SM-A235M-Adreno__TM__610-1798826387.json"
+  },
+  {
     "game": "Stray",
     "manufacturer": "8",
     "device": "256",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__650",
     "timestamp": 1798730393,
     "filename": "Microsoft__NET_Framework_4-Xiaomi-M2012K11AG-Adreno__TM__650-1798730393.json"
-  },
-  {
-    "game": "Microsoft__NET_Framework_4",
-    "manufacturer": "M2012K11AG",
-    "device": "Adreno__TM__650",
-    "timestamp": 1798729499,
-    "filename": "Microsoft__NET_Framework_4-Xiaomi-M2012K11AG-Adreno__TM__650-1798729499.json"
   }
 ]
