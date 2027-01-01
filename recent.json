@@ -1,5 +1,12 @@
 [
   {
+    "game": "________",
+    "manufacturer": "Mali",
+    "device": "G68_MC4",
+    "timestamp": 1798807600,
+    "filename": "________-samsung-SM-A346E-Mali-G68_MC4-1798807600.json"
+  },
+  {
     "game": "The_Last_of_Us__Part_I",
     "manufacturer": "I2401",
     "device": "Adreno__TM__830",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1798698192,
     "filename": "Euro_Truck_Simulator_2-TECNO-TECNO_KJ6-Mali-G57_MC2-1798698192.json"
-  },
-  {
-    "game": "Gangs_of_Sherwood",
-    "manufacturer": "Mali",
-    "device": "G52_MC2",
-    "timestamp": 1798644525,
-    "filename": "Gangs_of_Sherwood-samsung-SM-E225F-Mali-G52_MC2-1798644525.json"
   }
 ]
