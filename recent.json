@@ -1,5 +1,12 @@
 [
   {
+    "game": "Hollow_Knight__Silksong",
+    "manufacturer": "Mali",
+    "device": "G52_MC2",
+    "timestamp": 1798892330,
+    "filename": "Hollow_Knight__Silksong-INFINIX-Infinix_X6826C-Mali-G52_MC2-1798892330.json"
+  },
+  {
     "game": "WheelMan____________________________________________________",
     "manufacturer": "NX809J",
     "device": "Adreno__TM__840",
@@ -131,12 +138,5 @@
     "device": "G57_MC2",
     "timestamp": 1798733913,
     "filename": "pes_2013-samsung-SM-A075M-Mali-G57_MC2-1798733913.json"
-  },
-  {
-    "game": "pes_2013",
-    "manufacturer": "Mali",
-    "device": "G57_MC2",
-    "timestamp": 1798733873,
-    "filename": "pes_2013-samsung-SM-A075M-Mali-G57_MC2-1798733873.json"
   }
 ]
