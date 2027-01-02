@@ -1,5 +1,12 @@
 [
   {
+    "game": "PES_6_Launcher",
+    "manufacturer": "CPH2727",
+    "device": "Adreno__TM__610",
+    "timestamp": 1798857565,
+    "filename": "PES_6_Launcher-OPPO-CPH2727-Adreno__TM__610-1798857565.json"
+  },
+  {
     "game": "Grand_Theft_Auto_V_Legacy",
     "manufacturer": "Mali",
     "device": "G57_MC2",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__825",
     "timestamp": 1798733169,
     "filename": "MADiSON-OPPO-PLE110-Adreno__TM__825-1798733169.json"
-  },
-  {
-    "game": "MADiSON",
-    "manufacturer": "PLE110",
-    "device": "Adreno__TM__825",
-    "timestamp": 1798733154,
-    "filename": "MADiSON-OPPO-PLE110-Adreno__TM__825-1798733154.json"
   }
 ]
