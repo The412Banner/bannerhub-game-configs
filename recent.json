@@ -1,5 +1,12 @@
 [
   {
+    "game": "CrashBandicootNSaneTrilogy",
+    "manufacturer": "Mali",
+    "device": "G720_MC8",
+    "timestamp": 1798866078,
+    "filename": "CrashBandicootNSaneTrilogy-Xiaomi-2511FPC34G-Mali-G720_MC8-1798866078.json"
+  },
+  {
     "game": "PES_6_Launcher",
     "manufacturer": "CPH2727",
     "device": "Adreno__TM__610",
@@ -131,12 +138,5 @@
     "device": "Adreno__TM__825",
     "timestamp": 1798733184,
     "filename": "MADiSON-OPPO-PLE110-Adreno__TM__825-1798733184.json"
-  },
-  {
-    "game": "MADiSON",
-    "manufacturer": "PLE110",
-    "device": "Adreno__TM__825",
-    "timestamp": 1798733169,
-    "filename": "MADiSON-OPPO-PLE110-Adreno__TM__825-1798733169.json"
   }
 ]
